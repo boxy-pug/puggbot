@@ -64,7 +64,8 @@ def show_results(quiz: Quiz, answers: list[bool], console: Console):
     main_text = generate_results_text(
         sum(answers), quiz.questionCount, quiz.difficulty, quiz.categoryName
     )
-    body_text = [f"{sum(answers)}/{quiz.questionCount}"]
+    correct_percentage = round((sum(answers) / quiz.questionCount) * 100)
+    body_text = [f"{correct_percentage}% correct answers"]
 
     console.print(
         quiz_panel(

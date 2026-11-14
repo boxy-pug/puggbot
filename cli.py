@@ -126,6 +126,8 @@ def main():
 
     try:
         run(args, console)
+    except KeyboardInterrupt:
+        console.print("Bye, thank you for playing")
     except Exception as exc:
         err_console.print(f"Error trying to play pugg: {exc}")
         return 1

@@ -75,7 +75,7 @@ def download_quiz_from_api(quiz_dict: dict) -> str:
     local_dir = Path(__file__).resolve().parent / LOCAL_QUIZ_DIR
     local_dir.mkdir(parents=True, exist_ok=True)
 
-    quiz_filename = quiz_dict.get("id", "default")
+    quiz_filename = "_".join(quiz_dict.get("title", "default").lower().split())
     quiz_path = local_dir / f"{quiz_filename}.json"
 
     with quiz_path.open("w") as file:
