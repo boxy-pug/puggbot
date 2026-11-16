@@ -1,3 +1,4 @@
+#!/usr/bin/env python3
 import argparse
 import os
 import sys
@@ -82,10 +83,15 @@ def run(args: argparse.Namespace, console: Console):
             category_id = fuzzy_search(categories, DataType.CATEGORIES)
 
             quizapi_key = load_quizapi_key_from_env()
+
             quizzes = get_quizzes_from_api(quizapi_key, category_id=category_id)
             quiz_id = fuzzy_search(quizzes, DataType.QUIZZES)
-            quiz = Quiz.from_dict(get_quiz_from_api(quizapi_key, quiz_id))
-            result = play(quiz, console)
+
+            if args.download:
+                download_quiz_from_api(get_quiz_from_api(quizapi_key, quiz_id))
+            else:
+                quiz = Quiz.from_dict(get_quiz_from_api(quizapi_key, quiz_id))
+                result = play(quiz, console)
 
     else:
         search_term = args.searchterm
@@ -97,8 +103,7 @@ def run(args: argparse.Namespace, console: Console):
         quiz_id = fuzzy_search(quizzes, DataType.QUIZZES)
 
         if args.download:
-            file_name = download_quiz_from_api(get_quiz_from_api(quizapi_key, quiz_id))
-            print(f"Quiz saved as {file_name}")
+            download_quiz_from_api(get_quiz_from_api(quizapi_key, quiz_id))
         else:
             quiz = Quiz.from_dict(get_quiz_from_api(quizapi_key, quiz_id))
             result = play(quiz, console)
@@ -119,7 +124,6 @@ def main():
 
     # start console and stderr
     console = Console(theme=get_pugg_theme())
-    err_console = Console(stderr=True)
 
     # Load arguments from command line input
     args = parse_args()
@@ -127,11 +131,11 @@ def main():
     try:
         run(args, console)
     except KeyboardInterrupt:
-        console.print("Bye, thank you for playing")
+        print("Bye, thank you for playing.", file=sys.stderr)
     except Exception as exc:
-        err_console.print(f"Error trying to play pugg: {exc}")
+        print(f"Error trying to play pugg: {exc}", file=sys.stderr)
         return 1
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())

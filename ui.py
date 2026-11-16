@@ -12,7 +12,7 @@ from rich.theme import Theme
 
 from models import Difficulty
 
-PANEL_WIDTH = 70
+PANEL_WIDTH = 60
 PANEL_PADDING = 1
 
 
@@ -43,9 +43,6 @@ def quiz_panel(
     body: list[str],
     screen_type: ScreenType,
 ):
-
-    # content = Group(Align(title, align="center"), Syntax(main, "python"), Align(body))
-    # consider using group
 
     body_text = "\n".join(body)
     bottom = ""
@@ -81,7 +78,7 @@ def quiz_panel(
     return Align(panel, vertical="middle")
 
 
-def generate_feedback(is_correct: bool) -> str:
+def generate_answer_feedback(is_correct: bool) -> str:
     correct_feedback = [
         "Yes, exactly!",
         "Correct!",
@@ -112,6 +109,7 @@ def generate_results_text(
         if difficulty == Difficulty.MEDIUM
         else difficulty.value.lower()
     )
+    category_name = category_name.lower()
 
     if correct_percentage >= 100:
         return f"Wow, you got {correct_answers} of {question_count} correct answers in a {difficulty_string} quiz about {category_name}, kudos!"

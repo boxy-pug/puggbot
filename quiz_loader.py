@@ -2,6 +2,7 @@ import json
 import subprocess
 from collections.abc import Callable
 from enum import Enum
+from os import path
 from pathlib import Path
 
 import requests
@@ -51,6 +52,8 @@ def get_quizzes_from_api(
         params["categoryId"] = category_id
 
     response = requests.get(url, params=params, headers=headers)
+    response.raise_for_status()
+
     root_object = response.json()
     data = get_data_from_root_object(root_object)
     return data
@@ -80,6 +83,14 @@ def download_quiz_from_api(quiz_dict: dict) -> str:
 
     with quiz_path.open("w") as file:
         json.dump(quiz_dict, file)
+
+    relative_path = quiz_path.resolve().relative_to(
+        Path.cwd().resolve(),
+        walk_up=True,
+    )
+
+    print(f"Quiz saved as {relative_path}.")
+    print(f"Run './cli --file {relative_path}' to play quiz.")
 
     return quiz_path.name
 

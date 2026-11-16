@@ -7,7 +7,7 @@ from rich.prompt import IntPrompt
 from models import Question, Quiz
 from ui import (
     ScreenType,
-    generate_feedback,
+    generate_answer_feedback,
     generate_results_text,
     quiz_panel,
     style_solution_answer,
@@ -46,13 +46,16 @@ def show_intro(quiz: Quiz, console: Console):
     title = quiz.title
     main_text = f"Category: {quiz.categoryName}\nDifficulty: {quiz.difficulty.value}"
     top_text = f"Question {0}/{quiz.questionCount}"
+    quiz_description = (
+        [quiz.description] if quiz.description else ["No description provided."]
+    )
 
     console.print(
         quiz_panel(
             top_text,
             title,
             main_text,
-            [quiz.description],
+            quiz_description,
             ScreenType.INTRO,
         )
     )
@@ -65,7 +68,7 @@ def show_results(quiz: Quiz, answers: list[bool], console: Console):
         sum(answers), quiz.questionCount, quiz.difficulty, quiz.categoryName
     )
     correct_percentage = round((sum(answers) / quiz.questionCount) * 100)
-    body_text = [f"{correct_percentage}% correct answers"]
+    body_text = [f"{correct_percentage}% correct answers."]
 
     console.print(
         quiz_panel(
@@ -119,7 +122,7 @@ def pose(
     console.clear()
 
     # Feedback
-    feedback = generate_feedback(user_guess in correct_answers_numbers)
+    feedback = generate_answer_feedback(user_guess in correct_answers_numbers)
 
     solution_alternatives = []
 
@@ -149,7 +152,7 @@ def pose(
         )
     )
 
-    # handle better quitting
+    # handle better quitting ?
     if input("").strip().lower() == "q":
         sys.exit(1)
 
