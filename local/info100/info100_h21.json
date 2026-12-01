@@ -1,0 +1,1164 @@
+{
+  "id": "info100_h21",
+  "title": "INFO100 – exam 2021",
+  "categoryName": "INFO100",
+  "difficulty": "MEDIUM",
+  "tags": [
+    "INFO100",
+    "exam",
+    "2021",
+    "information systems",
+    "computing"
+  ],
+  "questionCount": 50,
+  "plays": 0,
+  "topic": "Information systems and computing",
+  "description": "All 41 multiple-choice, three true/false, and six open-ended questions from the 2021 exam. Questions 3 and 12 clarify overlapping wording so each has one correct answer. Questions 18 and 40 explain conflicts in the source. Open-ended explanations are suggested answers, not official model answers.",
+  "questions": [
+    {
+      "id": "info100_h21_q01",
+      "text": "Information, Information Technology and Information and Communication Technology relate to",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Information science studies information, its organization and use, and the technologies and practices around it.",
+      "answers": [
+        {
+          "id": "info100_h21_q01_a01",
+          "text": "Human Computer interaction (HCI)",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q01_a02",
+          "text": "Turing Machines",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q01_a03",
+          "text": "Information Science",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_h21_q02",
+      "text": "Punching cards to input information into a machine was first done",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Early tabulating machines read punched cards mechanically, making them a way to enter and process data.",
+      "answers": [
+        {
+          "id": "info100_h21_q02_a01",
+          "text": "using tabulating machines",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h21_q02_a02",
+          "text": "by hand",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q02_a03",
+          "text": "using magnetic disc",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h21_q03",
+      "text": "Which pair of tasks could a Turing machine perform?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "A Turing machine is a general model of computation and can perform computable operations such as multiplication and encryption algorithms.",
+      "answers": [
+        {
+          "id": "info100_h21_q03_a01",
+          "text": "encrypting",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q03_a02",
+          "text": "encrypting and multiplication",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h21_q03_a03",
+          "text": "multiplication",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h21_q04",
+      "text": "Claude Shannon developed",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Shannon's Mathematical Theory of Communication founded modern information theory and formalized communication and uncertainty.",
+      "answers": [
+        {
+          "id": "info100_h21_q04_a01",
+          "text": "mathematical logic",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q04_a02",
+          "text": "Mathematical Theory of Communication",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h21_q04_a03",
+          "text": "discrete mathematics",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h21_q05",
+      "text": "Tim Berners-Lee contributed to the development of",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Tim Berners-Lee created the World Wide Web and developed HTML as a language for structuring web documents.",
+      "answers": [
+        {
+          "id": "info100_h21_q05_a01",
+          "text": "HyperText Markup Language (HTML)",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h21_q05_a02",
+          "text": "CSS rules",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q05_a03",
+          "text": "Mathematical Theory of Communication",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h21_q06",
+      "text": "Random Access Memory (RAM) means",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Random access lets the processor access a memory location directly, in any order, rather than sequentially.",
+      "answers": [
+        {
+          "id": "info100_h21_q06_a01",
+          "text": "that the computer can refer to the memory locations based on the number of circuit chips",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q06_a02",
+          "text": "that the computer can refer to the memory locations according to the order decided by user",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q06_a03",
+          "text": "that the computer can refer to the memory locations in any order",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_h21_q07",
+      "text": "ENIAC was",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "ENIAC was an early general-purpose electronic computer, not a memory technology or a circuit component.",
+      "answers": [
+        {
+          "id": "info100_h21_q07_a01",
+          "text": "one of the first Random Access Memories (RAMs)",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q07_a02",
+          "text": "one of the first computers",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h21_q07_a03",
+          "text": "chip circuits",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h21_q08",
+      "text": "The required properties of an algorithm are",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The standard properties include specified input and output, definiteness, effectiveness, and finiteness so the procedure terminates.",
+      "answers": [
+        {
+          "id": "info100_h21_q08_a01",
+          "text": "input specified, output specified, effectiveness, definiteness",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q08_a02",
+          "text": "input specified, output specified, effectiveness, definiteness, finiteness",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h21_q08_a03",
+          "text": "input specified, output specified, effectiveness",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h21_q09",
+      "text": "Pseudocode is",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Pseudocode describes an algorithm's steps in structured, human-readable text without requiring a specific programming language.",
+      "answers": [
+        {
+          "id": "info100_h21_q09_a01",
+          "text": "a text-based detail of the steps of an algorithm",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h21_q09_a02",
+          "text": "a flowchart describing data structures",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q09_a03",
+          "text": "a program running on a smaller dataset to test the algorithm",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h21_q10",
+      "text": "Big-O notation is a measure of algorithmic complexity. It means",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Big-O expresses an upper-bound growth rate for resource use as input size increases, abstracting away constant factors.",
+      "answers": [
+        {
+          "id": "info100_h21_q10_a01",
+          "text": "how deep the algorithm is",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q10_a02",
+          "text": "how the algorithm scales when input size increases (or the order of growth)",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h21_q10_a03",
+          "text": "how user friendly the algorithm is",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h21_q11",
+      "text": "Assembly language is",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Assembly uses mnemonic instructions corresponding to machine operations, so the second option is the best fit. The source key marks the 1s-and-0s option, but that describes machine code, not assembly language.",
+      "answers": [
+        {
+          "id": "info100_h21_q11_a01",
+          "text": "easy to use",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q11_a02",
+          "text": "user friendly showing operations carried out by computer",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h21_q11_a03",
+          "text": "hard to understand (it is comprised of 1s and 0s)",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h21_q12",
+      "text": "High-level programming languages are",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "High-level languages use abstractions and syntax designed to be more readable and expressive for people than machine or assembly code.",
+      "answers": [
+        {
+          "id": "info100_h21_q12_a01",
+          "text": "more difficult than assembly languages",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q12_a02",
+          "text": "easy to understand for humans (they are similar to English)",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h21_q12_a03",
+          "text": "difficult to understand",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h21_q13",
+      "text": "Classes and objects are part of",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Object-oriented programming organizes software around classes and objects, which combine state and behaviour.",
+      "answers": [
+        {
+          "id": "info100_h21_q13_a01",
+          "text": "Structured Query Language (SQL)",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q13_a02",
+          "text": "object-oriented programming",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h21_q13_a03",
+          "text": "declarative programming",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h21_q14",
+      "text": "TCP/IP has an analogy with sending a letter because",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "TCP divides data into segments and reassembles them at the destination. IP addresses identify hosts, and routers forward packets. The postal analogy illustrates splitting and ordering.",
+      "answers": [
+        {
+          "id": "info100_h21_q14_a01",
+          "text": "it sends information using codes similarly to the postal services",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q14_a02",
+          "text": "it sends information in smaller packets just like letters that arrive at the destination separately and are then arranged in order",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h21_q14_a03",
+          "text": "it uses the same protocols as the postal service",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h21_q15",
+      "text": "Ethernet network works",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The party analogy illustrates shared-medium Ethernet: devices listen before transmitting, and access to the channel is coordinated to reduce collisions.",
+      "answers": [
+        {
+          "id": "info100_h21_q15_a01",
+          "text": "in the similar fashion like sending letters",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q15_a02",
+          "text": "none of the above; all depends on the hardware (Ethernet) and its capability to function without disturbance",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q15_a03",
+          "text": "uses party analogy (a party attendee tells a story, and everybody is listening without an interruption; when one story is over, another attendee starts with a new story and tells it without anybody interfering)",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_h21_q16",
+      "text": "Computer domains are",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Domain names are human-readable names that DNS maps to IP addresses. A domain name is not itself a numeric address.",
+      "answers": [
+        {
+          "id": "info100_h21_q16_a01",
+          "text": "numbers based on the series of numbers between (0-255)",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q16_a02",
+          "text": "not exactly the same as IP addresses, but have a similar function and use human-readable symbols",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h21_q16_a03",
+          "text": "the same as IP addresses, but the Internet uses numbers between (0-255)",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h21_q17",
+      "text": "A data model, user interface, and application model are basic components of a",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "A web application combines its data model, user interface, and application logic to provide an interactive service.",
+      "answers": [
+        {
+          "id": "info100_h21_q17_a01",
+          "text": "communication protocol",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q17_a02",
+          "text": "networking",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q17_a03",
+          "text": "web application",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_h21_q18",
+      "text": "What web is described as supporting a collection of knowledge that users can add to and use to find answers?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Web 2.0 describes interactive sites where users create and contribute content, such as wikis. Web 1.0 is more associated with mostly read-only pages. The 2021 answer key marks Web 1.0, but that conflicts with the question's clue about users adding knowledge.",
+      "answers": [
+        {
+          "id": "info100_h21_q18_a01",
+          "text": "Web 2.0",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h21_q18_a02",
+          "text": "Web 1.0",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q18_a03",
+          "text": "Semantic Web",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h21_q19",
+      "text": "'Constructs, a model, a method, an instantiation' are all elements of",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "These are general concepts used across information-systems development frameworks, not phases unique to one development method.",
+      "answers": [
+        {
+          "id": "info100_h21_q19_a01",
+          "text": "incremental phases in agile information system development",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q19_a02",
+          "text": "incremental phases in traditional information system development",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q19_a03",
+          "text": "IS system development framework (generally)",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_h21_q20",
+      "text": "A system-development team that includes product owners, users, and stakeholders is typically",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Agile teams work closely with product owners and stakeholders and incorporate feedback throughout development.",
+      "answers": [
+        {
+          "id": "info100_h21_q20_a01",
+          "text": "agile",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h21_q20_a02",
+          "text": "traditional",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q20_a03",
+          "text": "both of the above",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h21_q21",
+      "text": "Scrum is an example of what kind of system development?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Scrum is an agile framework organized around short sprints, frequent feedback, and an evolving product backlog.",
+      "answers": [
+        {
+          "id": "info100_h21_q21_a01",
+          "text": "both of the above",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q21_a02",
+          "text": "traditional",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q21_a03",
+          "text": "agile",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_h21_q22",
+      "text": "Database systems means",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "A database system includes both the organized data and the database management system (DBMS) used to define, query, and maintain it.",
+      "answers": [
+        {
+          "id": "info100_h21_q22_a01",
+          "text": "database + database management system",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h21_q22_a02",
+          "text": "object databases",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q22_a03",
+          "text": "relational database (tables + relations)",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h21_q23",
+      "text": "The literature mentions",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Database literature distinguishes several key categories, including primary, candidate, foreign, composite, and super keys. The exam key identifies at least seven.",
+      "answers": [
+        {
+          "id": "info100_h21_q23_a01",
+          "text": "three keys: primary, candidate, and alternate keys",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q23_a02",
+          "text": "at least 7 different kinds of database keys",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h21_q23_a03",
+          "text": "at least 10 different kinds of database keys",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h21_q24",
+      "text": "A foreign key connects",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "A foreign key in one table references a key in another table, usually within the same database, establishing a relationship between their rows.",
+      "answers": [
+        {
+          "id": "info100_h21_q24_a01",
+          "text": "two different databases from different database systems",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q24_a02",
+          "text": "two different tables containing data recorded in different languages",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q24_a03",
+          "text": "two different tables within the same database system",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_h21_q25",
+      "text": "What is the difference between a physical and logical database?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The logical database describes the data structure and relationships. The physical database is its implementation in storage. The source key marks option 1, but its claim that the logical database is 'not permanent' is inaccurate. Option 2 gives the standard distinction.",
+      "answers": [
+        {
+          "id": "info100_h21_q25_a01",
+          "text": "The physical database is implemented and can be accessed fast while the logical database is not permanent and can be retrieved based on the physical database.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q25_a02",
+          "text": "The physical database is implemented and can be accessed fast while the logical database is just the design of the physical database showing the main elements, database keys and operations.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h21_q25_a03",
+          "text": "They are the same.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h21_q26",
+      "text": "Resource Description Framework (RDF) is",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "RDF is a W3C framework for representing data as subject-predicate-object statements (triples), which can describe resources and their relationships.",
+      "answers": [
+        {
+          "id": "info100_h21_q26_a01",
+          "text": "a specification introduced by WWW used to describe subjects, objects and predicates in the data",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h21_q26_a02",
+          "text": "information about networks, people, and database systems",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q26_a03",
+          "text": "information on where to find the data",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h21_q27",
+      "text": "Tasks, Empirical Measurement, and Iterative Design are three approaches to",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Task-based testing, empirical measurement, and iterative design are common experimental approaches in HCI research.",
+      "answers": [
+        {
+          "id": "info100_h21_q27_a01",
+          "text": "usability of information systems",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q27_a02",
+          "text": "user satisfaction",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q27_a03",
+          "text": "experimental design in Human-Computer Interaction (HCI)",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_h21_q28",
+      "text": "The System Usability Scale (SUS) is a ten-item attitude Likert scale designed to assess usability. Which statement is correct?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "SUS has ten alternating positive and negative statements (five of each). The exam pairs it with the estimate that three users can reveal about 60% of usability problems.",
+      "answers": [
+        {
+          "id": "info100_h21_q28_a01",
+          "text": "It has 6 positive and 4 negative statements and needs 5 users to discover 60% of usability problems.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q28_a02",
+          "text": "It has 5 positive and 5 negative statements and needs 3 users to discover 60% of usability problems.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h21_q28_a03",
+          "text": "It has 5 positive and 5 negative statements and needs 5 users to discover 60% of usability problems.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h21_q29",
+      "text": "SUS scores above 70 are",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "A SUS score around 68 is a commonly cited average benchmark, so scores above 70 are generally considered acceptable, though interpretation depends on context.",
+      "answers": [
+        {
+          "id": "info100_h21_q29_a01",
+          "text": "acceptable",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h21_q29_a02",
+          "text": "very good",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q29_a03",
+          "text": "poor",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h21_q30",
+      "text": "Nielsen and Molich's rules of thumb are used to assess usability. Which option gives the complete list of areas?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The complete list used in this course covers user satisfaction, user experience, system support, learning and training, and interaction. Nielsen and Molich's heuristics provide principles for evaluating these areas, including feedback, consistency, error prevention, help, and learnability.",
+      "answers": [
+        {
+          "id": "info100_h21_q30_a01",
+          "text": "user satisfaction, user experience, system support, learning and training, interaction",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h21_q30_a02",
+          "text": "user satisfaction, user experience, system support, interaction",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q30_a03",
+          "text": "user satisfaction, user experience, system support",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h21_q31",
+      "text": "User-Centred Design (UCD) focuses on intended users and their needs throughout the design process. Which sequence gives its phases?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "UCD iterates through understanding the context, specifying both functional and non-functional user requirements, producing design solutions, and evaluating them with users.",
+      "answers": [
+        {
+          "id": "info100_h21_q31_a01",
+          "text": "Understand the context of use; Specify requirements (functional and non-functional); Produce design solutions; Evaluate the design.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h21_q31_a02",
+          "text": "Understand the context of use; Specify measures of user satisfaction; Produce design solutions; Evaluate the design.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q31_a03",
+          "text": "Understand the context of use; Specify requirements (functional); Produce design solutions; Evaluate the design.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h21_q32",
+      "text": "Cybersecurity stands for",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Cybersecurity comprises measures that protect computers, networks, and systems from unauthorized access, disruption, or attack. The other definitions concern privacy.",
+      "answers": [
+        {
+          "id": "info100_h21_q32_a01",
+          "text": "the principle that a person can enjoy perfect privacy by deciding not to reveal anything to anyone",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q32_a02",
+          "text": "the right of people to choose under what circumstances and to what extent they reveal themselves to others",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q32_a03",
+          "text": "measures taken to protect a computer or computer system against unauthorized access or attack",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_h21_q33",
+      "text": "Business-related privacy threats include",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The third option lists the business-related threats: employee surveillance and secondary use of business-collected information. Government spying is a separate governmental threat.",
+      "answers": [
+        {
+          "id": "info100_h21_q33_a01",
+          "text": "surveillance of employees and the use of business-related information for other purposes, and governmental spying on citizens",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q33_a02",
+          "text": "governmental spying on citizens and social-media surveillance",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q33_a03",
+          "text": "surveillance of employees and the use of business-related information for other purposes",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_h21_q34",
+      "text": "The standard eight-point list of OECD privacy principles is used to",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The OECD privacy principles guide responsible collection, use, security, access, and handling of personal information.",
+      "answers": [
+        {
+          "id": "info100_h21_q34_a01",
+          "text": "provide clear guidelines adopted for handling private information",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h21_q34_a02",
+          "text": "provide secure methods of surveillance of citizens",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q34_a03",
+          "text": "promote the OECD as the leader of privacy regulation",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h21_q35",
+      "text": "Cookies are used for",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Websites use cookies to remember state and preferences, and they can also be used to track a user's activity across pages or sites.",
+      "answers": [
+        {
+          "id": "info100_h21_q35_a01",
+          "text": "mobile phone tracking",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q35_a02",
+          "text": "information transmission",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q35_a03",
+          "text": "web tracking",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_h21_q36",
+      "text": "What is malware?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Malware is software designed for harmful or unauthorized activity. It includes viruses, worms, and exploit-based malicious programs. The source option lists examples rather than giving a complete definition.",
+      "answers": [
+        {
+          "id": "info100_h21_q36_a01",
+          "text": "Programs that contain code to reproduce itself and perform unauthorized activities.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q36_a02",
+          "text": "Programs that help tracking information.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q36_a03",
+          "text": "Programs that contain code to reproduce itself or reproduce itself and sends a copy to everyone on your contact list, as well as programs that take advantage of bugs in commercial software and perform unauthorized activities.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_h21_q37",
+      "text": "What is GDPR?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The GDPR is a binding European Union regulation governing the processing and protection of personal data.",
+      "answers": [
+        {
+          "id": "info100_h21_q37_a01",
+          "text": "The General Data Protection Regulation (GDPR) is new EU legislation.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h21_q37_a02",
+          "text": "The General Data Protection Regulation (GDPR) is a set of rules for designing privacy solutions.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q37_a03",
+          "text": "The General Data Protection Regulation (GDPR) is a new EU guideline for privacy.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h21_q38",
+      "text": "A system-development model is described as sequential, with each stage quality-assured and based on an agreed baseline, and no stage repeated. Which model is this?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Waterfall organizes development into sequential phases with formal handoffs and baselines.",
+      "answers": [
+        {
+          "id": "info100_h21_q38_a01",
+          "text": "rapid",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q38_a02",
+          "text": "incremental",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q38_a03",
+          "text": "waterfall",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_h21_q39",
+      "text": "'Spiral system development model has more structured modeling techniques and is better for bigger information systems/projects.'",
+      "type": "TRUE_FALSE",
+      "difficulty": "MEDIUM",
+      "explanation": "The exam key marks this false: spiral development is risk-driven and iterative, but the claim that it is better for large systems because it has more structured modeling techniques is not a defining or generally reliable distinction.",
+      "answers": [
+        {
+          "id": "info100_h21_q39_a01",
+          "text": "False",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h21_q39_a02",
+          "text": "True",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h21_q40",
+      "text": "The exam repeats the previous question: “Spiral system development model has more structure modeling techniques and is better for bigger information systems/projects.” Which option does the source key mark for this question?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The source key marks KAN BAN, although this question repeats the statement about the spiral model from question 39. Spiral development is iterative and risk-driven, so the repeated statement does not support Kanban. The item appears internally inconsistent, and the keyed choice is retained to represent the source marking.",
+      "answers": [
+        {
+          "id": "info100_h21_q40_a01",
+          "text": "KAN BAN",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h21_q40_a02",
+          "text": "Scrum",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h21_q41",
+      "text": "User stories are used to define requirements in",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "User stories are a lightweight requirement format commonly used in agile development to capture user goals and value.",
+      "answers": [
+        {
+          "id": "info100_h21_q41_a01",
+          "text": "agile development",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h21_q41_a02",
+          "text": "waterfall and other traditional methods of system development",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h21_q42",
+      "text": "The software development cycle has",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The course's software-development life cycle is organized into six stages, from planning and analysis through design, implementation, and maintenance.",
+      "answers": [
+        {
+          "id": "info100_h21_q42_a01",
+          "text": "6 stages",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h21_q42_a02",
+          "text": "3 stages relating to the product, process, people",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q42_a03",
+          "text": "8 stages",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h21_q43",
+      "text": "'Metamodeling and Use-Case are describing the exactly same things, only a bit differently.'",
+      "type": "TRUE_FALSE",
+      "difficulty": "MEDIUM",
+      "explanation": "A metamodel defines the concepts and rules of a modeling language. A use case describes interactions between actors and a system goal. They are different concepts.",
+      "answers": [
+        {
+          "id": "info100_h21_q43_a01",
+          "text": "False",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h21_q43_a02",
+          "text": "True",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h21_q44",
+      "text": "'Pair programming is better for bigger information systems/projects development.'",
+      "type": "TRUE_FALSE",
+      "difficulty": "MEDIUM",
+      "explanation": "Pair programming is a collaborative coding practice. Whether it suits a project depends on the work and team, not simply on project size.",
+      "answers": [
+        {
+          "id": "info100_h21_q44_a01",
+          "text": "True",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h21_q44_a02",
+          "text": "False",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_h21_q45",
+      "text": "What does HTML stand for? Explain what the purpose of HTML is and write a short valid HTML document with a title and a paragraph containing a description of what CSS and JavaScript are.",
+      "type": "OPEN_ENDED",
+      "difficulty": "HARD",
+      "explanation": "HTML stands for HyperText Markup Language. It structures the content of web pages. CSS controls presentation, while JavaScript adds behaviour and interactivity. For example:\n<!DOCTYPE html>\n<html>\n<head>\n  <title>Web technologies</title>\n</head>\n<body>\n  <p>CSS styles web pages, while JavaScript adds behaviour and interactivity.</p>\n</body>\n</html>\nA strong response should cover:\n- The correct expansion of HTML and its role in structuring page content.\n- The distinct purposes of CSS (presentation) and JavaScript (behaviour/interactivity).\n- A valid document structure with doctype, html, head/title, body, and a paragraph.",
+      "answers": [
+        {
+          "id": "info100_h21_q45_a01",
+          "text": "Yes",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h21_q45_a02",
+          "text": "No",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h21_q46",
+      "text": "What is the Agile Manifesto suggesting for software development? How should developers work according to it?",
+      "type": "OPEN_ENDED",
+      "difficulty": "MEDIUM",
+      "explanation": "The Agile Manifesto prioritizes individuals and interactions over processes and tools, working software over comprehensive documentation, customer collaboration over contract negotiation, and responding to change over following a plan. It still values the items on the right, but gives greater priority to those on the left. Developers deliver working software in short iterations, collaborate closely with customers, welcome changing requirements, and regularly reflect and adapt.\nA strong response should cover:\n- All four values and their 'over' comparisons.\n- Frequent delivery of working software and feedback.\n- Collaboration with customers and willingness to adapt plans as needs change.",
+      "answers": [
+        {
+          "id": "info100_h21_q46_a01",
+          "text": "Yes",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h21_q46_a02",
+          "text": "No",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h21_q47",
+      "text": "The internet is made up of clients and servers. Explain the difference between a client and a server, and describe how they communicate on the Web.",
+      "type": "OPEN_ENDED",
+      "difficulty": "MEDIUM",
+      "explanation": "A client is a program or device that requests a resource or service. A server provides it. For example, a browser sends an HTTP request for a page, and the web server returns an HTTP response that the browser renders.\nA strong response should cover:\n- The client's role in initiating requests and the server's role in responding/providing services.\n- A Web example such as a browser requesting a page from a web server.\n- Communication through application protocols such as HTTP, with a response sent back to the client.",
+      "answers": [
+        {
+          "id": "info100_h21_q47_a01",
+          "text": "Yes",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h21_q47_a02",
+          "text": "No",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h21_q48",
+      "text": "Explain what XML is and what purpose it serves. Write a valid XML file containing the name, age, and country of a person.",
+      "type": "OPEN_ENDED",
+      "difficulty": "HARD",
+      "explanation": "XML means Extensible Markup Language. It represents structured, self-describing data using user-defined tags and is useful for storing or exchanging data between systems. For example:\n<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<person>\n  <name>Jane Doe</name>\n  <age>20</age>\n  <country>Norway</country>\n</person>\nA strong response should cover:\n- XML's name and role in representing structured data.\n- Properly nested, matching tags and one root element.\n- Name, age, and country represented as elements with values.",
+      "answers": [
+        {
+          "id": "info100_h21_q48_a01",
+          "text": "Yes",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h21_q48_a02",
+          "text": "No",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h21_q49",
+      "text": "What is SQL?",
+      "type": "OPEN_ENDED",
+      "difficulty": "MEDIUM",
+      "explanation": "SQL stands for Structured Query Language. It is used to define and manipulate relational databases, including querying, inserting, updating, and deleting data, as well as creating database structures.\nA strong response should cover:\n- The expansion Structured Query Language.\n- Its use with relational databases.\n- Examples of its purpose, such as retrieving and changing data or defining tables.",
+      "answers": [
+        {
+          "id": "info100_h21_q49_a01",
+          "text": "Yes",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h21_q49_a02",
+          "text": "No",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h21_q50",
+      "text": "The tables Airport(Airport_code, Name, City, State) and Flight(Flight_number, Airline, Arrival_airport_code) are shown.\n1. Create table Flight. Assume that the Airport table above has been created. The arrival_airport_code is a string of three letters. The Flight_number is a string of at most five letters.\n2. Find all flight_number where airline = SAS.\n3. Find all cities where airline = 'Norwegian'. (You have to combine both tables to answer this.)",
+      "type": "OPEN_ENDED",
+      "difficulty": "HARD",
+      "explanation": "One possible solution is:\n1)\nCREATE TABLE Flight (\n  Flight_number VARCHAR(5),\n  Airline VARCHAR(255),\n  Arrival_airport_code CHAR(3)\n);\n\n2)\nSELECT Flight_number\nFROM Flight\nWHERE Airline = 'SAS';\n\n3)\nSELECT Airport.City\nFROM Airport\nJOIN Flight\n  ON Airport.Airport_code = Flight.Arrival_airport_code\nWHERE Flight.Airline = 'Norwegian';\nThe source schema gives no primary or foreign keys, so the CREATE TABLE example does not assume them. A foreign key can be added if Airport_code is defined as a key.\nA strong response should cover:\n- A Flight table with a maximum-five-character flight number and three-character airport code.\n- A SELECT query filtering Airline by the string 'SAS'.\n- A join on Airport_code = Arrival_airport_code and a filter for 'Norwegian', returning City.\n- Correct quoting of string literals and valid SQL syntax.",
+      "answers": [
+        {
+          "id": "info100_h21_q50_a01",
+          "text": "Yes",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h21_q50_a02",
+          "text": "No",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

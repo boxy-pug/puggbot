@@ -1,0 +1,1079 @@
+{
+  "id": "info125_eksamen_2024",
+  "title": "INFO125 – Eksamen 2024",
+  "categoryName": "INFO125",
+  "difficulty": "MEDIUM",
+  "tags": [
+    "INFO125",
+    "databaser",
+    "eksamen",
+    "SQL",
+    "ER-modell"
+  ],
+  "questionCount": 40,
+  "plays": 0,
+  "topic": "Databaser og datamodellering",
+  "description": "Alle 32 flervalgsoppgaver og de åtte poenggivende tekstoppgavene fra INFO125 H24. Kilden har ingen fasit; flervalgsvarene er vurdert faglig, og fritekstforklaringene er svarforslag, ikke offisiell fasit. Oppgave 36 (0 poeng) gir skjemaet som er lagt inn i oppgave 37–39, ikke en egen quizoppgave. Identiske duplikatalternativer i oppgave 1, 16 og 20 er slått sammen for at hvert spørsmål skal ha ett korrekt svar. Oppgave 40–41 beskriver diagram/problemstilling og viser til original-PDF-en.",
+  "questions": [
+    {
+      "id": "info125_eksamen_2024_q01",
+      "text": "Hva er en database?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "En database er en organisert samling av relaterte data. Alternativ b og c er gjentatt ordrett i PDF-en; den identiske duplikaten er tatt med én gang i quizen.",
+      "answers": [
+        {
+          "id": "info125_eksamen_2024_q01_a01",
+          "text": "En database er et fysisk lager for å lagre filer.",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q01_a02",
+          "text": "En database er en samling av relaterte data.",
+          "isCorrect": true
+        },
+        {
+          "id": "info125_eksamen_2024_q01_a04",
+          "text": "En database er en samling av urelaterte data.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info125_eksamen_2024_q02",
+      "text": "Hva er et DBMS (databasehåndteringssystem)?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Et DBMS er programvaren som lar brukere og applikasjoner definere, spørre, oppdatere og administrere databaser. Selve databasen er dataene; DBMS-et er verktøyet som håndterer dem.",
+      "answers": [
+        {
+          "id": "info125_eksamen_2024_q02_a01",
+          "text": "En maskinvareenhet som brukes til å lagre store mengder data.",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q02_a02",
+          "text": "Et programmeringsspråk som brukes til å utvikle databaseapplikasjoner.",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q02_a03",
+          "text": "Et programvareverktøy som forenkler opprettelse, administrasjon og bruk av databaser.",
+          "isCorrect": true
+        },
+        {
+          "id": "info125_eksamen_2024_q02_a04",
+          "text": "Et operativsystem for å administrere datamaskinressurser.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info125_eksamen_2024_q03",
+      "text": "Hva består et RDBMS (relasjonsdatabasehåndteringssystem) av?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Relasjonsdatabaser organiserer data i tabeller (relasjoner), med rader for poster og kolonner for attributter. Tabellene kan kobles gjennom nøkler.",
+      "answers": [
+        {
+          "id": "info125_eksamen_2024_q03_a01",
+          "text": "Samling av tabeller.",
+          "isCorrect": true
+        },
+        {
+          "id": "info125_eksamen_2024_q03_a02",
+          "text": "Samling av poster.",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q03_a03",
+          "text": "Samling av felt.",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q03_a04",
+          "text": "Samling av nøkler.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info125_eksamen_2024_q04",
+      "text": "Hvilken av følgende minner er flyktige?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "RAM er flyktig: innholdet går tapt når strømmen slås av. ROM, tape og diskbasert lagring (HDD/SSD) beholder data uten strøm.",
+      "answers": [
+        {
+          "id": "info125_eksamen_2024_q04_a01",
+          "text": "RAM (Random Access Memory)",
+          "isCorrect": true
+        },
+        {
+          "id": "info125_eksamen_2024_q04_a02",
+          "text": "Tape",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q04_a03",
+          "text": "ROM (Read-Only Memory)",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q04_a04",
+          "text": "HDD (Hard Disk Drive)",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q04_a05",
+          "text": "SDD (Solid State Drive)",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info125_eksamen_2024_q05",
+      "text": "Muligheten til å søke etter data, samt sette inn, slette og endre tupler, tilbys av",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "DML brukes til å hente og endre data, blant annet med SELECT, INSERT, UPDATE og DELETE. DDL definerer databasestrukturer; TCL styrer transaksjoner, og DCL håndterer tilgangsrettigheter.",
+      "answers": [
+        {
+          "id": "info125_eksamen_2024_q05_a01",
+          "text": "TCL (Transaction Control Language)",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q05_a02",
+          "text": "DCL (Data Control Language)",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q05_a03",
+          "text": "DDL (Data Definition Langauge)",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q05_a04",
+          "text": "DML (Data Manipulation Langauge)",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info125_eksamen_2024_q06",
+      "text": "Muligheten til å lage, endre og slette tabeller, skjemaer, visninger tilbys av",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "DDL definerer databaseobjekter. CREATE oppretter dem, ALTER endrer dem, og DROP fjerner dem. DML gjelder dataene som ligger i objektene.",
+      "answers": [
+        {
+          "id": "info125_eksamen_2024_q06_a01",
+          "text": "DML (Data Manipulation Langauge)",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q06_a02",
+          "text": "DDL (Data Definition Langauge)",
+          "isCorrect": true
+        },
+        {
+          "id": "info125_eksamen_2024_q06_a03",
+          "text": "DCL (Data Control Language)",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q06_a04",
+          "text": "TCL (Transaction Control Language)",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info125_eksamen_2024_q07",
+      "text": "Mesteparten av tiden er modifikasjonsavvik alvorlige nok til at tabeller bør normaliseres til",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "HARD",
+      "explanation": "Tredje normalform er et vanlig praktisk mål: den reduserer redundans og innsettings-, oppdaterings- og slettingsavvik ved å fjerne transitive avhengigheter mellom ikke-nøkkelattributter. BCNF er strengere og kan være aktuelt når 3NF ikke fjerner alle problematiske avhengigheter.",
+      "answers": [
+        {
+          "id": "info125_eksamen_2024_q07_a01",
+          "text": "1NF",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q07_a02",
+          "text": "3NF",
+          "isCorrect": true
+        },
+        {
+          "id": "info125_eksamen_2024_q07_a03",
+          "text": "2NF",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q07_a04",
+          "text": "BCNF",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info125_eksamen_2024_q08",
+      "text": "Hvordan påvirker normalisering duplisering av data i en database?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Normalisering deler data etter funksjonelle avhengigheter, slik at samme fakta ikke må gjentas i mange rader. Det reduserer redundans og dermed risikoen for at oppdateringer gir motstridende verdier; det betyr ikke nødvendigvis at all gjentakelse forsvinner.",
+      "answers": [
+        {
+          "id": "info125_eksamen_2024_q08_a01",
+          "text": "Eliminerer",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q08_a02",
+          "text": "Maksimerer",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q08_a03",
+          "text": "Øker",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q08_a04",
+          "text": "Reduserer",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info125_eksamen_2024_q09",
+      "text": "I relasjonsmodellen lages relasjoner mellom tabeller ved å bruke:",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "En fremmednøkkel viser til en nøkkel i en annen (eller samme) tabell og kobler dermed rader mellom tabeller. Den brukes også til å håndheve referanseintegritet.",
+      "answers": [
+        {
+          "id": "info125_eksamen_2024_q09_a01",
+          "text": "fremmednøkler.",
+          "isCorrect": true
+        },
+        {
+          "id": "info125_eksamen_2024_q09_a02",
+          "text": "sammensatte nøkler.",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q09_a03",
+          "text": "determinanter.",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q09_a04",
+          "text": "kandidatnøkler.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info125_eksamen_2024_q10",
+      "text": "En funksjonell avhengighet er et forhold mellom eller blant:",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "En funksjonell avhengighet X → Y sier at verdien av attributtet eller attributtsettet X bestemmer verdien av Y. For eksempel bestemmer et unikt studnr navnet til én student.",
+      "answers": [
+        {
+          "id": "info125_eksamen_2024_q10_a01",
+          "text": "tabeller.",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q10_a02",
+          "text": "attributter.",
+          "isCorrect": true
+        },
+        {
+          "id": "info125_eksamen_2024_q10_a03",
+          "text": "relasjoner.",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q10_a04",
+          "text": "rader.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info125_eksamen_2024_q11",
+      "text": "En nøkkel",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "En nøkkel identifiserer en rad entydig. Den kan bestå av én kolonne eller være sammensatt av flere kolonner.",
+      "answers": [
+        {
+          "id": "info125_eksamen_2024_q11_a01",
+          "text": "må alltid være sammensatt av to eller flere kolonner.",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q11_a02",
+          "text": "kan bare være én kolonne.",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q11_a03",
+          "text": "identifiserer en kolonne.",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q11_a04",
+          "text": "identifiserer en rad.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info125_eksamen_2024_q12",
+      "text": "Hvis attributtene A og B bestemmer (er determinant for) attributten C, er det også sant at:",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Gitt (A,B) → C er attributtsettet (A,B) determinanten for C. Det følger ikke at A eller B alene bestemmer C; begge kan være nødvendige sammen.",
+      "answers": [
+        {
+          "id": "info125_eksamen_2024_q12_a01",
+          "text": "C er en determinant.",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q12_a02",
+          "text": "B → C.",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q12_a03",
+          "text": "(A,B) er en sammensatt determinant.",
+          "isCorrect": true
+        },
+        {
+          "id": "info125_eksamen_2024_q12_a04",
+          "text": "A → C.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info125_eksamen_2024_q13",
+      "text": "Hvilken type entitet kan ikke eksistere i databasen med mindre en annen type entitet også eksisterer i databasen, men krever ikke at identifikatoren til den andre entiteten inkluderes som en del av dens egen identifikator?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "HARD",
+      "explanation": "Entiteten er eksistensavhengig av en annen, men har egen identifikator. Det skiller en ID-uavhengig entitet fra en ID-avhengig/svak entitet, som bruker identifikatoren til den overordnede entiteten som del av sin egen.",
+      "answers": [
+        {
+          "id": "info125_eksamen_2024_q13_a01",
+          "text": "Svak entitet",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q13_a02",
+          "text": "ID-uavhengig entitet",
+          "isCorrect": true
+        },
+        {
+          "id": "info125_eksamen_2024_q13_a03",
+          "text": "ID-avhengig entitet",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q13_a04",
+          "text": "Sterk entitet",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info125_eksamen_2024_q14",
+      "text": "Et attributt som navngir eller identifiserer entitetsforekomster er en:",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "En identifikator er et attributt eller attributtsett som skiller hver entitetsforekomst fra de andre, for eksempel studnr for studenter.",
+      "answers": [
+        {
+          "id": "info125_eksamen_2024_q14_a01",
+          "text": "attributt.",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q14_a02",
+          "text": "identifikator.",
+          "isCorrect": true
+        },
+        {
+          "id": "info125_eksamen_2024_q14_a03",
+          "text": "entitet.",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q14_a04",
+          "text": "relasjon.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info125_eksamen_2024_q15",
+      "text": "Hvilket av følgende er ikke et grunnleggende element i ER-modellen?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "ER-modellens grunnleggende byggeklosser er entiteter, relasjoner og attributter. Nøkler er viktige identifikatorer og begrensninger på attributter, men regnes ikke som en egen grunnleggende byggekloss her.",
+      "answers": [
+        {
+          "id": "info125_eksamen_2024_q15_a01",
+          "text": "Entiteter",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q15_a02",
+          "text": "Relasjoner",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q15_a03",
+          "text": "Primærnøkler",
+          "isCorrect": true
+        },
+        {
+          "id": "info125_eksamen_2024_q15_a04",
+          "text": "Attributter",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info125_eksamen_2024_q16",
+      "text": "Du kan legge til en rad ved hjelp av SQL i en database med hvilken av følgende?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "INSERT legger til nye rader i en tabell, vanligvis med INSERT INTO tabell (...) VALUES (...). PDF-en gjentar INSERT som alternativ d; duplikaten er fjernet i quizen.",
+      "answers": [
+        {
+          "id": "info125_eksamen_2024_q16_a01",
+          "text": "CREATE",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q16_a02",
+          "text": "INSERT",
+          "isCorrect": true
+        },
+        {
+          "id": "info125_eksamen_2024_q16_a03",
+          "text": "ADD",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info125_eksamen_2024_q17",
+      "text": "Kommandoen for å fjerne rader fra en tabell 'CUSTOMER' er:",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "DELETE FROM fjerner rader som oppfyller WHERE-vilkåret. DROP TABLE CUSTOMER fjerner derimot selve tabellen og strukturen dens.",
+      "answers": [
+        {
+          "id": "info125_eksamen_2024_q17_a01",
+          "text": "DELETE FROM CUSTOMER WHERE ...",
+          "isCorrect": true
+        },
+        {
+          "id": "info125_eksamen_2024_q17_a02",
+          "text": "UPDATE FROM CUSTOMER ...",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q17_a03",
+          "text": "REMOVE FROM CUSTOMER ...",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q17_a04",
+          "text": "DROP FROM CUSTOMER ...",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info125_eksamen_2024_q18",
+      "text": "Kommandoen for å eliminere en tabell fra en database er:",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "DROP TABLE fjerner tabellobjektet og dataene i det. DELETE fjerner rader, men lar tabellstrukturen bli stående.",
+      "answers": [
+        {
+          "id": "info125_eksamen_2024_q18_a01",
+          "text": "UPDATE TABLE CUSTOMER;",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q18_a02",
+          "text": "REMOVE TABLE CUSTOMER;",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q18_a03",
+          "text": "DELETE TABLE CUSTOMER;",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q18_a04",
+          "text": "DROP TABLE CUSTOMER;",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info125_eksamen_2024_q19",
+      "text": "ON UPDATE CASCADE sikrer hvilken av følgende?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Når en verdi i den refererte nøkkelen endres, oppdaterer ON UPDATE CASCADE tilsvarende fremmednøkkelverdier automatisk. Det bevarer referanseintegriteten mellom radene.",
+      "answers": [
+        {
+          "id": "info125_eksamen_2024_q19_a01",
+          "text": "Dataintegritet",
+          "isCorrect": true
+        },
+        {
+          "id": "info125_eksamen_2024_q19_a02",
+          "text": "Normalisering",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q19_a03",
+          "text": "Materialiserte visninger",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q19_a04",
+          "text": "Alle de andre",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info125_eksamen_2024_q20",
+      "text": "Hvilken av følgende er den riktige rekkefølgen av nøkkelord for SQL SELECT-setninger?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "En grunnleggende spørring skrives SELECT kolonner FROM tabell WHERE vilkår. Dette er syntaksrekkefølgen; databasen kan internt behandle delene i en annen logisk rekkefølge. PDF-en gjentar alternativ c som d, så duplikaten er tatt med én gang.",
+      "answers": [
+        {
+          "id": "info125_eksamen_2024_q20_a01",
+          "text": "SELECT, FROM, WHERE",
+          "isCorrect": true
+        },
+        {
+          "id": "info125_eksamen_2024_q20_a02",
+          "text": "FROM, WHERE, SELECT",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q20_a03",
+          "text": "WHERE, FROM,SELECT",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info125_eksamen_2024_q21",
+      "text": "HAVING-klausulen gjør hvilket av følgende?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "WHERE filtrerer rader før gruppering; HAVING filtrerer grupper etter GROUP BY, ofte med vilkår på aggregater som COUNT(*) eller SUM(amount).",
+      "answers": [
+        {
+          "id": "info125_eksamen_2024_q21_a01",
+          "text": "Fungerer som en WHERE-klausul, men brukes for rader i stedet for kolonner.",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q21_a02",
+          "text": "Fungerer som en WHERE-klausul, men brukes for grupper i stedet for rader.",
+          "isCorrect": true
+        },
+        {
+          "id": "info125_eksamen_2024_q21_a03",
+          "text": "Fungerer som en WHERE-klausul, men brukes for kolonner i stedet for grupper.",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q21_a04",
+          "text": "Fungerer akkurat som en WHERE-klausul.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info125_eksamen_2024_q22",
+      "text": "Hvilken av følgende sorterer rader i SQL?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "ORDER BY ordner resultat rad for rad etter én eller flere kolonner. GROUP BY samler rader i grupper for aggregater, men garanterer ikke sorteringsrekkefølge.",
+      "answers": [
+        {
+          "id": "info125_eksamen_2024_q22_a01",
+          "text": "ORDER BY",
+          "isCorrect": true
+        },
+        {
+          "id": "info125_eksamen_2024_q22_a02",
+          "text": "SORT BY",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q22_a03",
+          "text": "GROUP BY",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q22_a04",
+          "text": "ALIGN BY",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info125_eksamen_2024_q23",
+      "text": "Hva betyr \"utskalering\" (\"scaling out\")?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Utskalering (horisontal skalering) fordeler arbeidet på flere tjenere. Oppskalering (vertikal skalering) gir én tjener mer kapasitet, for eksempel flere CPU-er eller mer minne.",
+      "answers": [
+        {
+          "id": "info125_eksamen_2024_q23_a01",
+          "text": "Skalering ved å legge til flere tjenere",
+          "isCorrect": true
+        },
+        {
+          "id": "info125_eksamen_2024_q23_a02",
+          "text": "Skalering ved å bruke kraftigere tjerner",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info125_eksamen_2024_q24",
+      "text": "Hvilken fordel tilbyr en NoSQL-database sammenlignet med relasjonsdatabaser?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Mange NoSQL-systemer er laget for horisontal skalering og fleksible datamodeller, som kan passe store eller raskt skiftende datasett. Relasjonsdatabaser kan på sin side gi sterke integritetsregler og et rikt spørringsspråk.",
+      "answers": [
+        {
+          "id": "info125_eksamen_2024_q24_a01",
+          "text": "Streng referanseintegritet",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q24_a02",
+          "text": "Bedre støtte for komplekse spørringer",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q24_a03",
+          "text": "Bedre skalerbarhet og fleksibilitet",
+          "isCorrect": true
+        },
+        {
+          "id": "info125_eksamen_2024_q24_a04",
+          "text": "Fast dataskjemastruktur",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info125_eksamen_2024_q25",
+      "text": "Hvilken av følgende er ikke en type NoSQL-database?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Dokument-, nøkkel-verdi- og grafdatabaser er vanlige NoSQL-modeller. Relasjonsdatabaser organiserer data i tabeller med skjema og relasjoner.",
+      "answers": [
+        {
+          "id": "info125_eksamen_2024_q25_a01",
+          "text": "Dokumentbasert database",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q25_a02",
+          "text": "Nøkkel-verdi database",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q25_a03",
+          "text": "Grafdatabase",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q25_a04",
+          "text": "Relasjonsdatabase",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info125_eksamen_2024_q26",
+      "text": "Hvilken type NoSQL-database bruker JSON-lignende dokumenter for å lagre data?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Dokumentdatabaser lagrer poster som dokumenter, ofte JSON-lignende, der felt kan være nestet. Dette gir en fleksibel dokumentstruktur samtidig som feltene kan søkes på.",
+      "answers": [
+        {
+          "id": "info125_eksamen_2024_q26_a01",
+          "text": "Dokumentbasert database",
+          "isCorrect": true
+        },
+        {
+          "id": "info125_eksamen_2024_q26_a02",
+          "text": "Nøkkel-verdi database",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q26_a03",
+          "text": "Kolonnebasert",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q26_a04",
+          "text": "Grafdatabase",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info125_eksamen_2024_q27",
+      "text": "I hvilke av følgende scenarier er Master-Slave-replikasjonen mest nyttig for skalering:",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Slaver/replikaer kan ta imot lesespørringer, slik at leselast fordeles mellom flere noder. Skriving går vanligvis gjennom masteren og kan derfor bli en flaskehals.",
+      "answers": [
+        {
+          "id": "info125_eksamen_2024_q27_a01",
+          "text": "Skriveintensive applikasjoner",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q27_a02",
+          "text": "Både lese-og-skrive-intensive applikasjoner",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q27_a03",
+          "text": "Peer-to-peer-applikasjoner",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q27_a04",
+          "text": "Leseintensive applikasjoner",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info125_eksamen_2024_q28",
+      "text": "NoSQL-databaser kan ha fordeler fremfor relasjonsdatabaser i visse tilfeller på grunn av følgende egenskaper til NoSQL",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "De tre egenskapene kan være fordeler i passende NoSQL-systemer: fleksibelt skjema, håndtering av store datamengder og horisontal skalering på flere standardmaskiner. De er ikke like framtredende eller garantert i alle NoSQL-produkter.",
+      "answers": [
+        {
+          "id": "info125_eksamen_2024_q28_a01",
+          "text": "Alle de andre",
+          "isCorrect": true
+        },
+        {
+          "id": "info125_eksamen_2024_q28_a02",
+          "text": "ikke nødvendig å forhåndsdefinere et skjema",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q28_a03",
+          "text": "støtter Big Data i store volumer",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q28_a04",
+          "text": "støtter horisontal skalerbarhet med billigere maskinvaremaskiner",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info125_eksamen_2024_q29",
+      "text": "Hva står ACID for i databasesammenheng?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Atomicity gjør transaksjonen alt-eller-ingenting; Consistency bevarer databasebegrensninger; Isolation begrenser uønsket innblanding mellom samtidige transaksjoner; Durability gjør at en fullført transaksjon overlever feil.",
+      "answers": [
+        {
+          "id": "info125_eksamen_2024_q29_a01",
+          "text": "Asynchronous, Consistent, Independent, Durable",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q29_a02",
+          "text": "Access, Control, Integrity, Distribution",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q29_a03",
+          "text": "Allocation, Concurrency, Integrity, Dependability",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q29_a04",
+          "text": "Atomicity, Consistency, Isolation, Durability",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info125_eksamen_2024_q30",
+      "text": "Hva står \"CAP\" for relatert til distribuerte databaser?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "HARD",
+      "explanation": "CAP står for Consistency, Availability og Partition Tolerance. Under en nettverkspartisjon må et distribuert system avveie konsistente, oppdaterte svar mot å svare på alle forespørsler; CAP beskriver denne situasjonen, ikke et generelt valg av bare to egenskaper til enhver tid.",
+      "answers": [
+        {
+          "id": "info125_eksamen_2024_q30_a01",
+          "text": "Consistency, Availability, Partition Tolerance",
+          "isCorrect": true
+        },
+        {
+          "id": "info125_eksamen_2024_q30_a02",
+          "text": "Concurrency, Accuracy, Partitioning",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q30_a03",
+          "text": "Control, Access, Performance",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q30_a04",
+          "text": "Consistency, Availability, Persistence",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info125_eksamen_2024_q31",
+      "text": "Hvilken av følgende relasjonsalgebraoperasjoner brukes til å hente spesifikke kolonner fra en relasjon?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Projeksjon (π) velger kolonner/attributter. Seleksjon (σ) filtrerer rader etter et vilkår; join kobler rader fra relasjoner.",
+      "answers": [
+        {
+          "id": "info125_eksamen_2024_q31_a01",
+          "text": "Kartesisk produkt (×)",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q31_a02",
+          "text": "Seleksjon (σ)",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q31_a03",
+          "text": "Projeksjon (π)",
+          "isCorrect": true
+        },
+        {
+          "id": "info125_eksamen_2024_q31_a04",
+          "text": "Join (⋈)",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info125_eksamen_2024_q32",
+      "text": "Hvilken av følgende relasjonsalgebraoperasjoner brukes til å hente spesifikke rekker fra en relasjon?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Seleksjon (σ) beholder rader som oppfyller et predikat, omtrent som WHERE i SQL. Projeksjon (π) velger kolonner, omtrent som SELECT-listen.",
+      "answers": [
+        {
+          "id": "info125_eksamen_2024_q32_a01",
+          "text": "Projeksjon (π)",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q32_a02",
+          "text": "Join (⋈)",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q32_a03",
+          "text": "Kartesisk produkt (×)",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_eksamen_2024_q32_a04",
+          "text": "Seleksjon (σ)",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info125_eksamen_2024_q33",
+      "text": "Forklar forskjellen mellom et kartesisk produkt og join?",
+      "type": "OPEN_ENDED",
+      "difficulty": "MEDIUM",
+      "explanation": "Et kartesisk produkt kombinerer hver rad i den første relasjonen med hver rad i den andre; med m og n rader blir resultatet m×n rader. En join kobler rader etter en betingelse, for eksempel at fremmednøkkelen i én tabell matcher primærnøkkelen i en annen.\nEt godt svar bør få fram:\n- Kartesisk produkt lager alle mulige radkombinasjoner.\n- Join bruker en koblingsbetingelse til å finne relaterte rader.\n- En join kan forstås som et kartesisk produkt fulgt av seleksjon på betingelsen.",
+      "answers": [
+        {
+          "id": "info125_eksamen_2024_q33_a01",
+          "text": "Ja",
+          "isCorrect": true
+        },
+        {
+          "id": "info125_eksamen_2024_q33_a02",
+          "text": "Nei",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info125_eksamen_2024_q34",
+      "text": "Forklar kort normalformene 1NF, 2NF, 3NF og BCNF og gjerne med et lite eksempel.",
+      "type": "OPEN_ENDED",
+      "difficulty": "HARD",
+      "explanation": "1NF krever atomære feltverdier og ingen gjentatte grupper. 2NF krever 1NF og at hvert ikke-nøkkelattributt avhenger av hele kandidatnøkkelen, ikke bare en del av en sammensatt nøkkel. 3NF fjerner transitive avhengigheter mellom ikke-nøkkelattributter. BCNF er strengere: for enhver ikke-triviell funksjonell avhengighet må determinanten være en supernøkkel.\nEksempel: I OrderLine(order_id, product_id, product_name, quantity), med nøkkel (order_id, product_id), avhenger product_name bare av product_id. Det bryter 2NF; flytt produktnavnet til Product(product_id, product_name). Hvis en Student-tabell lagrer department_id og department_name, kan avhengigheten student_id → department_id → department_name gi et 3NF-problem; flytt avdelingsnavnet til Department.\nEt godt svar bør beskrive kravene til hver normalform og vise hvordan de reduserer redundans og endringsavvik.",
+      "answers": [
+        {
+          "id": "info125_eksamen_2024_q34_a01",
+          "text": "Ja",
+          "isCorrect": true
+        },
+        {
+          "id": "info125_eksamen_2024_q34_a02",
+          "text": "Nei",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info125_eksamen_2024_q35",
+      "text": "Anta at det er en fil kalt ORDER som inneholder hash-nøkkel orderNo inkludert poster (records) med følgende orderNo-verdier: 4268, 5658, 5581, 3159, 2044, 2705, 5302, 3099, 3101, 10097. Filen bruker 10 bøtter, nummerert 0 til 9. Hver bøtte er en disk-blokk og inneholder 2 poster. Last postene inn i filen i gitt rekkefølge ved hjelp av hash-funksjonen h(K) = K mod 10. (mod 10 gir det siste sifferet i tallet). Oppgave: Beregn for hver bøtte antall poster inne i bøtten.",
+      "type": "OPEN_ENDED",
+      "difficulty": "HARD",
+      "explanation": "Med h(K)=K mod 10 bestemmer siste siffer bøtten. I kilderekkefølgen blir plasseringene: 4268→8, 5658→8, 5581→1, 3159→9, 2044→4, 2705→5, 5302→2, 3099→9, 3101→1, 10097→7.\nAntall poster per bøtte:\n- 0: 0\n- 1: 2\n- 2: 1\n- 3: 0\n- 4: 1\n- 5: 1\n- 6: 0\n- 7: 1\n- 8: 2\n- 9: 2\nBøttekapasiteten er to poster, så ingen bøtte overskrider kapasiteten. Et godt svar viser enten hver nøkkel sin bøtte eller en korrekt opptelling av alle ti bøttene.",
+      "answers": [
+        {
+          "id": "info125_eksamen_2024_q35_a01",
+          "text": "Ja",
+          "isCorrect": true
+        },
+        {
+          "id": "info125_eksamen_2024_q35_a02",
+          "text": "Nei",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info125_eksamen_2024_q37",
+      "text": "Gitt følgende relasjonsmodell fra oppgave 36:\nStudent(studnr, name, phone)\nCourse(courseno, name)\nGrade(studnr, courseno, year, grade)\n\nSkriv SQL for å opprette tabellen Student. Anta at primærnøkkelen studnr er et heltall, name er en tekst med maksimalt 40 tegn og phone er en tekst med maksimalt 15 tegn. Gjør for øvrig dine egne antagelser ved oppretting av tabellen",
+      "type": "OPEN_ENDED",
+      "difficulty": "MEDIUM",
+      "explanation": "En mulig løsning er:\nCREATE TABLE Student (\n  studnr INTEGER PRIMARY KEY,\n  name VARCHAR(40) NOT NULL,\n  phone VARCHAR(15)\n);\n`studnr` er heltall og primærnøkkel; `VARCHAR(40)` og `VARCHAR(15)` setter makslengdene. NOT NULL på name er en rimelig antagelse, men andre eksplisitte og gyldige antagelser kan også godtas.\nEt godt svar bør ha en gyldig CREATE TABLE-setning, riktig primærnøkkel og datatyper/lengder som oppgaven angir.",
+      "answers": [
+        {
+          "id": "info125_eksamen_2024_q37_a01",
+          "text": "Ja",
+          "isCorrect": true
+        },
+        {
+          "id": "info125_eksamen_2024_q37_a02",
+          "text": "Nei",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info125_eksamen_2024_q38",
+      "text": "Gitt følgende relasjonsmodell fra oppgave 36:\nStudent(studnr, name, phone)\nCourse(courseno, name)\nGrade(studnr, courseno, year, grade)\n\nSkriv SQL for å sette inn karakteren A i kurset med kursnummer INFO125 for student med studnr 10000 i året 2024.",
+      "type": "OPEN_ENDED",
+      "difficulty": "MEDIUM",
+      "explanation": "En gyldig løsning er:\nINSERT INTO Grade (studnr, courseno, year, grade)\nVALUES (10000, 'INFO125', 2024, 'A');\nKolonnene og verdiene står i samme rekkefølge. Tekstverdier som kursnummer og karakter settes i enkle anførselstegn; tallverdier gjør det ikke.\nEt godt svar bruker INSERT INTO Grade og setter alle fire verdiene på de riktige kolonnene.",
+      "answers": [
+        {
+          "id": "info125_eksamen_2024_q38_a01",
+          "text": "Ja",
+          "isCorrect": true
+        },
+        {
+          "id": "info125_eksamen_2024_q38_a02",
+          "text": "Nei",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info125_eksamen_2024_q39",
+      "text": "Gitt følgende relasjonsmodell fra oppgave 36:\nStudent(studnr, name, phone)\nCourse(courseno, name)\nGrade(studnr, courseno, year, grade)\n\nSkriv en SQL-spørring for å finne studentnummer (studnr), navn (name) og telefonnummer (phone) til alle studentene med navnet Atle og som har karakteren A i INFO125.",
+      "type": "OPEN_ENDED",
+      "difficulty": "MEDIUM",
+      "explanation": "En mulig løsning er:\nSELECT S.studnr, S.name, S.phone\nFROM Student AS S\nJOIN Grade AS G ON G.studnr = S.studnr\nWHERE S.name = 'Atle'\n  AND G.grade = 'A'\n  AND G.courseno = 'INFO125';\nStudent og Grade kobles på studnr. Navn, karakter og kurs filtreres med WHERE; både karakter og kurs må passe.\nEt godt svar returnerer de tre etterspurte Student-kolonnene, kobler til Grade og bruker alle tre filtrene.",
+      "answers": [
+        {
+          "id": "info125_eksamen_2024_q39_a01",
+          "text": "Ja",
+          "isCorrect": true
+        },
+        {
+          "id": "info125_eksamen_2024_q39_a02",
+          "text": "Nei",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info125_eksamen_2024_q40",
+      "text": "Lag en relasjonsmodell for følgende EER-diagram.\n\nDiagrambeskrivelse: En Person-entitet har attributtene name (understreket som identifikator), age og gender. Person spesialiseres i Student med attributtet studid (understreket) og Lecturer med attributtet empid (understreket); sirkelen er merket d, altså disjunkte undertyper. Se originaloppgaven, oppgave 40, i div/eksamen/Exam_INFO125_24h.pdf for diagrammets fulle notasjon.",
+      "type": "OPEN_ENDED",
+      "difficulty": "HARD",
+      "explanation": "En mulig mapping som beholder de understrekede identifikatorene er:\nPerson(name PRIMARY KEY, age, gender)\nStudent(studid PRIMARY KEY, name UNIQUE REFERENCES Person(name))\nLecturer(empid PRIMARY KEY, name UNIQUE REFERENCES Person(name))\nHver undertype-rad viser til én Person, og UNIQUE hindrer at samme person forekommer to ganger i samme undertype. Markeringen d betyr at en person ikke kan være både Student og Lecturer. En annen vanlig mapping lar undertypene arve `name` som primærnøkkel; i begge tilfeller må koblingen til Person og disjunktheten bevares.\nEt godt svar bør representere overtypen og begge undertypene, bevare identifikatorene og relasjonene, og få med disjunkthetsbegrensningen.",
+      "answers": [
+        {
+          "id": "info125_eksamen_2024_q40_a01",
+          "text": "Ja",
+          "isCorrect": true
+        },
+        {
+          "id": "info125_eksamen_2024_q40_a02",
+          "text": "Nei",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info125_eksamen_2024_q41",
+      "text": "Lag en konseptuell datamodell for problemstillingen (miniverdenen) som gis i denne oppgaven. Du kan velge å bruke ER, EER eller UML som modelleringsspråk for å lage modellen.\n\nKort oppgavebeskrivelse: Modeller en database for en Yatzy-app som lagrer spill slik at de kan spilles av igjen. Hvert spill har 1–9 spillere med navn og unik e-postadresse; én spiller registrerer resultatene. Et spill har fem terninger med verdier 1–6, 15 runder og en Yatzy-blokk med 15 navngitte poengplasser. Hver spiller kan trille opptil tre ganger i hver runde, sette terninger til side og trille om igjen andre terninger; terninger som er satt til side kan også trilles på nytt i et senere forsøk. Modellen må lagre alle forsøk og terningkast for avspilling, hvilket resultat som ble ført på hvilken plass, og fortløpende rundenummer. Førte resultater kan ikke byttes senere. Ikke modeller spilleregler eller logikk; Sum, Bonus og Totalsum beregnes av appen og skal ikke lagres. Originalen viser Yatzy-blokker og har et eksempel på en runde med terningkast. Se div/eksamen/Exam_INFO125_24h.pdf, oppgave 41, for hele problemteksten, eksempel og bilder.",
+      "type": "OPEN_ENDED",
+      "difficulty": "EXPERT",
+      "explanation": "En mulig konseptuell modell bør inneholde Game, Player og en kobling mellom dem (med 1–9 deltakere per spill og en markering av hvem som fører resultatene). Hver spiller identifiseres med unik e-post og har navn. Modeller også de 15 rundene i rekkefølge, hvert terningforsøk (opptil tre per spiller per runde), verdien på hver av de fem terningene i hvert forsøk og hvilke terninger som holdes/trilles om. ScoreCardEntry kobler en spiller, en runde og en av de 15 poengplassene til sluttverdien som ble ført; en plass kan bare fylles én gang per spiller per spill.\nIkke lagre Sum, Bonus eller Totalsum, siden appen beregner dem. Ikke modeller hvordan Yatzy-reglene avgjør poeng; oppgaven ber om å lagre spillets gang og dataene som trengs for å vise den igjen.\nEt godt svar bør vise entiteter, identifikatorer, relasjoner og kardinaliteter; lagre alle kast/terningverdier og sekvensen; knytte hvert sluttresultat til spiller, runde og poengplass; og holde automatisk beregnede summer utenfor databasen.",
+      "answers": [
+        {
+          "id": "info125_eksamen_2024_q41_a01",
+          "text": "Ja",
+          "isCorrect": true
+        },
+        {
+          "id": "info125_eksamen_2024_q41_a02",
+          "text": "Nei",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1414 @@
+{
+  "id": "info100_oppsummering_forelesning_7_12",
+  "title": "INFO100 – Oppsummering forelesning 7–12",
+  "categoryName": "INFO100",
+  "difficulty": "MEDIUM",
+  "tags": [
+    "INFO100",
+    "oppsummering",
+    "forelesning 7–12",
+    "databaser",
+    "UX",
+    "systemutvikling",
+    "personvern",
+    "UML"
+  ],
+  "questionCount": 48,
+  "plays": 0,
+  "topic": "Forelesning 7–12: informasjonssystemer, databaser, HCI, utvikling, personvern og UML",
+  "description": "Del 2 av 3. Oppsummering og eksamensøving for forelesning 7–12: informasjonssystemer, grunnleggende databaser og SQL, brukbarhet og UX, systemutvikling, personvern og UML-modeller. Forklaringene utdyper sentrale begreper. Øvingsmateriale, ikke offisiell eksamen eller fasit.",
+  "questions": [
+    {
+      "id": "info100_f14_p33_q01",
+      "text": "Et universitet installerer et velfungerende romreservasjonssystem, men ansatte bruker det ikke fordi arbeidsrutinene og opplæringen ikke er tilpasset. Hva viser situasjonen om informasjonssystemer?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Et informasjonssystem er mer enn teknologien alene; det omfatter også mennesker, informasjon og arbeidsprosesser. Derfor kan en teknisk løsning fungere, men likevel ikke lykkes uten organisatorisk og menneskelig tilpasning.",
+      "answers": [
+        {
+          "id": "info100_f14_p33_q01_a01",
+          "text": "Arbeidsprosesser og opplæring kan aldri påvirke bruken av teknologi.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p33_q01_a02",
+          "text": "Et informasjonssystem er bare maskinvaren som står i serverrommet.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p33_q01_a03",
+          "text": "Et informasjonssystem avhenger av samspill mellom teknologi, mennesker og arbeidsprosesser.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p33_q01_a04",
+          "text": "Hvis systemet virker teknisk, vil alle ansatte automatisk bruke det.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p33_q02",
+      "text": "Et informasjonssystem ved et universitet håndterer studentopplysninger gjennom flere arbeidsprosesser. Hvilken beskrivelse oppsummerer best hva et informasjonssystem gjør?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Et informasjonssystem støtter innsamling, lagring, behandling, distribusjon og bruk av informasjon i en organisasjon. Det handler derfor om hvordan informasjon inngår i arbeid og beslutninger, ikke bare om teknologien som lagrer dataene.",
+      "answers": [
+        {
+          "id": "info100_f14_p33_q02_a01",
+          "text": "Det er bare programvaren, mens brukere og arbeidsprosesser står utenfor systemet.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p33_q02_a02",
+          "text": "Det består bare av menneskene som bruker universitetets tjenester.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p33_q02_a03",
+          "text": "Det lagrer data, men behandler eller distribuerer dem aldri.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p33_q02_a04",
+          "text": "Det støtter innsamling, lagring, behandling, distribusjon og bruk av informasjon.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p34_q01",
+      "text": "I et prosjekt brukes begrepene «Student» og «Emne», og en tegning viser hvordan studentene kan melde seg på emner. Hva er forholdet mellom disse begrepene i utviklingsrammeverket?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Konstruksjoner er begrepene man bruker for å snakke om et system, for eksempel Student og Emne. En modell beskriver sammenhenger mellom slike begreper, som koblingen mellom studenter og emner.",
+      "answers": [
+        {
+          "id": "info100_f14_p34_q01_a01",
+          "text": "«Student» og «Emne» er konstruksjoner, og tegningen er en modell av sammenhengen deres.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p34_q01_a02",
+          "text": "«Student» og «Emne» er modeller, og tegningen er metoden for å utvikle systemet.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p34_q01_a03",
+          "text": "Tegningen er en konkret instans av systemet som allerede er tatt i bruk.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p34_q01_a04",
+          "text": "«Student» og «Emne» er konkrete instanser, og tegningen er en utviklingsmetode.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p34_q02",
+      "text": "Et system for emnepåmelding består av ansatte og studenter, student- og emnedata, programvare og rutiner for å godkjenne påmelding. Hvilken konklusjon passer best?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Informasjonssystemets komponenter omfatter mennesker, data, programvare eller teknologi og prosesser. Eksemplet viser at systemet ikke kan beskrives bare som programvaren.",
+      "answers": [
+        {
+          "id": "info100_f14_p34_q02_a01",
+          "text": "Mennesker og rutiner hører aldri til et informasjonssystem.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p34_q02_a02",
+          "text": "Alle disse delene bidrar til informasjonssystemet.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p34_q02_a03",
+          "text": "Bare programvaren er en del av informasjonssystemet.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p34_q02_a04",
+          "text": "Data kan ikke være en komponent når et system brukes av mennesker.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p35_q01",
+      "text": "Et utviklingsteam har analysert brukernes behov og krav. Hva er den mest naturlige neste fasen i en vanlig beskrivelse av systemutvikling?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Etter planlegging og analyse av krav følger design, der løsningen planlegges mer konkret før implementering. Senere faser omfatter blant annet testing, innføring og vedlikehold.",
+      "answers": [
+        {
+          "id": "info100_f14_p35_q01_a01",
+          "text": "Innføring av systemet hos brukerne.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p35_q01_a02",
+          "text": "Implementering av løsningen.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p35_q01_a03",
+          "text": "Design av løsningen.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p35_q01_a04",
+          "text": "Testing av løsningen.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p35_q02",
+      "text": "Et team lager en første versjon av en tjeneste, får tilbakemeldinger fra brukere og forbedrer løsningen i flere korte runder. Hvilken utviklingsmåte passer best?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Iterative og agile tilnærminger legger vekt på å utvikle og forbedre løsningen gjennom flere runder. Agile arbeidsformer bruker ofte korte sykluser og kontinuerlig tilbakemelding, i motsetning til en helt fast sekvens der alt planlegges ferdig først.",
+      "answers": [
+        {
+          "id": "info100_f14_p35_q02_a01",
+          "text": "En fossefallsmodell med planlagte, sekvensielle faser.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p35_q02_a02",
+          "text": "En trinnvis utviklingsmåte der tilbakemeldinger først brukes etter innføringen.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p35_q02_a03",
+          "text": "En prototypingstilnærming der førsteutkast ikke brukes til videre forbedringer.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p35_q02_a04",
+          "text": "En iterativ eller agil tilnærming med korte utviklingsrunder og tilbakemeldinger.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p36_q01",
+      "text": "Et nytt rombookingsystem virker teknisk sett, men ansatte bruker det sjelden fordi arbeidsrutinene deres ikke passer med løsningen. Hva viser situasjonen best?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Et informasjonssystem er mer enn programvare: det kobler sammen mennesker, teknologi, informasjon og arbeidsprosesser. En løsning kan derfor fungere teknisk, men likevel ikke fungere godt som system dersom den ikke passer med brukernes arbeid.",
+      "answers": [
+        {
+          "id": "info100_f14_p36_q01_a01",
+          "text": "At informasjonssystemet må forstås som samspill mellom mennesker, teknologi, informasjon og prosesser.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p36_q01_a02",
+          "text": "Teknisk stabilitet er tilstrekkelig for at ansatte skal ta et system i bruk.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p36_q01_a03",
+          "text": "Arbeidsrutinene bør endres automatisk for å passe programvaren, uten å undersøke arbeidet.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p36_q01_a04",
+          "text": "Informasjonssystemet består av programvaren; ansatte og arbeidsprosesser er eksterne forhold.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p36_q02",
+      "text": "Et universitet innfører et system for emnepåmelding. Hvilken beskrivelse viser best at dette er et informasjonssystem og ikke bare et teknisk produkt?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Et informasjonssystem oppstår i samspillet mellom mennesker, teknologi, informasjon og prosesser. Påmeldingstjenesten omfatter derfor både brukerne, emneopplysningene, den digitale løsningen og rutinene for å melde seg opp.",
+      "answers": [
+        {
+          "id": "info100_f14_p36_q02_a01",
+          "text": "Det består bare av serverne som kjører påmeldingsprogrammet.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p36_q02_a02",
+          "text": "Det omfatter studenter og ansatte, emneinformasjon, teknologi og rutinene for påmelding.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p36_q02_a03",
+          "text": "Det består bare av studentenes personopplysninger, uavhengig av hvordan de brukes.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p36_q02_a04",
+          "text": "Det er et informasjonssystem bare dersom alle brukerne er tekniske eksperter.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p38_q01",
+      "text": "Et universitet bruker et databasesystem for studentinformasjon. Hvilken beskrivelse skiller best mellom databasen og DBMS-et?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Databasen er selve samlingen av lagrede data. DBMS-et er programvaren som gjør det mulig å lagre, hente og administrere disse dataene.",
+      "answers": [
+        {
+          "id": "info100_f14_p38_q01_a01",
+          "text": "Databasen og DBMS-et er to navn på den samme enkeltopplysningen.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p38_q01_a02",
+          "text": "Databasen brukes bare til sikkerhetskopier, mens DBMS-et lagrer alle studentdata permanent.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p38_q01_a03",
+          "text": "Databasen lagrer dataene, mens DBMS-et håndterer lagring, henting og administrasjon.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p38_q01_a04",
+          "text": "DBMS-et er samlingen av tabeller, mens databasen er programmet som viser dem.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p38_q02",
+      "text": "En tabell inneholder én rad per student. Hva er den viktigste grunnen til å ha en primærnøkkel i tabellen?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "En primærnøkkel gir hver rad en entydig identifikator. Da kan en bestemt student finnes igjen uten å forveksles med andre, også når navn eller andre opplysninger er like.",
+      "answers": [
+        {
+          "id": "info100_f14_p38_q02_a01",
+          "text": "Den viser til en rad i en annen tabell.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p38_q02_a02",
+          "text": "Den kan gjøre oppslag raskere, men identifiserer ikke nødvendigvis en rad.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p38_q02_a03",
+          "text": "Den er en mulig unik identifikator før primærnøkkel velges.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p38_q02_a04",
+          "text": "Den identifiserer hver rad entydig.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p39_q01",
+      "text": "En database har en Student-tabell og en Emne-tabell. Student-tabellen inneholder en verdi som viser til et emne i Emne-tabellen. Hva er den vanligste rollen til denne verdien?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "En fremmednøkkel viser fra én tabell til en nøkkel i en annen tabell. Slik kan data knyttes sammen uten at alle opplysninger om emnet må gjentas i studenttabellen.",
+      "answers": [
+        {
+          "id": "info100_f14_p39_q01_a01",
+          "text": "Å koble en rad til en relevant rad i en annen tabell.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p39_q01_a02",
+          "text": "Å erstatte behovet for primærnøkler i begge tabellene.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p39_q01_a03",
+          "text": "Å gjøre raden til den eneste raden databasen kan lagre.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p39_q01_a04",
+          "text": "Å sortere tabellene automatisk etter alfabetet.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p39_q02",
+      "text": "En avdeling lagrer samme kontaktadresse for en person i mange ulike rader. Adressen blir noen ganger oppdatert ett sted, men ikke de andre. Hvilken idé fra normalisering kan redusere dette problemet?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Normalisering søker å redusere unødvendig gjentakelse ved å lagre en opplysning ett egnet sted. Da blir det mindre risiko for at kopier av samme fakta kommer i konflikt.",
+      "answers": [
+        {
+          "id": "info100_f14_p39_q02_a01",
+          "text": "Gjenta opplysningen i flere tabeller for å unngå at relaterte tabeller må kobles sammen.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p39_q02_a02",
+          "text": "Organiser data slik at unødvendig gjentakelse av samme opplysning reduseres.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p39_q02_a03",
+          "text": "Fjern nøkler slik at alle opplysninger blir lagret uavhengig av hverandre.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p39_q02_a04",
+          "text": "Samle alle felt i én tekstkolonne slik at oppdatering av flere rader ikke er nødvendig.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p40_q01",
+      "text": "En ansatt vil vise navnene på studentene som er registrert i en tabell, uten å endre dataene. Hvilken SQL-kommando er mest relevant?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "SELECT brukes til å hente eller vise data som allerede finnes i en database. INSERT legger til nye data, mens UPDATE endrer eksisterende data.",
+      "answers": [
+        {
+          "id": "info100_f14_p40_q01_a01",
+          "text": "INSERT",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p40_q01_a02",
+          "text": "UPDATE",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p40_q01_a03",
+          "text": "SELECT",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p40_q01_a04",
+          "text": "DELETE",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p40_q02",
+      "text": "Hvilken påstand beskriver en grunnleggende forskjell mellom relasjonsdatabaser og mange NoSQL-databaser?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Relasjonsdatabaser organiserer data i tabeller med rader og kolonner. NoSQL er en samlebetegnelse for databaser som også kan organisere data som for eksempel nøkkel-verdi-par, grafer eller objekter.",
+      "answers": [
+        {
+          "id": "info100_f14_p40_q02_a01",
+          "text": "Relasjonsdatabaser kan ikke koble tabeller, mens NoSQL-databaser alltid kan det.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p40_q02_a02",
+          "text": "NoSQL betyr at databasen aldri har struktur eller skjema.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p40_q02_a03",
+          "text": "Relasjonsdatabaser fungerer bare lokalt, mens NoSQL krever internett.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p40_q02_a04",
+          "text": "Relasjonsdatabaser organiserer data i tabeller, mens NoSQL-databaser kan bruke andre strukturer.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p41_q01",
+      "text": "En nettbutikk lagrer kundeadressen på nytt i hver ordre, noe som gir mange kopier av samme opplysning. Hvilken databaseutforming støtter best normalisering og tydelig kobling mellom data?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Normalisering reduserer unødvendig gjentakelse ved å lagre hver opplysning på et passende sted. En egen kundetabell kan identifisere kunden med en primærnøkkel, mens ordretabellen bruker en fremmednøkkel til å vise til kunden.",
+      "answers": [
+        {
+          "id": "info100_f14_p41_q01_a01",
+          "text": "Lagre kunder og ordrer hver for seg, identifisere hver kunde med en primærnøkkel og knytte ordrene til kunden med en fremmednøkkel.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p41_q01_a02",
+          "text": "Fjerne kundetabellen, siden relasjonsdatabaser ikke kan koble sammen tabeller.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p41_q01_a03",
+          "text": "Bruke kundens adresse som eneste nøkkel i alle tabeller og kopiere den ved hver oppdatering.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p41_q01_a04",
+          "text": "Lagre kundeadressen i alle ordrene og slette alle identifikatorer.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p41_q02",
+      "text": "En ansatt skal legge inn en ny studentrad i en eksisterende tabell. Hvilken grunnleggende SQL-kommando brukes til å legge til nye data?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "INSERT INTO brukes til å legge til nye rader i en eksisterende tabell. SELECT henter data, UPDATE endrer rader som allerede finnes, og DELETE fjerner rader.",
+      "answers": [
+        {
+          "id": "info100_f14_p41_q02_a01",
+          "text": "SELECT",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p41_q02_a02",
+          "text": "INSERT INTO",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p41_q02_a03",
+          "text": "DELETE",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p41_q02_a04",
+          "text": "UPDATE",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p43_q01",
+      "text": "En student som aldri har brukt en app, klarer raskt å finne fram til funksjonen for å reservere et rom. Hvilken side ved brukbarhet illustreres særlig godt?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Lærbarhet handler om hvor lett nye brukere kan forstå og begynne å bruke et system. At studenten raskt finner fram, tyder på at systemet er lett å lære.",
+      "answers": [
+        {
+          "id": "info100_f14_p43_q01_a01",
+          "text": "Effektivitet",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p43_q01_a02",
+          "text": "Nytteverdi",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p43_q01_a03",
+          "text": "Lærbarhet",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p43_q01_a04",
+          "text": "Brukertilfredshet",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p43_q02",
+      "text": "Et system lar brukerne fullføre oppgaver effektivt, men mange synes likevel at det føles frustrerende og lite tillitvekkende. Hvilket skille er mest relevant?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Brukbarhet handler blant annet om hvor effektivt og lett systemet støtter oppgavene. Brukeropplevelse (UX) omfatter hvordan det oppleves å bruke systemet, så en god side ved brukbarhet garanterer ikke at hele opplevelsen er positiv.",
+      "answers": [
+        {
+          "id": "info100_f14_p43_q02_a01",
+          "text": "Brukbarhet og UX er identiske begreper, og begge handler bare om hvor raskt systemet svarer.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p43_q02_a02",
+          "text": "Brukbarhet handler om visuelle valg, mens UX bare handler om databasens struktur.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p43_q02_a03",
+          "text": "God brukbarhet sikrer at alle brukere opplever løsningen på samme måte.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p43_q02_a04",
+          "text": "Brukbarhet og UX er nært beslektet, men UX omfatter også den opplevde erfaringen.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p44_q01",
+      "text": "Et team skal lage en ny tjeneste for timeplanlegging. Hvilken arbeidsmåte er best i tråd med brukersentrert design?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Brukersentrert design tar utgangspunkt i brukernes behov og mål. Ved å involvere brukerne gjennom designarbeidet kan teamet oppdage om løsningen faktisk støtter oppgavene deres.",
+      "answers": [
+        {
+          "id": "info100_f14_p44_q01_a01",
+          "text": "Undersøke brukernes behov og involvere dem gjennom designprosessen.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p44_q01_a02",
+          "text": "La utviklerne bestemme alle funksjoner før noen brukere får se løsningen.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p44_q01_a03",
+          "text": "Velge design ut fra hva som er enklest å programmere, uavhengig av oppgavene.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p44_q01_a04",
+          "text": "Utsette all kontakt med brukerne til systemet er ferdig og tatt i bruk.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p44_q02",
+      "text": "To personer bruker den samme nettjenesten, men den ene opplever den som enkel og trygg, mens den andre opplever den som forvirrende. Hva viser dette best?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Brukeropplevelse handler om hvordan det oppleves å bruke et system, og ulike brukere kan oppleve det samme systemet forskjellig. Forskjeller i erfaring, behov og situasjon kan påvirke opplevelsen.",
+      "answers": [
+        {
+          "id": "info100_f14_p44_q02_a01",
+          "text": "UX bestemmes av systemets funksjoner alene, uavhengig av brukernes mål og erfaring.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p44_q02_a02",
+          "text": "UX kan variere mellom brukere selv når systemet er det samme.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p44_q02_a03",
+          "text": "Hvis to personer bruker samme versjon, må opplevelsen deres være den samme.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p44_q02_a04",
+          "text": "Brukeropplevelsen kan bare variere hvis personene bruker ulike enheter eller databaser.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p45_q01",
+      "text": "Før en app for timeplanlegging lanseres, lar utviklerne studenter utføre vanlige oppgaver mens teamet observerer. Hva er hovedformålet med denne evalueringen?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Testing med brukere viser hvordan løsningen fungerer i faktiske oppgaver, og kan avdekke misforståelser eller hindringer før lansering. Evaluering brukes til å vurdere og forbedre designet, ikke bare til å bekrefte at det teknisk sett starter.",
+      "answers": [
+        {
+          "id": "info100_f14_p45_q01_a01",
+          "text": "Måle serverens responstid og kapasitet før appen lanseres.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p45_q01_a02",
+          "text": "Kontrollere kravoppfyllelse uten å observere studentenes bruk av appen.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p45_q01_a03",
+          "text": "Avdekke brukernes utfordringer og vurdere designet før lansering.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p45_q01_a04",
+          "text": "Finne hvilken funksjon studentene foretrekker uten å følge oppgaveutførelsen.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p45_q02",
+      "text": "En offentlig tjeneste skal kunne brukes av personer med ulike sanse- og bevegelsesforutsetninger. Hvilket designmål støtter dette best?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Universell utforming og inkluderende design søker å gjøre løsninger tilgjengelige for flere mennesker med ulike forutsetninger. Det betyr å ta tilgjengelighet med i utformingen, ikke å behandle det som et tillegg for noen få.",
+      "answers": [
+        {
+          "id": "info100_f14_p45_q02_a01",
+          "text": "Tilby en alternativ tilgjengelig versjon bare etter at brukeren ber om den.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p45_q02_a02",
+          "text": "Vurdere tilgjengelighet etter lansering, når hovedfunksjonene er ferdig utformet.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p45_q02_a03",
+          "text": "Utforme for én sanse- og bevegelsesmåte og forvente at alle bruker samme løsning.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p45_q02_a04",
+          "text": "Utforme tjenesten tilgjengelig og inkluderende for brukere med ulike forutsetninger.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p46_q01",
+      "text": "En student skal finne og laste ned forelesningsnotater i et læringssystem. Hva tyder mest på at funksjonen har god brukbarhet?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Brukbarhet handler blant annet om hvor effektivt og lettlært brukere kan utføre oppgaver. Når studenten finner og laster ned notatene uten unødvendige hindringer, støtter funksjonen brukerens mål på en god måte.",
+      "answers": [
+        {
+          "id": "info100_f14_p46_q01_a01",
+          "text": "Funksjonen er effektiv å bruke, lett å lære og hjelper studenten med oppgaven.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p46_q01_a02",
+          "text": "Funksjonen krever mange steg, men har et avansert utseende.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p46_q01_a03",
+          "text": "Funksjonen har mange valg, selv om brukeren ikke finner notatene.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p46_q01_a04",
+          "text": "Funksjonen fungerer bare for utviklerne som laget den.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p46_q02",
+      "text": "Et utviklingsteam lager en ny app for studenter. Hvilken arbeidsmåte er mest i tråd med brukersentrert design og god UX?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Brukersentrert design tar utgangspunkt i brukernes behov og mål og involverer dem gjennom designarbeidet. UX handler om den samlede opplevelsen ved bruk, og testing med studenter kan avdekke om løsningen faktisk fungerer for dem.",
+      "answers": [
+        {
+          "id": "info100_f14_p46_q02_a01",
+          "text": "Innhente brukerinnspill etter at kravene og funksjonene allerede er fastlagt.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p46_q02_a02",
+          "text": "Involver studenter underveis, forstå målene deres og bruk tilbakemelding til å forbedre løsningen.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p46_q02_a03",
+          "text": "La brukerne prøve løsningen, men ikke bruke observasjonene til å endre designet.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p46_q02_a04",
+          "text": "Prioritere programmørens arbeidsflyt framfor brukernes mål og tilbakemeldinger.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p48_q01",
+      "text": "Et nytt informasjonssystem fungerer teknisk sett, men ansatte tar det ikke i bruk fordi arbeidsrutinene deres ikke er vurdert. Hva er den beste lærdommen for systemutvikling?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Systemutvikling handler om mer enn programmering: mennesker, organisasjoner, arbeidsprosesser og teknologi må fungere sammen. En teknisk løsning alene sikrer derfor ikke at systemet blir nyttig eller tatt i bruk.",
+      "answers": [
+        {
+          "id": "info100_f14_p48_q01_a01",
+          "text": "Teknisk kvalitet er hovedmålet; arbeidsrutiner kan vurderes etter at programvaren er ferdig.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p48_q01_a02",
+          "text": "Endre arbeidsrutinene for å passe systemet uten å undersøke hvordan ansatte arbeider.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p48_q01_a03",
+          "text": "Utvikling må ta hensyn til mennesker og organisasjon så vel som teknologi.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p48_q01_a04",
+          "text": "Legge til funksjoner for å øke effektiviteten uten å undersøke arbeidsflyten.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p48_q02",
+      "text": "Et stort utviklingsprosjekt har uklare ansvarsområder, lite oversikt over risiko og mange kvalitetsproblemer. Hva kan en systemutviklingsmetode særlig bidra med?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Metoder gir struktur for å koordinere arbeidet og håndtere risiko og kvalitet. De erstatter ikke faglig vurdering, men hjelper prosjektet med å organisere utviklingen.",
+      "answers": [
+        {
+          "id": "info100_f14_p48_q02_a01",
+          "text": "Sikre at planer følges, og dermed fjerne behovet for å håndtere endringer i risiko og kvalitet.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p48_q02_a02",
+          "text": "Erstatte kommunikasjon og testing med en felles prosjektplan.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p48_q02_a03",
+          "text": "Garantere at brukernes behov ikke endres etter at prosjektet starter.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p48_q02_a04",
+          "text": "Koordinere arbeidet og støtte håndtering av risiko og kvalitet.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p49_q01",
+      "text": "Et team har implementert en første versjon av et system og skal undersøke om den virker som tiltenkt før systemet innføres. Hvilken utviklingsfase passer best nå?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Testing brukes til å undersøke om systemet fungerer og oppfyller forventningene. I den vanlige faseoversikten kommer testing etter implementering og før innføring.",
+      "answers": [
+        {
+          "id": "info100_f14_p49_q01_a01",
+          "text": "Testing",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p49_q01_a02",
+          "text": "Planlegging",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p49_q01_a03",
+          "text": "Vedlikehold",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p49_q01_a04",
+          "text": "Innføring",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p49_q02",
+      "text": "Et prosjekt følger først en planlagt rekkefølge fra analyse til design og implementering. Et annet prosjekt bygger en løsning i flere runder og forbedrer den ut fra erfaring. Hvilken sammenligning passer best?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Fossefall organiserer arbeidet i en fast, sekvensiell rekkefølge. Iterativ utvikling går gjennom flere runder der løsningen kan læres av og forbedres underveis.",
+      "answers": [
+        {
+          "id": "info100_f14_p49_q02_a01",
+          "text": "Det første er iterativt, mens det andre er fossefall fordi det har flere steg.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p49_q02_a02",
+          "text": "Det første ligner fossefall, mens det andre er iterativt.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p49_q02_a03",
+          "text": "Begge er nødvendigvis fossefall fordi alle prosjekter har en plan.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p49_q02_a04",
+          "text": "Begge er agile bare fordi de utvikler programvare.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p50_q01",
+      "text": "Et prosjekt får ofte endrede krav etter at brukerne har prøvd tidlige versjoner. Hvilken egenskap ved smidig utvikling er særlig nyttig i denne situasjonen?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Smidig utvikling legger vekt på fleksibilitet og tilpasning fordi krav og brukerbehov kan endre seg. Teamet kan bruke tilbakemeldinger underveis til å justere løsningen.",
+      "answers": [
+        {
+          "id": "info100_f14_p50_q01_a01",
+          "text": "Å følge en fast rekkefølge uten mulighet for læring underveis.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p50_q01_a02",
+          "text": "Å låse alle krav før brukerne får se noen løsning.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p50_q01_a03",
+          "text": "Fleksibilitet til å tilpasse utviklingen når krav og behov endres.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p50_q01_a04",
+          "text": "Å unngå kontakt med brukerne fram til innføringen.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p50_q02",
+      "text": "Hvorfor kan korte utviklingssykluser være nyttige i et prosjekt der behovene ikke er helt klare fra starten?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Korte sykluser gjør det mulig å vise fram deler av løsningen, få tilbakemeldinger og forbedre den fortløpende. Det reduserer risikoen for å bruke lang tid på en løsning som ikke passer behovene.",
+      "answers": [
+        {
+          "id": "info100_f14_p50_q02_a01",
+          "text": "Teamet slipper å teste løsningen fordi hver syklus er kort.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p50_q02_a02",
+          "text": "Kravene blir automatisk stabile når arbeidet deles i sykluser.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p50_q02_a03",
+          "text": "Brukere kan først gi nyttige innspill etter at hele systemet er ferdig.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p50_q02_a04",
+          "text": "Teamet får mulighet til å prøve ut løsningen og lære av tilbakemeldinger tidlig.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p51_q01",
+      "text": "Et prosjekt har tydelige krav som forventes å holde seg stabile, og teamet ønsker å fullføre én hovedfase før neste begynner. Hvilken utviklingstilnærming passer best med denne beskrivelsen?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Fossefallsmodellen organiserer arbeidet i en mer sekvensiell rekkefølge, noe som passer best når kravene er forholdsvis stabile. En smidig tilnærming legger større vekt på korte sykluser, tilbakemeldinger og tilpasning underveis.",
+      "answers": [
+        {
+          "id": "info100_f14_p51_q01_a01",
+          "text": "Fossefall, fordi arbeidet følger en planlagt rekkefølge av faser.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p51_q01_a02",
+          "text": "Smidig utvikling med korte sykluser og hyppige tilbakemeldinger.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p51_q01_a03",
+          "text": "Inkrementell utvikling der deler av løsningen leveres trinnvis.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p51_q01_a04",
+          "text": "Prototyping der tidlige utkast brukes til å utforske behov.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p51_q02",
+      "text": "Et team utvikler en tjeneste der brukernes behov ofte endrer seg etter at de prøver nye versjoner. Hvilken tilnærming passer best til situasjonen?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Smidig utvikling bruker korte utviklingssykluser og jevnlig tilbakemelding, slik at teamet kan lære og tilpasse løsningen når behov endrer seg. Fossefall følger i større grad en sekvensiell plan som er vanskeligere å justere sent i arbeidet.",
+      "answers": [
+        {
+          "id": "info100_f14_p51_q02_a01",
+          "text": "Fossefall, der endringer vanligvis må håndteres innenfor en planlagt fasefølge.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p51_q02_a02",
+          "text": "Smidig utvikling, fordi korte sykluser og tilbakemeldinger gjør det lettere å tilpasse løsningen.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p51_q02_a03",
+          "text": "Inkrementell utvikling uten tilbakemelding etter hver leveranse.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p51_q02_a04",
+          "text": "Prototyping som bare brukes én gang før kravene låses.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p53_q01",
+      "text": "En student sier: «Jeg har ingenting å skjule, så personvern angår meg ikke.» Hvilket svar gjenspeiler best forståelsen av personvern som kontroll?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Personvern handler blant annet om kontroll over hvem som får vite opplysninger, hvorfor og hvordan de brukes, og hvor lenge de lagres. Det er relevant selv om en person ikke har noe å skjule.",
+      "answers": [
+        {
+          "id": "info100_f14_p53_q01_a01",
+          "text": "Personvern handler først og fremst om hemmelighold, ikke om tilgang eller videre bruk.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p53_q01_a02",
+          "text": "Personvern betyr at ingen opplysninger om personer kan behandles i et informasjonssystem.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p53_q01_a03",
+          "text": "Personvern handler om kontroll over tilgang til og bruk av informasjon om en selv.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p53_q01_a04",
+          "text": "Personvern ivaretas fullt ut hvis data krypteres, uavhengig av formålet med bruken.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p53_q02",
+      "text": "En student bruker flere digitale tjenester. Hver tjeneste registrerer små opplysninger om aktivitet, og opplysningene blir senere kombinert. Hva er en viktig personvernrisiko?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Daglig bruk av digitale tjenester etterlater spor. Når spor fra flere sammenhenger kombineres, kan de danne detaljerte profiler som avslører mer enn hvert enkelt spor gjør alene.",
+      "answers": [
+        {
+          "id": "info100_f14_p53_q02_a01",
+          "text": "Spor kan bare vise hvilken type enhet en person eier, aldri bruksmønstre.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p53_q02_a02",
+          "text": "Digitale spor forsvinner alltid idet brukeren lukker en app.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p53_q02_a03",
+          "text": "Hver enkelt registrering er automatisk anonym, også etter at den kombineres.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p53_q02_a04",
+          "text": "Kombinerte digitale spor kan gi grunnlag for detaljerte brukerprofiler.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p54_q01",
+      "text": "En person oppdager at en organisasjon har en feil opplysning om vedkommende. Hvilke GDPR-rettigheter er mest relevante på et overordnet nivå?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "GDPR gir blant annet rett til innsyn, retting og sletting av personopplysninger. I dette tilfellet er retten til retting særlig relevant, og innsyn kan hjelpe personen med å se hvilke opplysninger som behandles.",
+      "answers": [
+        {
+          "id": "info100_f14_p54_q01_a01",
+          "text": "Rett til innsyn og retting av personopplysninger.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p54_q01_a02",
+          "text": "Rett til sletting",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p54_q01_a03",
+          "text": "Rett til dataportabilitet",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p54_q01_a04",
+          "text": "Rett til å protestere",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p54_q02",
+      "text": "Et universitet planlegger et system som skal behandle studentopplysninger. Hvilket valg følger best prinsippet Privacy by Design?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Privacy by Design betyr at personvern vurderes og bygges inn fra kravspesifikasjon og design til implementering og drift. Tidlig forebygging er normalt bedre enn å forsøke å reparere personvernproblemer etter lansering.",
+      "answers": [
+        {
+          "id": "info100_f14_p54_q02_a01",
+          "text": "Samle inn alle data først og vurdere personvern etter lansering.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p54_q02_a02",
+          "text": "Vurdere personvern fra starten og gjennom hele utviklings- og driftsløpet.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p54_q02_a03",
+          "text": "Overlate alle personvernvalg til brukerne etter at systemet er ferdig.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p54_q02_a04",
+          "text": "Legge til personverntiltak bare dersom brukerne klager.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p55_q01",
+      "text": "Et utviklingsteam vil arbeide systematisk med personvern før et nytt system bygges. Hva bør en personvernorientert metode hjelpe teamet med?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Personvern må oversettes fra generelle hensyn til konkrete krav i utviklingsarbeidet. Metoder kan hjelpe teamet med å oppdage risiko og avklare krav tidlig, mens det fortsatt er mulig å påvirke løsningen.",
+      "answers": [
+        {
+          "id": "info100_f14_p55_q01_a01",
+          "text": "Vurdere personvern først etter at systemet er lansert og justere etter klager.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p55_q01_a02",
+          "text": "Behandle personvern som en juridisk erklæring, uten å omsette det til designkrav.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p55_q01_a03",
+          "text": "Identifisere personvernrisiko og gjøre hensyn om til konkrete krav tidlig.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p55_q01_a04",
+          "text": "Dokumentere risiko, men ikke bruke vurderingen til å påvirke krav eller løsninger.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p55_q02",
+      "text": "Et helsesystem skal hindre uvedkommende i å lese pasientopplysninger, hindre uautoriserte endringer og være tilgjengelig for ansatte som trenger systemet. Hvilke tre sikkerhetsmål beskriver CIA-triaden?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "CIA står for konfidensialitet, integritet og tilgjengelighet. Konfidensialitet begrenser hvem som får se informasjon, integritet handler om å beskytte den mot uautoriserte endringer, og tilgjengelighet betyr at autoriserte brukere kan få tilgang når de trenger det.",
+      "answers": [
+        {
+          "id": "info100_f14_p55_q02_a01",
+          "text": "Personvern, brukbarhet og skalerbarhet.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p55_q02_a02",
+          "text": "Autentisering, design og normalisering.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p55_q02_a03",
+          "text": "Kryptering, passord og sikkerhetskopiering.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p55_q02_a04",
+          "text": "Konfidensialitet, integritet og tilgjengelighet.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p56_q01",
+      "text": "En studenttjeneste vil bruke personopplysninger til å sende varsler. Hvilken praksis ivaretar best sentrale personvernprinsipper?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Personvern handler blant annet om kontroll over hvem som får vite hva, hvorfor opplysninger brukes og hvor lenge de lagres. Å begrense innsamlingen til det som trengs for et tydelig formål, og ha kontroll med tilgang og lagringstid, støtter slik kontroll.",
+      "answers": [
+        {
+          "id": "info100_f14_p56_q01_a01",
+          "text": "Samle bare inn opplysninger som trengs for et tydelig formål, begrense tilgang og ikke lagre dem lenger enn nødvendig.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p56_q01_a02",
+          "text": "Bruk opplysningene til nye formål uten å vurdere hvorfor eller hvordan de brukes.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p56_q01_a03",
+          "text": "Gjør alle opplysninger synlige for alle ansatte for å forenkle arbeidet.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p56_q01_a04",
+          "text": "Samle inn alle tilgjengelige opplysninger, siden de kanskje kan bli nyttige en gang.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p56_q02",
+      "text": "Et universitet begynner å planlegge et nytt system som skal håndtere sensitive studentopplysninger. Hva innebærer Privacy by Design i denne situasjonen?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Privacy by Design betyr at personvern vurderes og bygges inn fra starten av, ikke legges til som en ettertanke. Behov og risiko bør tas med i krav, design, implementering og drift, slik at problemer kan forebygges tidlig.",
+      "answers": [
+        {
+          "id": "info100_f14_p56_q02_a01",
+          "text": "Samle inn flest mulig opplysninger først, slik at personvernet kan vurderes senere.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p56_q02_a02",
+          "text": "Vurdere personvern tidlig og bygge nødvendige tiltak inn gjennom hele utviklingen og driften.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p56_q02_a03",
+          "text": "La personvern være et tema bare for brukerne, ikke for systemutviklingen.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p56_q02_a04",
+          "text": "Utvikle hele systemet først, og undersøke personvern bare dersom det oppstår klager.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p58_q01",
+      "text": "Et team begynner å programmere en tjeneste før det har undersøkt hvem som skal bruke den, hvilke oppgaver de har, eller hvilken informasjon de trenger. Hva mangler teamet særlig?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Behov må forstås før løsningen bygges. Analyse og design hjelper utviklere med å undersøke brukere, oppgaver og informasjon før programmeringen starter.",
+      "answers": [
+        {
+          "id": "info100_f14_p58_q01_a01",
+          "text": "Implementering, fordi teamet ikke har skrevet programkoden ennå.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p58_q01_a02",
+          "text": "Testing, fordi brukerne ikke har prøvd den ferdige løsningen.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p58_q01_a03",
+          "text": "Analyse og design basert på behovene til brukere og oppgaver.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p58_q01_a04",
+          "text": "Innføring, fordi systemet ikke er tatt i bruk av organisasjonen.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p58_q02",
+      "text": "Hvorfor lager utviklere ofte modeller før de implementerer et informasjonssystem?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Modeller brukes i analyse- og designarbeid for å forstå behov og strukturere løsningen før den bygges. De kan gjøre ideer tydeligere og støtte planleggingen.",
+      "answers": [
+        {
+          "id": "info100_f14_p58_q02_a01",
+          "text": "For å dokumentere ferdig kode etter at systemet er tatt i bruk.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p58_q02_a02",
+          "text": "For å spesifisere alle implementeringsdetaljer og gjøre videre kommunikasjon unødvendig.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p58_q02_a03",
+          "text": "For å bekrefte at systemet ikke trenger brukertesting eller evaluering.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p58_q02_a04",
+          "text": "For å forstå og planlegge løsningen før implementering.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p59_q01",
+      "text": "Et system har mange deler og sammenhenger. Teamet lager en forenklet framstilling som alle kan bruke når de diskuterer løsningen. Hva er en sentral nytte ved denne modellen?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "En modell forenkler en kompleks virkelighet slik at viktige deler og sammenhenger blir lettere å forstå og kommunisere. Den støtter dermed felles forståelse og planlegging.",
+      "answers": [
+        {
+          "id": "info100_f14_p59_q01_a01",
+          "text": "Den gjør komplekse systemer lettere å forstå og ideer lettere å kommunisere.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p59_q01_a02",
+          "text": "Den er en komplett kopi av virkeligheten og bør vise alle detaljer.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p59_q01_a03",
+          "text": "Den dokumenterer bare implementert programvare og kan ikke brukes i planlegging.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p59_q01_a04",
+          "text": "Den erstatter behovet for å avklare krav med brukere og interessenter.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p59_q02",
+      "text": "Et team oppdager gjennom en modell at en viktig arbeidsoppgave mangler fra den planlagte løsningen. Hvorfor er dette nyttig?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Modeller kan avdekke problemer eller mangler før utviklerne har bygget systemet. Da kan teamet justere planen tidligere, når endringer ofte er enklere å håndtere.",
+      "answers": [
+        {
+          "id": "info100_f14_p59_q02_a01",
+          "text": "Modeller kan først vise mangler etter at systemet er tatt i bruk.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p59_q02_a02",
+          "text": "Modellen kan avdekke et problem før systemet utvikles.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p59_q02_a03",
+          "text": "En modell beskriver bare teknisk struktur og kan ikke vise arbeidsoppgaver.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p59_q02_a04",
+          "text": "Hvis en modell inneholder alle krav, kan arbeidsoppgaver ikke endres senere.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p60_q01",
+      "text": "Et team skal vise hvilke personer som bruker en tjeneste og hvilke mål de ønsker å oppnå. Hvilken modell passer best, og hva viser et klassediagram i stedet?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Et brukstilfellediagram viser aktører og hva de ønsker å gjøre med systemet. Et klassediagram viser informasjonen eller klassene systemet trenger, ikke brukernes arbeidsflyt.",
+      "answers": [
+        {
+          "id": "info100_f14_p60_q01_a01",
+          "text": "Klassediagram viser aktører og mål; brukstilfellediagram viser systemets klasser og data.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p60_q01_a02",
+          "text": "Aktivitetsdiagram viser aktører og mål; klassediagram viser arbeidsrekkefølgen.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p60_q01_a03",
+          "text": "Brukstilfellediagram viser brukere og mål; klassediagram viser informasjon systemet trenger.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p60_q01_a04",
+          "text": "Sekvensdiagram viser systemets datafelter; klassediagram viser kommunikasjonens rekkefølge.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p60_q02",
+      "text": "En organisasjon vil beskrive trinnene i en arbeidsprosess, fra en oppgave starter til den avsluttes. Hvilket UML-diagram er mest relevant?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Et aktivitetsdiagram viser hvordan en arbeidsprosess foregår. Det gir et prosessperspektiv, ulikt brukstilfellediagrammets mål- og aktørperspektiv eller klassediagrammets informasjonsstruktur.",
+      "answers": [
+        {
+          "id": "info100_f14_p60_q02_a01",
+          "text": "Sekvensdiagram",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p60_q02_a02",
+          "text": "Tilstandsdiagram",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p60_q02_a03",
+          "text": "Brukstilfellediagram",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p60_q02_a04",
+          "text": "Aktivitetsdiagram",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p61_q01",
+      "text": "Et team skal lage tre modeller av et biblioteksystem. Hvilken kobling mellom diagram og innhold er riktig?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Et brukstilfellediagram viser hvem som bruker systemet og hva de ønsker å gjøre. Et klassediagram beskriver informasjonen systemet håndterer, mens et aktivitetsdiagram viser hvordan en arbeidsprosess foregår.",
+      "answers": [
+        {
+          "id": "info100_f14_p61_q01_a01",
+          "text": "Brukstilfelle viser brukerens mål, klasse viser informasjonen systemet trenger, og aktivitet viser arbeidsflyten.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p61_q01_a02",
+          "text": "Brukstilfelle viser systemets data, klasse viser arbeidsflyt, og aktivitet viser brukerens mål.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p61_q01_a03",
+          "text": "Brukstilfelle viser brukerens mål, klasse viser arbeidsflyt, og aktivitet viser systemets datatyper.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p61_q01_a04",
+          "text": "Klasse viser brukernes mål, brukstilfelle viser arbeidsflyt, og aktivitet viser systemets datatyper.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p61_q02",
+      "text": "Et bibliotek vil dokumentere stegene fra en låner ber om en bok til utlånet er fullført. Hvilken modell gir best oversikt over denne prosessen?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Et aktivitetsdiagram brukes til å vise hvordan en arbeidsprosess foregår, steg for steg. Et brukstilfellediagram ville i stedet lagt vekt på hvem som bruker systemet og hvilke mål de har.",
+      "answers": [
+        {
+          "id": "info100_f14_p61_q02_a01",
+          "text": "Et brukstilfellediagram, fordi det viser aktørenes mål med systemet.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p61_q02_a02",
+          "text": "Et aktivitetsdiagram, fordi det beskriver flyten gjennom prosessen.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p61_q02_a03",
+          "text": "Et klassediagram, fordi det viser sentrale begreper og relasjoner.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p61_q02_a04",
+          "text": "Et sekvensdiagram, fordi det viser meldinger i tidsrekkefølge.",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

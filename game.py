@@ -4,7 +4,7 @@ from random import shuffle
 from rich.console import Console
 from rich.prompt import IntPrompt
 
-from models import Question, Quiz
+from models import Question, QuestionType, Quiz
 from ui import (
     ScreenType,
     generate_answer_feedback,
@@ -108,11 +108,15 @@ def pose(
 
     top_text = f"Question {question_number}/{question_count}"
 
+    question_text = question.text
+    if question.type == QuestionType.OPEN_ENDED:
+        question_text = f"{question_text}\n\nThis is an open ended question, think about it for a while before answering. Do you feel like you have a good grasp on what you would answer here?"
+
     console.print(
         quiz_panel(
             top_text,
             quiz_title,
-            question.text,
+            question_text,
             answer_texts,
             ScreenType.POSE,
         )

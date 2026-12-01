@@ -1,0 +1,539 @@
+{
+  "id": "info125_s12",
+  "title": "INFO125 – Database Seminar 12",
+  "categoryName": "INFO125",
+  "difficulty": "MEDIUM",
+  "tags": [
+    "INFO125",
+    "databases",
+    "NoSQL",
+    "MapReduce",
+    "distributed systems"
+  ],
+  "questionCount": 20,
+  "plays": 0,
+  "topic": "Database systems",
+  "description": "All 20 English questions in source order. The PDF has no complete answer key, so answers were assessed from course concepts. Questions 11–12 are adapted to fit single-choice format; question 10 specifies numeric aggregation to resolve an ambiguity in the source.",
+  "questions": [
+    {
+      "id": "info125_s12_q01",
+      "text": "What is NoSQL?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "NoSQL is a broad family of non-relational databases, often read as “Not Only SQL”: these systems offer alternatives to relational tables, and some also support SQL-like queries. Common models include key-value stores (key → value), document stores (self-describing records), column-family stores (groups of columns), and graph databases (nodes and edges). Each suits different data and access patterns.",
+      "answers": [
+        {
+          "id": "info125_s12_q01_a01",
+          "text": "A type of database that does not use the relational model",
+          "isCorrect": true
+        },
+        {
+          "id": "info125_s12_q01_a02",
+          "text": "A type of database that cannot handle big data",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_s12_q01_a03",
+          "text": "A type of SQL language developed in Norway",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_s12_q01_a04",
+          "text": "None of the above",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info125_s12_q02",
+      "text": "What are the main concepts in a graph data model?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "A graph represents entities as nodes (vertices) and their connections as edges. Because relationships are stored directly, graph queries can efficiently traverse paths such as people linked by friendships or pages linked by references.",
+      "answers": [
+        {
+          "id": "info125_s12_q02_a01",
+          "text": "entity and relationship",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_s12_q02_a02",
+          "text": "class and instance",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_s12_q02_a03",
+          "text": "node and edge",
+          "isCorrect": true
+        },
+        {
+          "id": "info125_s12_q02_a04",
+          "text": "None of the above",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info125_s12_q03",
+      "text": "In a master–slave distributed system, can all servers accept client write/update requests?",
+      "type": "TRUE_FALSE",
+      "difficulty": "EASY",
+      "explanation": "In master–slave (primary–replica) replication, the master accepts writes and propagates them to replicas. Replicas may serve reads, but the standard design has a single write authority.",
+      "answers": [
+        {
+          "id": "info125_s12_q03_a01",
+          "text": "True",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_s12_q03_a02",
+          "text": "False",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info125_s12_q04",
+      "text": "Peer-to-peer replication is a form of sharding.",
+      "type": "TRUE_FALSE",
+      "difficulty": "MEDIUM",
+      "explanation": "Replication stores copies of the same data on multiple nodes; sharding divides the dataset so nodes store different subsets. Peer-to-peer describes how replicas exchange updates, not how data is divided.",
+      "answers": [
+        {
+          "id": "info125_s12_q04_a01",
+          "text": "True",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_s12_q04_a02",
+          "text": "False",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info125_s12_q05",
+      "text": "Which of these is not a type of consistency?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Consistency models specify what values clients may observe as operations and replica updates occur. Examples include write-write and replication consistency; “logic consistency” is not a standard guarantee in this distributed-database context.",
+      "answers": [
+        {
+          "id": "info125_s12_q05_a01",
+          "text": "Logic consistency",
+          "isCorrect": true
+        },
+        {
+          "id": "info125_s12_q05_a02",
+          "text": "Write-write consistency",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_s12_q05_a03",
+          "text": "Replication consistency",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info125_s12_q06",
+      "text": "What is eventual consistency?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "After a write, replicas may briefly return different values while updates propagate. If updates stop and synchronization succeeds, eventual consistency guarantees that the replicas converge to the same value.",
+      "answers": [
+        {
+          "id": "info125_s12_q06_a01",
+          "text": "Consistency that either all transactions are successful or none",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_s12_q06_a02",
+          "text": "Consistency that ensures that different data make sense together",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_s12_q06_a03",
+          "text": "Consistency in replication that is eventually resolved",
+          "isCorrect": true
+        },
+        {
+          "id": "info125_s12_q06_a04",
+          "text": "None of the above",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info125_s12_q07",
+      "text": "The A in the CAP theorem stands for",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "CAP stands for Consistency, Availability, and Partition tolerance. Availability means a functioning node responds to each request; during a partition, the response may be stale if the system favors availability over consistency.",
+      "answers": [
+        {
+          "id": "info125_s12_q07_a01",
+          "text": "Atomicity",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_s12_q07_a02",
+          "text": "Availability",
+          "isCorrect": true
+        },
+        {
+          "id": "info125_s12_q07_a03",
+          "text": "Acidity",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_s12_q07_a04",
+          "text": "None of the above",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info125_s12_q08",
+      "text": "ACID stands for ________, Consistency, Isolation, and Durability.",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Atomicity makes a transaction all-or-nothing: for a bank transfer, both the debit and credit happen, or neither does. Along with Consistency, Isolation, and Durability, it forms ACID.",
+      "answers": [
+        {
+          "id": "info125_s12_q08_a01",
+          "text": "Atomicity",
+          "isCorrect": true
+        },
+        {
+          "id": "info125_s12_q08_a02",
+          "text": "Availability",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_s12_q08_a03",
+          "text": "Acidity",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_s12_q08_a04",
+          "text": "Attention",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info125_s12_q09",
+      "text": "According to the CAP theorem's usual simplified statement, a distributed system can guarantee at most how many of these properties during a network partition: Consistency, Availability, and Partition tolerance?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "HARD",
+      "explanation": "During a network partition, CAP says a system cannot guarantee both consistency (reads see the latest write) and availability (every request receives a response) while also tolerating the partition. The usual shorthand calls this a choice of two; the trade-off specifically concerns behavior during partitions.",
+      "answers": [
+        {
+          "id": "info125_s12_q09_a01",
+          "text": "Zero",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_s12_q09_a02",
+          "text": "One",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_s12_q09_a03",
+          "text": "Two",
+          "isCorrect": true
+        },
+        {
+          "id": "info125_s12_q09_a04",
+          "text": "Three",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info125_s12_q10",
+      "text": "Assume the reducer must apply one numeric aggregation to the values for each key. Which MapReduce input set cannot be reduced this way?\n(a)\nBergen: 29.9\nOslo: 33.7\nStavanger: 29.7\nTrondheim: 31.2\n(b)\nhigh: 29.9\nhigh: 33.7\nhigh: 29.7\nhigh: 31.2\n(c)\nhigh: many\nhigh: 27.5\nhigh: oslo\nhigh: 31.2",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "HARD",
+      "explanation": "Reduce receives values grouped by key. Set (b) gives one key with numeric values, so a numeric aggregation can combine them; set (a) has one value per key. Set (c) mixes words and numbers under the same key, so one type-consistent numeric reduction cannot process that group.",
+      "answers": [
+        {
+          "id": "info125_s12_q10_a01",
+          "text": "(a)",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_s12_q10_a02",
+          "text": "(b)",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_s12_q10_a03",
+          "text": "(c)",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info125_s12_q11",
+      "text": "Which set lists the functions necessarily involved in the conceptual MapReduce pipeline?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "HARD",
+      "explanation": "Map creates intermediate key–value pairs, shuffle groups and routes values by key, and reduce combines each group into output. A combiner is only an optional local optimization; partitioning is usually handled as part of the shuffle/framework rather than as a separate required stage.",
+      "answers": [
+        {
+          "id": "info125_s12_q11_a01",
+          "text": "Map, shuffle, and reduce",
+          "isCorrect": true
+        },
+        {
+          "id": "info125_s12_q11_a02",
+          "text": "Map and reduce only",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_s12_q11_a03",
+          "text": "Map, shuffle, reduce, and a combiner",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_s12_q11_a04",
+          "text": "Partition, combiner, map, shuffle, and reduce",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info125_s12_q12",
+      "text": "Which list contains all the functions from the seminar's list that may be involved in a MapReduce implementation?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "HARD",
+      "explanation": "The core pipeline is map → shuffle/group by key → reduce. A partitioner routes keys to reducers, while a combiner performs optional partial aggregation before data is shuffled; both can be included in an implementation.",
+      "answers": [
+        {
+          "id": "info125_s12_q12_a01",
+          "text": "Map, shuffle, and reduce",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_s12_q12_a02",
+          "text": "Map, shuffle, reduce, and a combiner",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_s12_q12_a03",
+          "text": "Partition, map, shuffle, and reduce",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_s12_q12_a04",
+          "text": "Partition, combinable reduce, map, shuffle, and reduce",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info125_s12_q13",
+      "text": "In which scenario is master–slave replication least helpful?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Reads can be spread across replicas, but writes pass through the master and may bottleneck there. The PDF appends “Answer” to the read-intensive option, which conflicts with this standard master–slave behavior.",
+      "answers": [
+        {
+          "id": "info125_s12_q13_a01",
+          "text": "Write-intensive applications",
+          "isCorrect": true
+        },
+        {
+          "id": "info125_s12_q13_a02",
+          "text": "Read-intensive applications",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_s12_q13_a03",
+          "text": "In general, this method is not useful",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info125_s12_q14",
+      "text": "Which of these NoSQL data models is aggregate-oriented?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Aggregate-oriented models let an application retrieve or update a related group of data as one unit. Key-value stores do this through a key and its associated value; document and column-family stores are other common aggregate-oriented models.",
+      "answers": [
+        {
+          "id": "info125_s12_q14_a01",
+          "text": "Graph data models",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_s12_q14_a02",
+          "text": "Heap files",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_s12_q14_a03",
+          "text": "Relational data models",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_s12_q14_a04",
+          "text": "Key-value store",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info125_s12_q15",
+      "text": "In which distributed system can all servers accept write requests?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Peer-to-peer (multi-master) replication lets each node accept writes and exchange updates with its peers. Concurrent writes can therefore require conflict detection or resolution.",
+      "answers": [
+        {
+          "id": "info125_s12_q15_a01",
+          "text": "Master–slave replication",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_s12_q15_a02",
+          "text": "Peer-to-peer replication",
+          "isCorrect": true
+        },
+        {
+          "id": "info125_s12_q15_a03",
+          "text": "None of the above",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info125_s12_q16",
+      "text": "Which of the following data is structured?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Geolocation can be stored in defined fields such as latitude, longitude, and timestamp. The schema gives each value a predictable meaning and format, which makes it structured data.",
+      "answers": [
+        {
+          "id": "info125_s12_q16_a01",
+          "text": "Media content",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_s12_q16_a02",
+          "text": "Geolocation",
+          "isCorrect": true
+        },
+        {
+          "id": "info125_s12_q16_a03",
+          "text": "Social media activity",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_s12_q16_a04",
+          "text": "Surveillance imagery",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info125_s12_q17",
+      "text": "________ data is highly organized according to a predefined format.",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Structured data follows a schema with defined fields and formats—for example, a customer record with an ID, name, and date of birth. That predictability supports consistent storage and querying.",
+      "answers": [
+        {
+          "id": "info125_s12_q17_a01",
+          "text": "Unstructured",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_s12_q17_a02",
+          "text": "Structured",
+          "isCorrect": true
+        },
+        {
+          "id": "info125_s12_q17_a03",
+          "text": "Dynamic",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_s12_q17_a04",
+          "text": "Static",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info125_s12_q18",
+      "text": "Which concept is defined by the following definition: “Adding many simple machines that run in a distributed model, instead of adding a single powerful machine”.",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Scale-out (horizontal scaling) adds machines and distributes work among them. Scale-up (vertical scaling) increases the resources of one machine, such as its CPU or memory.",
+      "answers": [
+        {
+          "id": "info125_s12_q18_a01",
+          "text": "Scale-out (horizontal scaling)",
+          "isCorrect": true
+        },
+        {
+          "id": "info125_s12_q18_a02",
+          "text": "Scale-up (vertical scaling)",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_s12_q18_a03",
+          "text": "Scale-down",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info125_s12_q19",
+      "text": "The figure's input pairs (tea, person) are (dragonwell, ann), (puerh, ann), (puerh, brian), (genmaicha, claire), (puerh, david), (dragonwell, ann), (hojicha, ann), (puerh, ann), and (genmaicha, claire). Its reduce output is the number of distinct people for each tea: dragonwell → 1, puerh → 3, genmaicha → 1, hojicha → 1. Is this reduce function combinable?",
+      "type": "TRUE_FALSE",
+      "difficulty": "HARD",
+      "explanation": "The reduce operation counts distinct people: the two dragonwell/ann pairs produce 1. If those pairs land in separate chunks, each partial distinct count is 1, so adding the counts would give 2 instead of the correct 1. A combiner would need to preserve and union identities, not just partial counts.",
+      "answers": [
+        {
+          "id": "info125_s12_q19_a01",
+          "text": "True",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_s12_q19_a02",
+          "text": "False",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info125_s12_q20",
+      "text": "The figure shows three nodes, each storing the same complete set of data. Every node can accept reads and writes, and nodes communicate their writes to one another. Which distributed system does it represent?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The figure shows identical data on all nodes, with each node able to read and write and with writes exchanged among peers. That is peer-to-peer (multi-master) replication; master–slave would designate one node as the write authority.",
+      "answers": [
+        {
+          "id": "info125_s12_q20_a01",
+          "text": "Master–slave replication",
+          "isCorrect": false
+        },
+        {
+          "id": "info125_s12_q20_a02",
+          "text": "Peer-to-peer replication",
+          "isCorrect": true
+        },
+        {
+          "id": "info125_s12_q20_a03",
+          "text": "None of the above",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

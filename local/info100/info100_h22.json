@@ -1,0 +1,1391 @@
+{
+  "id": "info100_h22",
+  "title": "INFO100 – exam 2022",
+  "categoryName": "INFO100",
+  "difficulty": "MEDIUM",
+  "tags": [
+    "INFO100",
+    "exam",
+    "2022",
+    "information systems",
+    "computing"
+  ],
+  "questionCount": 58,
+  "plays": 0,
+  "topic": "Information systems and computing",
+  "description": "All 58 questions from the 2022 exam: 57 multiple-choice and one true/false. Correct choices follow the answer-key PDF. Names and terminology are corrected in questions 54–55, and figure-dependent prompts include the evidence needed to answer without the original images.",
+  "questions": [
+    {
+      "id": "info100_h22_q01",
+      "text": "The use of computers to create, process, store, and exchange all kinds of electronic data and information typically within the context of business operations as opposed to personal or entertainment technologies is definition of what?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Information technology (IT) is the use of computers to create, process, store, and exchange information, especially in organizational and business settings.",
+      "answers": [
+        {
+          "id": "info100_h22_q01_a01",
+          "text": "Information",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q01_a02",
+          "text": "Information Technology (IT)",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h22_q01_a03",
+          "text": "Communication Technology (ICT)",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q02",
+      "text": "Which machine is capable of simulating an algorithm's logic and operates on an infinite memory tape divided into discrete cells?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "A Turing machine is an abstract model of computation with a read/write head and an unbounded tape divided into cells.",
+      "answers": [
+        {
+          "id": "info100_h22_q02_a01",
+          "text": "A memex device",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q02_a02",
+          "text": "Electronic Numerical Integrator and Calculator (ENIAC)",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q02_a03",
+          "text": "Turing machine",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q03",
+      "text": "Which chips are made of silicon and have active parts (transistors) and connective parts (wires) fabricated together in a multistep process?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "An integrated circuit combines transistors and their interconnections on a semiconductor chip. A transistor is one component, not the complete integrated circuit.",
+      "answers": [
+        {
+          "id": "info100_h22_q03_a01",
+          "text": "Vacuum Tubes",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q03_a02",
+          "text": "Integrated Circuits",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h22_q03_a03",
+          "text": "Semiconductor transistors",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q04",
+      "text": "The figure shows information moving through occurrence, transmission, processing and management, and usage in a cycle. What does it illustrate?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The stages form a recurring information life cycle: information is created, transmitted, processed or managed, and then used.",
+      "answers": [
+        {
+          "id": "info100_h22_q04_a01",
+          "text": "Information life cycle",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h22_q04_a02",
+          "text": "Information discovery",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q04_a03",
+          "text": "Communication of information",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q05",
+      "text": "PandA presents two fundamental patterns of digital information. Which description best expresses them?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Digital information is represented by two distinguishable states, often written as 0 and 1. Those same two states can be described in many equivalent ways.",
+      "answers": [
+        {
+          "id": "info100_h22_q05_a01",
+          "text": "Present or absent, true or false, on or off, black or white, for or against (i.e. it can have several expressions)",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h22_q05_a02",
+          "text": "Presence or absence (exclusively)",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q05_a03",
+          "text": "True or false (exclusively)",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q06",
+      "text": "A diagram contrasts a base-1 system showing 375 with a base-2 system showing 1011. Which words belong in place of numbers '1' and '2'?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The left representation uses base ten (decimal), while the right uses base two (binary).",
+      "answers": [
+        {
+          "id": "info100_h22_q06_a01",
+          "text": "'1'=ten and '2'=two",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h22_q06_a02",
+          "text": "'1'= digital and '2'=binary",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q07",
+      "text": "What is the result of decoding the binary representation 100101?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "100101₂ = 1×32 + 0×16 + 0×8 + 1×4 + 0×2 + 1×1 = 37.",
+      "answers": [
+        {
+          "id": "info100_h22_q07_a01",
+          "text": "32",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q07_a02",
+          "text": "30",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q07_a03",
+          "text": "37",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q08",
+      "text": "What is the correct hierarchy presented by the DIK model?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The DIK hierarchy moves from raw data to interpreted information and then to knowledge built from that information.",
+      "answers": [
+        {
+          "id": "info100_h22_q08_a01",
+          "text": "Information, Data, Knowledge",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q08_a02",
+          "text": "Data, Information, Knowledge",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h22_q08_a03",
+          "text": "Information, Knowledge, Data",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q09",
+      "text": "Data items like the numbers '5' and '3.5' are examples of",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Numbers that express amounts or measurements are quantitative data. Qualitative data describe categories or qualities.",
+      "answers": [
+        {
+          "id": "info100_h22_q09_a01",
+          "text": "Quantitative data",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h22_q09_a02",
+          "text": "Qualitative data",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q10",
+      "text": "The figure shows analogue dial instruments and a bar chart of chord proportions. What kind of data is represented by the analogue dials?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "An analogue signal varies continuously over a range, unlike digital data represented by separate discrete values.",
+      "answers": [
+        {
+          "id": "info100_h22_q10_a01",
+          "text": "analogue, continuous",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h22_q10_a02",
+          "text": "digital, discrete",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q11",
+      "text": "Data extracted from other data as an indirect source to find patterns or evidence about things not directly addressed by the original data are called",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The exam uses the term 'derivate data' for information inferred from existing data to reveal patterns or evidence about other things. Metadata instead describes data.",
+      "answers": [
+        {
+          "id": "info100_h22_q11_a01",
+          "text": "Derivate data",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h22_q11_a02",
+          "text": "Meta data",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q11_a03",
+          "text": "Operational data",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q12",
+      "text": "Pixels are small points of coloured light. What basic colours are needed to present colours on a screen?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Screens mix red, green, and blue light (RGB) additively to produce a wide range of colours.",
+      "answers": [
+        {
+          "id": "info100_h22_q12_a01",
+          "text": "red, green, black",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q12_a02",
+          "text": "red, green, blue",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h22_q12_a03",
+          "text": "red, grey, blue",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q13",
+      "text": "What is the ASCII standard used for?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "ASCII assigns numeric codes to characters so text can be represented and exchanged between computer systems.",
+      "answers": [
+        {
+          "id": "info100_h22_q13_a01",
+          "text": "Binary arithmetic",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q13_a02",
+          "text": "Organizing computer memory",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q13_a03",
+          "text": "Information interchange",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q14",
+      "text": "Information transfer can be affected by noise and uncertain outcomes. Who developed the information theory that quantifies information and communication?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Claude Shannon developed the mathematical theory of communication, including a quantitative treatment of information and uncertainty.",
+      "answers": [
+        {
+          "id": "info100_h22_q14_a01",
+          "text": "Tim Berners-Lee",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q14_a02",
+          "text": "Claude Shannon",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h22_q14_a03",
+          "text": "Alan Turing",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q15",
+      "text": "A computer's diagram shows instruction sequencing, arithmetic operations, and stored addresses/data. Which mapping identifies the three subsystems numbered 1, 2, and 3?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The control unit sequences and decodes instructions, the ALU performs arithmetic and logic, and memory stores instructions and data.",
+      "answers": [
+        {
+          "id": "info100_h22_q15_a01",
+          "text": "'1'=Arithmetic Logic Unit (ALU), '2'= Memory, '3'=Control",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q15_a02",
+          "text": "'1'= Control, '2'= ALU, '3'=Memory",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h22_q15_a03",
+          "text": "'1'= Memory, '2'=Control, '3'=ALU",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q16",
+      "text": "What does the modifier 'random access' in Random Access Memory mean?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Random access means any address can be accessed directly, without first reading all preceding locations.",
+      "answers": [
+        {
+          "id": "info100_h22_q16_a01",
+          "text": "That there is a secondary memory.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q16_a02",
+          "text": "That it is not certain where data is saved but it can be retrieved.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q16_a03",
+          "text": "That the computer can refer to the memory locations in any order.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q17",
+      "text": "In the instruction ADD 10, 14, 15, what operation is performed?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "In this instruction format, 10 and 14 identify the operands' memory locations. Address 15 is the destination for their sum. The address numbers themselves are not added.",
+      "answers": [
+        {
+          "id": "info100_h22_q17_a01",
+          "text": "The values at memory locations 10, 14 and 15 are added and kept in Arithmetic Logic Unit (ALU)",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q17_a02",
+          "text": "Whatever numbers are stored in memory locations 10 and 14 will be added together, and the result be stored in location 15",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h22_q17_a03",
+          "text": "The three numbers are added resulting in 39",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q18",
+      "text": "What is a precise, systematic method for producing a specified result called?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "An algorithm is a precise, finite, systematic procedure for solving a problem or producing a specified result.",
+      "answers": [
+        {
+          "id": "info100_h22_q18_a01",
+          "text": "An algorithm",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h22_q18_a02",
+          "text": "A computer program",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q18_a03",
+          "text": "An operation",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q19",
+      "text": "The five properties input specified, output specified, definiteness, effectiveness, and finiteness are expected when developing",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "A valid algorithm has specified inputs and outputs, unambiguous steps, effective operations, and must terminate. Programs implement algorithms and are expected to meet these properties too.",
+      "answers": [
+        {
+          "id": "info100_h22_q19_a01",
+          "text": "Both algorithms and computer programs",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h22_q19_a02",
+          "text": "Computer Programs",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q19_a03",
+          "text": "Algorithms",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q20",
+      "text": "The figure repeatedly divides a list into smaller halves. Which sorting algorithm does it illustrate?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Merge sort recursively divides the list into smaller parts, sorts them, and merges the sorted parts.",
+      "answers": [
+        {
+          "id": "info100_h22_q20_a01",
+          "text": "Merge sort algorithm",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h22_q20_a02",
+          "text": "Select sort algorithm",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q20_a03",
+          "text": "Bubble sort algorithm",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q21",
+      "text": "How is algorithmic complexity defined in terms of an input of size n?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Algorithmic complexity describes how an algorithm's resource use, commonly running time, grows as the input size n grows.",
+      "answers": [
+        {
+          "id": "info100_h22_q21_a01",
+          "text": "It measures how well an algorithm functions on different kinds of computers and operating systems.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q21_a02",
+          "text": "It measures how long an algorithm would take to complete a set of tasks given an input of size n.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h22_q21_a03",
+          "text": "It measures how easy it is to adjust algorithms to different kinds of data.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q22",
+      "text": "A sender directs a message to two selected receivers, but not to the other receivers shown. What kind of communication is this?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Multicast sends information to a selected group of recipients. Broadcast targets everyone, while point-to-point connects one sender and one receiver.",
+      "answers": [
+        {
+          "id": "info100_h22_q22_a01",
+          "text": "Broadcast",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q22_a02",
+          "text": "Multicast",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h22_q22_a03",
+          "text": "Point to point",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q23",
+      "text": "ARPAnet began with four nodes. By the end of 1970, what was the total number of nodes?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The 1970 ARPAnet had 13 nodes in total, including the original four.",
+      "answers": [
+        {
+          "id": "info100_h22_q23_a01",
+          "text": "50",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q23_a02",
+          "text": "20",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q23_a03",
+          "text": "13",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q24",
+      "text": "NORSAR was added to ARPAnet in 1973, with nodes in",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The 1973 connection linked the Norwegian NORSAR site with a node in London.",
+      "answers": [
+        {
+          "id": "info100_h22_q24_a01",
+          "text": "Norway",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q24_a02",
+          "text": "Norway and London",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h22_q24_a03",
+          "text": "Sweden",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q25",
+      "text": "What is the main advantage of packet switching, where messages are divided into packets before transmission?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Packets can be routed independently, so traffic can avoid congested or failed paths. Splitting a message into packets does not itself provide privacy.",
+      "answers": [
+        {
+          "id": "info100_h22_q25_a01",
+          "text": "Because each packet can take a different route, congestion and service interruptions do not delay transmissions.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h22_q25_a02",
+          "text": "Control of nodes in the network and their traffic.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q25_a03",
+          "text": "Privacy protection due to dividing messages into smaller parts.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q26",
+      "text": "How can networks controlled by different organizations communicate as parts of the Internet?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Shared protocols such as TCP/IP allow independently managed networks to exchange data using common rules.",
+      "answers": [
+        {
+          "id": "info100_h22_q26_a01",
+          "text": "Following agreements and international law.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q26_a02",
+          "text": "Thanks to technology such as Ethernet.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q26_a03",
+          "text": "By using shared standards (TCP/IP).",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q27",
+      "text": "What is Ethernet?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The exam's answer key identifies the wired/fibre network setup as the intended choice. More precisely, Ethernet is a family of wired LAN standards covering link-layer behaviour and physical media, not a modem or Internet service.",
+      "answers": [
+        {
+          "id": "info100_h22_q27_a01",
+          "text": "Protocols for connecting local Internet networks.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q27_a02",
+          "text": "The physical setup for a network using a wire, wire pair, or optical fibre.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h22_q27_a03",
+          "text": "Connection of computers within network using an Internet service such as modems.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q28",
+      "text": "How is a computer identified when connected to the Internet?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "IP addresses identify network interfaces for Internet communication. Domain names are human-readable names that resolve to IP addresses. Not every device has a globally unique public address.",
+      "answers": [
+        {
+          "id": "info100_h22_q28_a01",
+          "text": "Each computer is connected using a combination of IP address and sometimes computer domain.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q28_a02",
+          "text": "A computer domain enables connecting any computer to Internet.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q28_a03",
+          "text": "Each computer connected to the Internet is given a unique address called its IP address.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q29",
+      "text": "The figure shows a browser client exchanging HTML with a web server that runs web-construction and business logic. What kind of system is shown?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "A browser communicating with a web server is a web-based system. The diagram does not show mobile-specific functionality or connected physical devices.",
+      "answers": [
+        {
+          "id": "info100_h22_q29_a01",
+          "text": "Internet of Things (IoT)",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q29_a02",
+          "text": "Web-based and mobile system",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q29_a03",
+          "text": "Web-based system",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q30",
+      "text": "Which web is characterized by one service provider and many clients, with minimal interaction from users?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Web 1.0 commonly describes mostly read-only pages published by providers for many users, with little user-generated content.",
+      "answers": [
+        {
+          "id": "info100_h22_q30_a01",
+          "text": "Semantic web",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q30_a02",
+          "text": "Web 1.0",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h22_q30_a03",
+          "text": "Web 2.0",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q31",
+      "text": "Which web is described in the exam as evolving around a collection of knowledge that lets people add what they know and find answers?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The 2022 answer key identifies the Semantic Web. User contributions are more commonly associated with Web 2.0, but this quiz preserves the course's classification.",
+      "answers": [
+        {
+          "id": "info100_h22_q31_a01",
+          "text": "Semantic Web",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h22_q31_a02",
+          "text": "Web 2.0",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q31_a03",
+          "text": "Web 1.0",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q32",
+      "text": "HTTP supports file transfer, hypertext transfer, and mail transfer and controls the Internet during these tasks.",
+      "type": "TRUE_FALSE",
+      "difficulty": "MEDIUM",
+      "explanation": "HTTP is an application-layer protocol for web requests and responses. Email uses protocols such as SMTP, and HTTP does not control the Internet as a whole.",
+      "answers": [
+        {
+          "id": "info100_h22_q32_a01",
+          "text": "False",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h22_q32_a02",
+          "text": "True",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q33",
+      "text": "How many major tasks and layers does the OSI model have, according to this exam's terminology?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The OSI reference model has seven layers, each associated with a distinct set of networking functions.",
+      "answers": [
+        {
+          "id": "info100_h22_q33_a01",
+          "text": "7 major tasks and 7 layers",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h22_q33_a02",
+          "text": "6 major tasks and 7 layers (one task needs to be supported by two layers)",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q33_a03",
+          "text": "5 major tasks and 5 layers",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q34",
+      "text": "For the asymmetric encryption shown, which keys are used to keep a message confidential for its recipient?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "To send confidential data, the sender encrypts it with the recipient's public key. Only the matching private key can decrypt it.",
+      "answers": [
+        {
+          "id": "info100_h22_q34_a01",
+          "text": "private encryption and decryption keys",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q34_a02",
+          "text": "public encryption and decryption keys",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q34_a03",
+          "text": "public encryption key and private decryption key",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q35",
+      "text": "The figure shows an Office Automation System that processes documents, schedules, and data into messages and reports. Which information-system category does it illustrate?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The source answer key classifies the input-process-output office-automation figure as a transaction information system. The figure itself is labelled Office Automation System, a more specific category not offered among the choices.",
+      "answers": [
+        {
+          "id": "info100_h22_q35_a01",
+          "text": "a decision support system",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q35_a02",
+          "text": "a communication information system",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q35_a03",
+          "text": "a transaction information system",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q36",
+      "text": "The figure shows clinical data feeding a knowledge base and inference engine that provides recommendations and decision support. What kind of system is it?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "A decision support system combines data and analytical or knowledge-based tools to help people evaluate options and make decisions.",
+      "answers": [
+        {
+          "id": "info100_h22_q36_a01",
+          "text": "a knowledge management system",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q36_a02",
+          "text": "a decision support system",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h22_q36_a03",
+          "text": "a database management system",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q37",
+      "text": "What is the scientific field that studies strategic, managerial, and operational activities for gathering, processing, storing, distributing, and using information and related technologies in society and organizations?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Information Systems studies how people, organizations, information, and technology work together, including the organizational activities described in the question.",
+      "answers": [
+        {
+          "id": "info100_h22_q37_a01",
+          "text": "Computer science",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q37_a02",
+          "text": "Information Systems",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h22_q37_a03",
+          "text": "Social science",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q38",
+      "text": "A diagram shows sequential stages: requirements, design, implementation, testing, and maintenance. Which system-development approach is illustrated?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The one-way sequence of distinct phases is characteristic of a traditional, waterfall-style development process.",
+      "answers": [
+        {
+          "id": "info100_h22_q38_a01",
+          "text": "Agile",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q38_a02",
+          "text": "A hybrid between traditional and agile",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q38_a03",
+          "text": "Traditional",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q39",
+      "text": "The figure shows work delivered through planned iterations, each producing a tested, integrated working system. Which development approach is illustrated?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Short iterations that produce working increments and invite feedback are characteristic of agile development.",
+      "answers": [
+        {
+          "id": "info100_h22_q39_a01",
+          "text": "Traditional",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q39_a02",
+          "text": "Agile",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h22_q39_a03",
+          "text": "A hybrid between traditional and agile",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q40",
+      "text": "What kind of system development is illustrated by a Kanban board with columns such as Stories, To Do, In Progress, Testing, and Done?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Kanban visualizes and limits the flow of work, and is commonly used as an agile approach.",
+      "answers": [
+        {
+          "id": "info100_h22_q40_a01",
+          "text": "Hybrid between traditional and agile",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q40_a02",
+          "text": "Traditional",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q40_a03",
+          "text": "Agile",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q41",
+      "text": "The figure shows a spiral with repeated cycles for objectives, risk analysis, development/testing, and planning the next iteration. Which system-development approach does it illustrate?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The source key classifies the risk-driven spiral model as traditional. It is iterative and risk-focused, so it differs from a strictly linear waterfall process.",
+      "answers": [
+        {
+          "id": "info100_h22_q41_a01",
+          "text": "Agile",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q41_a02",
+          "text": "Traditional",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h22_q41_a03",
+          "text": "Hybrid between traditional and agile",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q42",
+      "text": "The requirements figure uses the pattern 'As a [role], I want to..., so that...'. What is this format called?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "User stories express a requirement from a user's perspective, commonly in the form 'As a ..., I want ..., so that ...'.",
+      "answers": [
+        {
+          "id": "info100_h22_q42_a01",
+          "text": "Catalogue of requirements",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q42_a02",
+          "text": "User stories",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h22_q42_a03",
+          "text": "Use case",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q43",
+      "text": "The workspace figure includes a Scrum board, team lounge, huddle room, and shared work areas. Which development style is it associated with?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "A collaborative team space with a Scrum board and huddle room is characteristic of an agile workspace.",
+      "answers": [
+        {
+          "id": "info100_h22_q43_a01",
+          "text": "Agile",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h22_q43_a02",
+          "text": "Traditional",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q43_a03",
+          "text": "Could be both traditional and agile.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q44",
+      "text": "The figure contrasts an object database (1), with objects linked to related objects, and a table-based database (2). What are they?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The first diagram stores related objects and their fields. The second organizes records in tables, so it is relational.",
+      "answers": [
+        {
+          "id": "info100_h22_q44_a01",
+          "text": "'1'= binary graph database, '2'= relational database",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q44_a02",
+          "text": "'1'= object-oriented database, '2'= relational database",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h22_q44_a03",
+          "text": "'1'= relational database, '2'= object-oriented database",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q45",
+      "text": "What kind of database key creates a relationship between two tables and helps maintain referential integrity?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "A foreign key references a key in another table, linking records and allowing the database to enforce referential integrity.",
+      "answers": [
+        {
+          "id": "info100_h22_q45_a01",
+          "text": "Super key",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q45_a02",
+          "text": "Compound key",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q45_a03",
+          "text": "Foreign key",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q46",
+      "text": "What is a key made from two or more columns whose combination uniquely identifies rows, even though each column alone may not?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "A composite key combines multiple attributes to identify a row. The attributes need not be unique individually.",
+      "answers": [
+        {
+          "id": "info100_h22_q46_a01",
+          "text": "Composite key",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h22_q46_a02",
+          "text": "Super key",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q46_a03",
+          "text": "Compound key",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q47",
+      "text": "What kind of database key is the selected column or group of columns used to uniquely identify every row in a table?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "A primary key is the designated identifier for each row and must be unique and non-null.",
+      "answers": [
+        {
+          "id": "info100_h22_q47_a01",
+          "text": "Candidate key",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q47_a02",
+          "text": "Primary key",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h22_q47_a03",
+          "text": "Super key",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q48",
+      "text": "In which normal form does each column contain atomic values, repeating attributes are not stored in multiple columns, and rows are keyed?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "First Normal Form requires each field to hold an atomic value and each row to be identifiable by a key. It rules out repeating groups.",
+      "answers": [
+        {
+          "id": "info100_h22_q48_a01",
+          "text": "Third Normal Form (3NF)",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q48_a02",
+          "text": "First Normal Form (1NF)",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h22_q48_a03",
+          "text": "Second Normal Form (2NF)",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q49",
+      "text": "The figure selects certain columns and rows from a Country table to produce a smaller result table. Which SQL operation is illustrated?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "SELECT retrieves chosen columns and rows from a table. JOIN combines related rows across tables, while INSERT adds rows.",
+      "answers": [
+        {
+          "id": "info100_h22_q49_a01",
+          "text": "SELECT",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h22_q49_a02",
+          "text": "JOIN",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q49_a03",
+          "text": "INSERT",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q50",
+      "text": "A UML diagram shows classes, attributes, objects, and relationships rather than interactions over time. What kind of structure is presented?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "A static UML structure describes classes, attributes, objects, and their relationships. Behavioural diagrams describe actions or interactions.",
+      "answers": [
+        {
+          "id": "info100_h22_q50_a01",
+          "text": "Behavioural",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q50_a02",
+          "text": "Static",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h22_q50_a03",
+          "text": "Procedural",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q51",
+      "text": "A UML use-case diagram shows actors interacting with system functions such as accepting orders and handling queries. What kind of structure is it?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "A use-case diagram models actors' interactions with system behaviour and functionality, so it is behavioural.",
+      "answers": [
+        {
+          "id": "info100_h22_q51_a01",
+          "text": "Behavioural",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h22_q51_a02",
+          "text": "Static",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q51_a03",
+          "text": "Procedural",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q52",
+      "text": "The right of people to choose freely under what circumstances and to what extent they reveal themselves, their attitudes, and their behaviour to others is called",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Privacy concerns people's ability to control when and how information about themselves is disclosed. Data security is about protecting data from unauthorized access or damage.",
+      "answers": [
+        {
+          "id": "info100_h22_q52_a01",
+          "text": "Privacy",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h22_q52_a02",
+          "text": "Voluntary disclosure",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q52_a03",
+          "text": "Data Security",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q53",
+      "text": "The GDPR defines what kind of measures for protecting personal-data privacy?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The GDPR is a binding legal regulation that establishes rights and obligations for processing personal data.",
+      "answers": [
+        {
+          "id": "info100_h22_q53_a01",
+          "text": "Cybersecurity",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q53_a02",
+          "text": "Guidelines and Recommendations",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q53_a03",
+          "text": "Legal (laws)",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q54",
+      "text": "The figure labels usability principles such as visibility, control, consistency, error prevention, recognition, and help. Which usability instrument is shown?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The labels correspond to Nielsen and Molich's usability heuristics, including visibility, consistency, error prevention, and help.",
+      "answers": [
+        {
+          "id": "info100_h22_q54_a01",
+          "text": "System Usability Score (SUS)",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q54_a02",
+          "text": "Quality in Use",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q54_a03",
+          "text": "Nielsen & Molich heuristics",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q55",
+      "text": "A ten-item questionnaire includes statements such as 'I found the system unnecessarily complex' and 'I felt very confident using the system'. Which usability instrument is it?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The ten alternating positive and negative statements are the System Usability Scale (SUS), a standardized usability questionnaire.",
+      "answers": [
+        {
+          "id": "info100_h22_q55_a01",
+          "text": "Quality in Use",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q55_a02",
+          "text": "Nielsen & Molich heuristics",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q55_a03",
+          "text": "System Usability Scale (SUS)",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q56",
+      "text": "The Tullis and Stetson (2004) graph plots the percentage of usability problems found against the number of evaluators. At which number of evaluators does the curve reach about 60%?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The curve reaches about 60% at three evaluators. More evaluators reveal additional problems, but the gains diminish.",
+      "answers": [
+        {
+          "id": "info100_h22_q56_a01",
+          "text": "3 evaluators",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h22_q56_a02",
+          "text": "5 evaluators",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q56_a03",
+          "text": "7 evaluators",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q57",
+      "text": "The figure groups Digital Citizens, Digital Administration, and Digital Industry into three levels. What does it illustrate?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The three groups are the pillars of an information society: citizens, public administration, and industry.",
+      "answers": [
+        {
+          "id": "info100_h22_q57_a01",
+          "text": "Basic dimensions of International Digital Economy and Society Index (I-DESI)",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q57_a02",
+          "text": "Pillars of information society",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h22_q57_a03",
+          "text": "Crowdsourcing",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_h22_q58",
+      "text": "The figure lists connectivity, human capital, internet-service use, digital-technology integration, and digital public services. What do these five dimensions describe?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Those five dimensions are the components of the International Digital Economy and Society Index (I-DESI).",
+      "answers": [
+        {
+          "id": "info100_h22_q58_a01",
+          "text": "International Digital Economy and Society Index (I-DESI)",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_h22_q58_a02",
+          "text": "Pillars of information society",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_h22_q58_a03",
+          "text": "Information and Communication Technology (ICT) sector",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

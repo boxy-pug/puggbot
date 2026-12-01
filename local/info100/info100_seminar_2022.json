@@ -1,0 +1,2308 @@
+{
+  "id": "info100_seminar_2022",
+  "title": "INFO100 – seminar quizzes 2022",
+  "categoryName": "INFO100",
+  "difficulty": "MEDIUM",
+  "tags": [
+    "INFO100",
+    "seminar",
+    "2022",
+    "information technology",
+    "programming",
+    "networks",
+    "databases",
+    "privacy"
+  ],
+  "questionCount": 99,
+  "plays": 0,
+  "topic": "Information technology",
+  "description": "All 99 questions from seven INFO100 seminar quizzes, using the separate answer documents as keys. Explanations flag missing or conflicting key entries, including Quiz No. 2 questions 12–13 and 16 and Quiz No. 7 question 11. A few prompts are clarified where source choices overlap. Figure-based prompts describe the relevant visual evidence and cite the source DOCX where the original image contains details the quiz cannot fully reproduce.",
+  "questions": [
+    {
+      "id": "info100_seminar_2022_qz01_q01",
+      "text": "A diagram places “Information” at the center of a cycle with “Occurrence,” “Transmission,” “Processing & management,” and “Usage.” Around the cycle are examples such as collecting and validating, networking and retrieving, and monitoring and planning. What does the diagram show?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The diagram presents information moving through a lifecycle: it occurs, is processed and managed, transmitted, and used. It is not a workflow for developing an information system.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz01_q01_a01",
+          "text": "Development of an information system",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz01_q01_a02",
+          "text": "How to combine information",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz01_q01_a03",
+          "text": "A typical lifecycle of information",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz01_q02",
+      "text": "A CD-ROM diagram labels bit values as “bump” when viewed from the top and “pit” when viewed from the bottom. What does “PandA” name?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "CD-ROM data is encoded through physical variations along the disc track. The diagram uses bumps and pits to illustrate two fundamental digital states: present and not present.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz01_q02_a01",
+          "text": "An example of information digitization",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz01_q02_a02",
+          "text": "Two fundamental patterns of digital information (present and not present)",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz01_q02_a03",
+          "text": "An example of a decimal system",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz01_q03",
+      "text": "Which decimal number is represented by the binary number 011001?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "In 011001, the 16, 8, and 1 places are set. Their sum is 16 + 8 + 1 = 25.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz01_q03_a01",
+          "text": "15",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz01_q03_a02",
+          "text": "25",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz01_q03_a03",
+          "text": "50",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz01_q04",
+      "text": "The illustrated six-bit pattern is 100101. Its positions, from left to right, have weights 32, 16, 8, 4, 2, and 1. What total does the pattern represent?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The 1 bits are in the 32, 4, and 1 positions. Adding those weights gives 32 + 4 + 1 = 37.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz01_q04_a01",
+          "text": "32",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz01_q04_a02",
+          "text": "35",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz01_q04_a03",
+          "text": "37",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz01_q05",
+      "text": "The picture shows a physical card covered with numbered rows and columns, with holes punched at selected positions. What does it illustrate?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "A punch card represents information through the presence or absence of holes at defined positions. It is therefore an example of a digitized punch card.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz01_q05_a01",
+          "text": "A census card",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz01_q05_a02",
+          "text": "A digitized punch card",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz01_q05_a03",
+          "text": "An Enigma cipher-machine card",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz01_q06",
+      "text": "The picture shows a man beside an open wooden case containing rows of electronic boards, with a technical diagram fixed inside the lid. Which listed item is the picture identified as?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The source quiz identifies the pictured device as a Turing machine. The image shows a physical electronic apparatus, so the term is being used in the quiz’s historical-device sense rather than as a description of the abstract model alone.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz01_q06_a01",
+          "text": "A MEMEX device",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz01_q06_a02",
+          "text": "A Turing machine",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz01_q06_a03",
+          "text": "An Enigma cipher machine",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz01_q07",
+      "text": "Turing’s wartime codebreaking work involved the Bombe, an electromechanical machine used against Enigma. What was this codebreaking work used to do?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "An abstract Turing machine is a mathematical model of computation, not a cipher machine. Turing’s wartime Bombe work helped find Enigma settings so intercepted messages could be decrypted.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz01_q07_a01",
+          "text": "Solve mathematical problems",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz01_q07_a02",
+          "text": "Program computers",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz01_q07_a03",
+          "text": "Help decrypt Enigma-encrypted messages",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz01_q08",
+      "text": "MEMEX is a device ...",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The MEMEX was envisioned as a personal store of books, records, and other information that a person could retrieve through associative links. It was a proposed information-management device, not a cipher-code store.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz01_q08_a01",
+          "text": "In which an individual stores books and records and can retrieve and share that information quickly, somewhat like a personal computer",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz01_q08_a02",
+          "text": "That stores codes for encrypting and decrypting information",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz01_q08_a03",
+          "text": "Used for saving the results of information processing",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz01_q09",
+      "text": "ENIAC (Electronic Numerical Integrator and Computer) was ...",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "ENIAC was one of the first general-purpose electronic computers. It was not literally the first computer ever, since earlier mechanical and electromechanical computing machines existed.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz01_q09_a01",
+          "text": "A personal calculator",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz01_q09_a02",
+          "text": "One of the first general-purpose electronic computers",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz01_q09_a03",
+          "text": "A cipher machine",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz01_q10",
+      "text": "The picture is a close-up of a multi-pin chip mounted on a circuit board. What is it showing?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "The pictured packaged chip is an integrated circuit. Vacuum tubes and individual transistors are different electronic components, not the complete chip shown here.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz01_q10_a01",
+          "text": "A vacuum tube",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz01_q10_a02",
+          "text": "A set of transistors",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz01_q10_a03",
+          "text": "An integrated circuit",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz01_q11",
+      "text": "A diagram lists “Well-Defined Inputs,” “Well-Defined Outputs,” “Clear and Unambiguous,” “Finite-ness,” “Feasible,” and “Language Independent.” These are the most important characteristics of what?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "These are standard properties used to describe an algorithm. They specify what goes in and out and require a clear, executable process that eventually finishes.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz01_q11_a01",
+          "text": "Programs",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz01_q11_a02",
+          "text": "Algorithms",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz01_q11_a03",
+          "text": "Computers",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz01_q12",
+      "text": "A flowchart begins with “Input membrane data,” initializes values, performs a calculation, tests conditions in Yes/No decision diamonds, updates values in loops, saves results, and eventually reaches “Stop.” What is the figure an example of?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "A flowchart expresses an algorithm as ordered operations, decisions, and loops. The pictured steps and branches describe a procedure, rather than a physical machine.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz01_q12_a01",
+          "text": "A Turing machine",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz01_q12_a02",
+          "text": "An algorithm",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz01_q12_a03",
+          "text": "A computer program",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz02_q01",
+      "text": "A three-level knowledge-hierarchy pyramid labels its bottom, middle, and top levels 1, 2, and 3. The levels rise from collected and organized material through summarizing and analyzing to synthesizing and decision making. What should labels 1, 2, and 3 be?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The hierarchy moves from data at the base to information and then knowledge at the top. Higher levels reflect interpretation and synthesis of what is collected below.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz02_q01_a01",
+          "text": "Knowledge, information, data",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz02_q01_a02",
+          "text": "Data, knowledge, information",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz02_q01_a03",
+          "text": "Data, information, knowledge",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz02_q02",
+      "text": "The General Definition of Information (GDI) says that ...",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Under the GDI, information is based on one or more data items, and the data must be well formed and meaningful. Well-formed data that lacks meaning does not meet that definition.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz02_q02_a01",
+          "text": "Information should be based on some data (n ≥ 1), it should be well formed, and the well-formed data is meaningful",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz02_q02_a02",
+          "text": "Information should be based on some data (n ≥ 1); form is not important, but the data should be meaningful",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz02_q02_a03",
+          "text": "Information should be based on some data (n ≥ 1), it should be well formed, but it may also be open to interpretation",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz02_q03",
+      "text": "The illustration combines a digital scale, a blood-pressure measuring device, and a calendar-like digital display. What kind of data do these examples illustrate?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "These devices present readings or selections as distinct digital values. That is digital, discrete data rather than a continuously varying analogue signal.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz02_q03_a01",
+          "text": "Digital, discrete data",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz02_q03_a02",
+          "text": "Analogue, continuous data",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz02_q03_a03",
+          "text": "A mixture of discrete and analogue data",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz02_q04",
+      "text": "The illustration combines a mechanical weighing scale, a blood-pressure apparatus, and a horizontal bar chart. What kind of data do these examples illustrate?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Analogue representations vary along a continuous range, as with a mechanical measurement scale. The quiz groups the illustrated measuring and chart examples as analogue, continuous data.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz02_q04_a01",
+          "text": "Digital, discrete data",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz02_q04_a02",
+          "text": "Analogue, continuous data",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz02_q04_a03",
+          "text": "A mixture of discrete and analogue data",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz02_q05",
+      "text": "In a data diagram, qualitative data is illustrated by the text “It was great fun.” Quantitative data branches to label 1, shown as five separate dots, and label 2, shown as a decimal value (3.265…) on a continuous bar. What should labels 1 and 2 be?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Five separate dots represent countable, discrete values. A decimal value along a continuous bar represents continuous data.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz02_q05_a01",
+          "text": "Discrete and continuous",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz02_q05_a02",
+          "text": "Continuous and discrete",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz02_q05_a03",
+          "text": "Binary and non-binary",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz02_q06",
+      "text": "The figure shows three older examples: a map, a gramophone, and an hourglass. What kind of systems are they presented as?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "The examples represent older analogue systems. Their information or operation is represented through physical forms or continuously varying processes rather than digital states.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz02_q06_a01",
+          "text": "Old analogue systems",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz02_q06_a02",
+          "text": "Old discrete systems",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz02_q07",
+      "text": "The figure shows an espresso machine with controls and two cups beneath its outlets. What kind of system is it presented as?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "The coffee machine is the quiz’s example of a new discrete system. Its settings and operations are selected as distinct states rather than represented by a continuously varying quantity.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz02_q07_a01",
+          "text": "A new analogue system",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz02_q07_a02",
+          "text": "A new discrete system",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz02_q08",
+      "text": "Computers are usually seen as ...",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Most conventional computers represent information using distinct digital states, commonly encoded as bits. This is why they are usually described as digital or discrete systems.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz02_q08_a01",
+          "text": "Digital or discrete systems",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz02_q08_a02",
+          "text": "Continuous or analogue systems",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz02_q08_a03",
+          "text": "There are both kinds around",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz02_q09",
+      "text": "In the course's analogue-versus-digital comparison, computers that operate in real time and monitor or control events as they happen are ...",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Analogue computers work with continuously varying signals, which suits some real-time monitoring and control tasks. Real-time systems can also be digital, so real-time operation alone does not make a computer analogue.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz02_q09_a01",
+          "text": "Discrete computers",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz02_q09_a02",
+          "text": "Analogue computers",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz02_q10",
+      "text": "The illustration shows red, green, and blue light beams overlapping to form colored regions. Which colored lights are needed to form a pixel?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Displays commonly form pixel colors by combining red, green, and blue light. This additive RGB model can produce many colors through different channel intensities.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz02_q10_a01",
+          "text": "Red, green, and black (RGB)",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz02_q10_a02",
+          "text": "Red, grey, and blue (RGB)",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz02_q10_a03",
+          "text": "Red, green, and blue (RGB)",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz02_q11",
+      "text": "Liquid Crystal Display (LCD) technology is",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "LCDs use liquid crystals and polarizing filters to control how much light passes through the display. The answer key selects TV screens, but LCDs are also used in computer monitors and mobile devices, so the source question has more than one defensible option.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz02_q11_a01",
+          "text": "A combination of polarizing filters and liquid crystals used in analogue computers to better process input signals",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz02_q11_a02",
+          "text": "A combination of polarizing filters and liquid crystals used in computer monitors and screens of mobile devices",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz02_q11_a03",
+          "text": "A combination of polarizing filters and liquid crystals used in TV screens",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz02_q12",
+      "text": "The illustration is a smooth sound-wave trace with no separate sample marks, plotted against time. Is it a continuous analogue representation or a digitized representation of the sound wave?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "A continuous curve represents the signal at every point in time. A digitized representation would show discrete samples or quantized values instead of only a smooth waveform.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz02_q12_a01",
+          "text": "Continuous (analogue) representation of the sound wave",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz02_q12_a02",
+          "text": "Digitized representation of the sound wave",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz02_q13",
+      "text": "A sound-wave diagram compares “Rate 1” and “Rate 2.” Rate 2 has more sample marks across the same waveform and time interval. Which sample rate is faster?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "A higher sample rate takes more measurements during the same time interval. Rate 2 is denser, so it samples the waveform faster.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz02_q13_a01",
+          "text": "Rate 1",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz02_q13_a02",
+          "text": "Rate 2",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz02_q14",
+      "text": "A table lists four binary quantities: (1) 2^10 = 1,024 bytes, (2) 2^20 = 1,048,576 bytes, (3) 2^30 = 1,073,741,824 bytes, and (4) 2^40 = 1,099,511,627,776 bytes. Which names belong in positions 1–4?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "In the binary convention used by the question, each step is 1,024 times the previous unit. The sequence is kilobyte, megabyte, gigabyte, and terabyte.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz02_q14_a01",
+          "text": "(1) 1 Megabyte (MB), (2) 1 Gigabyte (GB), (3) 1 Kilobyte (KB), (4) 1 Terabyte (TB)",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz02_q14_a02",
+          "text": "(1) 1 Kilobyte (KB), (2) 1 Megabyte (MB), (3) 1 Terabyte (TB), (4) 1 Gigabyte (GB)",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz02_q14_a03",
+          "text": "(1) 1 Kilobyte (KB), (2) 1 Megabyte (MB), (3) 1 Gigabyte (GB), (4) 1 Terabyte (TB)",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz02_q14_a04",
+          "text": "(1) 1 Kilobyte (KB), (2) 1 Gigabyte (GB), (3) 1 Megabyte (MB), (4) 1 Terabyte (TB)",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz02_q15",
+      "text": "What kind of data is secondary data?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Secondary data has already been collected by someone other than the current primary user or researcher. It may later be reused for a different question or analysis.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz02_q15_a01",
+          "text": "Secondary data refers to historic data.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz02_q15_a02",
+          "text": "Secondary data refers to data presented in the public media.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz02_q15_a03",
+          "text": "Secondary data refers to data collected by someone other than the primary user.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz02_q16",
+      "text": "What is primary data?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Primary data is collected directly by the user or researcher for their own purpose. The supplied key lists c, which describes data derived from other data. Option b gives the primary-data definition.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz02_q16_a01",
+          "text": "It refers to all data stored in any form of databases.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz02_q16_a02",
+          "text": "Primary data refers to data collected by users who store it in their systems and use it as the principal (main) users.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz02_q16_a03",
+          "text": "Data derived from different kinds of data.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz02_q17",
+      "text": "What is metadata?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Metadata is data that describes other data. Examples include a file’s author, creation date, format, or location.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz02_q17_a01",
+          "text": "It is secondary data.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz02_q17_a02",
+          "text": "It is primary data.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz02_q17_a03",
+          "text": "It is data about data.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz02_q18",
+      "text": "What can be described as explicit and implicit (“silent”), internalized (personalized) and externalized, descriptive (“knowing that …”) and procedural (“knowing how …”), individual and collective?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Knowledge can be explicit or tacit, personal or shared, and descriptive or procedural. These dimensions distinguish knowledge from raw data and organized information.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz02_q18_a01",
+          "text": "Data",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz02_q18_a02",
+          "text": "Information",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz02_q18_a03",
+          "text": "Knowledge",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz02_q19",
+      "text": "A diagram flows from an information source to a transmitter, then as a signal to a receiver and destination; a noise source feeds into the signal path. Which process does this represent?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The diagram represents transmission through a communication channel, including a transmitter, receiver, and possible noise. In the quiz’s categories, this is data transmission.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz02_q19_a01",
+          "text": "Data transmission",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz02_q19_a02",
+          "text": "Information transmission",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz02_q19_a03",
+          "text": "Knowledge transmission",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz02_q20",
+      "text": "A communication diagram shows an informer/source encoding a message for a transmitter, a message represented through an alphabet, and a receiver decoding it for an informee/destination; a noise source is also shown. What kind of model is this?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The diagram describes communication from a source to a destination through encoding and decoding. The noise source represents interference in that communication process.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz02_q20_a01",
+          "text": "A data model",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz02_q20_a02",
+          "text": "An information model",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz02_q20_a03",
+          "text": "A communication model",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz02_q21",
+      "text": "A photograph shows Claude Shannon seated beside large computing equipment. The question asks how Shannon described the process of transmission. Which approach is associated with his theory?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Shannon’s information theory uses probabilities to quantify uncertainty and information. Message length and transmission time are not, by themselves, the defining basis of the theory.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz02_q21_a01",
+          "text": "Using probabilities",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz02_q21_a02",
+          "text": "Using the length of the message",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz02_q21_a03",
+          "text": "Calculating the time needed for transmission",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz03_q01",
+      "text": "Cascading Style Sheets (CSS) is… The figure contrasts HTML and CSS: the HTML5 logo is associated with content and structure, while the CSS3 logo is associated with style and presentation. Which statement completes the definition?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "CSS is a style-sheet language that describes how structured document content should look, including fonts, sizes, and colors. HTML provides the content and structure that CSS styles.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz03_q01_a01",
+          "text": "An extension of HTML that describes the presentation style of a structured document, such as its font, text size, and color.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz03_q01_a02",
+          "text": "A standard that defines a document's content and structure, such as headings and paragraphs.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz03_q01_a03",
+          "text": "A language that describes the presentation style of a structured document, such as its font, text size, and color.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz03_q02",
+      "text": "Which of the three elements of CSS focuses on styling pages, including fonts, colors, margins, paragraphs, and headings?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "In the name Cascading Style Sheets, style refers to the presentation rules applied to a document. Cascading describes how rules are resolved, and sheets are the collections of those rules.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz03_q02_a01",
+          "text": "Cascading",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz03_q02_a02",
+          "text": "Style",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz03_q02_a03",
+          "text": "Sheets",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz03_q03",
+      "text": "What should be written in place of labels 1, 2, and 3? The figure shows the CSS rule `body { color: #333333; }`: label 1 points to `body`, label 2 to `color`, and label 3 to `#333333`.",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "A CSS selector identifies which elements a rule targets, so `body` is the selector. The property is `color`, and `#333333` is the value assigned to that property.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz03_q03_a01",
+          "text": "Property, selector, value",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz03_q03_a02",
+          "text": "Selector, value, property",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz03_q03_a03",
+          "text": "Selector, property, value",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz03_q04",
+      "text": "What kind of communication is illustrated? The figure shows one sender with arrows directed to four receivers.",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Broadcast communication sends a message to all destinations on the relevant network. Point-to-point has one sender and one receiver, while multicast targets a selected group.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz03_q04_a01",
+          "text": "Point to point",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz03_q04_a02",
+          "text": "Multicast",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz03_q04_a03",
+          "text": "Broadcast",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz03_q05",
+      "text": "Which network is shown? The figure is a map of the United States with connected research sites including SRI, Stanford, UCSB, UCLA, Utah, RAND, SDC, CASE, Lincoln, Carnegie, BBN, Harvard, and MIT.",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "ARPANET was an early packet-switched network linking research institutions. NORSAR was a Norwegian research center connected to ARPANET, not the name of the entire network shown here.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz03_q05_a01",
+          "text": "Internet",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz03_q05_a02",
+          "text": "ARPANET",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz03_q05_a03",
+          "text": "NORSAR",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz03_q06",
+      "text": "Packet switching refers to which process? The figure shows two computers communicating through a cloud of network nodes; packets labeled 1 and 2 travel along different routes through the nodes.",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Packet switching divides a message into packets that can be forwarded through a network, potentially along different routes. The destination reassembles the packets into the original message.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz03_q06_a01",
+          "text": "Protocols in which messages are divided into packets before they are sent",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz03_q06_a02",
+          "text": "Protocols in which several messages are grouped together before they are sent",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz03_q07",
+      "text": "The figure shows a campus building and several computers connected within a single campus network. What kind of network is this?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "A LAN connects devices across a limited area such as a building or campus. A WAN connects networks across much larger geographic distances.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz03_q07_a01",
+          "text": "Local Area Network (LAN)",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz03_q07_a02",
+          "text": "Wide Area Network (WAN)",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz03_q08",
+      "text": "The figure shows coffee-shop, house, and campus networks linked through Internet gateways, an Internet service provider, and servers. What kind of network connects these geographically separate networks?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "A WAN connects networks across broad geographic areas, often using service-provider infrastructure and gateways. Each individual home, shop, or campus network may itself be a LAN.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz03_q08_a01",
+          "text": "Local Area Network (LAN)",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz03_q08_a02",
+          "text": "Wide Area Network (WAN)",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz03_q09",
+      "text": "The figure shows a modem and router connected to the Internet, with a desktop and several laptops linked to the router without cables. What kind of network is illustrated?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "The computers connect to the router wirelessly, so the local network uses wireless links. The modem's Internet connection does not change that local connection type.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz03_q09_a01",
+          "text": "Wired network",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz03_q09_a02",
+          "text": "Wireless network",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz03_q10",
+      "text": "What values belong in locations 1, 2, and 3? The figure labels the three columns `2000`, `2080`, and `4000`. Its rows show 48 + 2 leading to location 1, 9 + 0 leading to location 2, and 14 + 14 leading to location 3.",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Add the two values in each row: 48 + 2 = 50, 9 + 0 = 9, and 14 + 14 = 28. The locations therefore contain 50, 9, and 28 in order.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz03_q10_a01",
+          "text": "50, 10, 28",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz03_q10_a02",
+          "text": "50, 9, 28",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz03_q10_a03",
+          "text": "50, 9, 24",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz03_q11",
+      "text": "What should replace labels 1 and 2? The figure shows a program in a standard language such as C, C++, or Java at stage 1, then a human-readable assembly-language representation at stage 2, followed by binary. The arrows are labeled Compile and Assemble.",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "A compiler translates source code in a programming language into assembly language in this example. An assembler then converts the assembly instructions into binary machine code.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz03_q11_a01",
+          "text": "Assembly language (1), programming language (2)",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz03_q11_a02",
+          "text": "Programming language (1), assembly language (2)",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz03_q12",
+      "text": "What does the figure illustrate about the role of a computer? A problem and an input arrow point toward a box labeled Computer, and an output arrow leaves the box.",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "A program is a set of instructions that tells a computer how to process input and produce output. An algorithm is the method for solving a problem, while the CPU is the hardware that executes instructions.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz03_q12_a01",
+          "text": "Algorithm",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz03_q12_a02",
+          "text": "Program",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz03_q12_a03",
+          "text": "CPU",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz03_q13",
+      "text": "The flowchart starts by setting X = 0, increments X by 1, prints X, and tests whether X < 20. If the test is yes, it loops back to increment X; otherwise, it ends. What task does this algorithm perform?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The first increment changes X from 0 to 1, which is then printed. The loop continues through 20, so the algorithm prints the integers 1 through 20.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz03_q13_a01",
+          "text": "Printing numbers 1–20",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz03_q13_a02",
+          "text": "Sorting numbers 1–20",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz03_q13_a03",
+          "text": "Summing numbers 1–20",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz03_q14",
+      "text": "The figure shows an unsorted array and successive passes that grow a sorted section from left to right. On each pass, the next item is inserted into its place in the sorted section. Which algorithm is illustrated?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Insertion sort maintains a sorted prefix and inserts each next item into its correct position within that prefix. Merge sort instead divides data into parts and merges sorted parts together.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz03_q14_a01",
+          "text": "Sorting by insertion",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz03_q14_a02",
+          "text": "Sorting by merge",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz03_q15",
+      "text": "Big-O notation evaluates algorithm efficiency in terms of which resource? The figure is a data-structure table with rows such as Array, Stack, Queue, linked lists, Hash Table, and trees. Its columns show average and worst-case time complexity for access, search, insertion, and deletion, plus worst-case space complexity.",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Big-O describes how resource use grows as input size increases, and it can describe either time or space complexity. The keyed choice reflects the course's emphasis on time while recognizing both resources.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz03_q15_a01",
+          "text": "The time algorithms require to run",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz03_q15_a02",
+          "text": "The space algorithms require",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz03_q15_a03",
+          "text": "Both time and space, but dominantly time",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz04_q01",
+      "text": "What kind of communication is illustrated? The figure shows one arrow from a sender directly to one receiver.",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Point-to-point communication has one sender and one receiver. Broadcasting sends to all destinations, while multicasting sends to a selected group.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz04_q01_a01",
+          "text": "Broadcasting",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz04_q01_a02",
+          "text": "Multicasting",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz04_q01_a03",
+          "text": "Point to point",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz04_q02",
+      "text": "Synchronous communication is a kind of communication in which:",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Synchronous communication requires the sender and receiver to be active at the same time. In asynchronous communication, a message can be sent and received at different times.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz04_q02_a01",
+          "text": "The sender and receiver are active at the same time, so sending and receiving happen together.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz04_q02_a02",
+          "text": "The sender and receiver do not have to be active at the same time, so sending and receiving can happen at different times.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz04_q03",
+      "text": "The illustration shows an example of which kind of communication? A timeline marks Monday, Wednesday, Thursday, and Sunday above the caption “An open, delayed communication, mostly across digital channels.” It gives social media, chat, e-mail, and analog snail mail as examples.",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Asynchronous communication allows participants to send and receive messages at different times. E-mail and delayed social-media messages do not require both people to be online together.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz04_q03_a01",
+          "text": "Synchronous communication",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz04_q03_a02",
+          "text": "Asynchronous communication",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz04_q04",
+      "text": "The map shows which network? It contrasts a small 1969 map of early sites, including SRI, UCSB, UCLA, and Utah, with a larger 1982 network map showing U.S. sites such as Stanford, Berkeley/Xerox, RAND, Utah, UCLA, Harvard, and the Pentagon, as well as Hawaii and London.",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The map depicts ARPANET and its historical expansion, including an international connection associated with NORSAR. NORSAR was a research connection to ARPANET, whereas the Internet is the broader internetwork that developed later.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz04_q04_a01",
+          "text": "Internet",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz04_q04_a02",
+          "text": "ARPANET",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz04_q04_a03",
+          "text": "ARPANET with NORSAR",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz04_q05",
+      "text": "What does the “Long Tail” mean in the context of the World Wide Web? The figure plots popularity against products: a steep red region labeled “Head” drops into a long, low orange region labeled “Long Tail.”",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The long tail refers to the many less-popular items beyond the small set of highly popular items in the head. The Web can help people reach this broad range of niche content rather than only the most popular center.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz04_q05_a01",
+          "text": "The impact of noise in communication",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz04_q05_a02",
+          "text": "Communication reaching throughout the Web, to the edges and not just the center—to the long tail, not just the head",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz04_q05_a03",
+          "text": "Marketing strategies",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz04_q06",
+      "text": "Which version of the Web is generally described as the semantic Web?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Web 3.0 is commonly associated with the semantic Web, where data is structured so that systems can interpret relationships and meaning. Web 1.0 is associated with mostly static pages, while Web 2.0 emphasizes interactive and user-generated content.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz04_q06_a01",
+          "text": "Web 1.0",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz04_q06_a02",
+          "text": "Web 2.0",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz04_q06_a03",
+          "text": "Web 3.0",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz04_q07",
+      "text": "The figure shows clients—a laptop, desktop computer, and mobile device—communicating with servers through an Internet-protocol cloud labeled HTTP, FTP, SMTP, and POP. What does SMTP regulate?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "SMTP stands for Simple Mail Transfer Protocol and is used to send e-mail between clients and mail servers. FTP is the protocol in this list associated with file transfer.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz04_q07_a01",
+          "text": "File transfer",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz04_q07_a02",
+          "text": "Simple mail transfer",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz04_q07_a03",
+          "text": "Post office transfer",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz04_q08",
+      "text": "XML stands for Extensible Markup Language, a markup language for textual data. In the comparison table, label 1 is above the column that formats and displays web-page data, uses predefined tags, may omit closing tags, is not case-sensitive, and is directly viewable in a browser. Label 2 is above the column that carries data with descriptions, allows user-defined tags, requires closing tags, is case-sensitive, and needs a stylesheet to be viewable. Which labels are correct?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "HTML uses predefined markup to structure and display web pages, matching the properties in column 1. XML carries structured data with user-defined tags and stricter tag and case rules, matching column 2.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz04_q08_a01",
+          "text": "HTML (1) and XML (2)",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz04_q08_a02",
+          "text": "XML (1) and HTML (2)",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz04_q09",
+      "text": "The figure shows a hospital antimicrobial-stewardship support system. Hospital systems provide data to a knowledge module and inference engine; functional modules include infection assessment, antibiotic recommendations, alerts, epidemiology, reporting, dashboards, and patient-centered decision support. What kind of information system does this exemplify?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "A decision support system analyzes data and applies models or rules to help people make decisions. The figure's recommendations, alerts, and patient-centered support show that decision-support role.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz04_q09_a01",
+          "text": "Knowledge management system",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz04_q09_a02",
+          "text": "Database management system",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz04_q09_a03",
+          "text": "Decision support system",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz04_q10",
+      "text": "The figure shows applications, other DBMSs, and users interacting with a central DBMS labeled “Define, record, query, update, manage data.” The DBMS connects to a storage area containing relational, hierarchical, flat-file, and object databases. What kind of system is shown?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "A database management system defines, stores, queries, updates, and manages data. Its storage can use different database models, such as relational or hierarchical databases.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz04_q10_a01",
+          "text": "Knowledge management system",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz04_q10_a02",
+          "text": "Database management system",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz04_q10_a03",
+          "text": "Decision support system",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz04_q11",
+      "text": "The figure shows a five-step knowledge cycle: 1, Knowledge Creating; 2, Knowledge Sharing; 3, Knowledge Structuring; 4, Knowledge Structuring; and 5, Knowledge Auditing. Arrows connect the stages and loop from auditing back to recreating knowledge. Smaller nodes refer to text/explicit knowledge, communication, products/services/processes, information mapping/storage/retrieval, and auditing knowledge assets. What kind of system does this illustrate?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "A knowledge management system supports creating, sharing, organizing, and auditing an organization's knowledge. The cycle's stages and supporting activities are centered on managing knowledge rather than simply storing database records.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz04_q11_a01",
+          "text": "Knowledge management system",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz04_q11_a02",
+          "text": "Database management system",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz04_q11_a03",
+          "text": "Decision support system",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz04_q12",
+      "text": "The figure is a six-stage circular process labeled 1) Assess Needs, 2) Design Specifications, 3) Design / Develop / Test software, 4) Implement Systems, 5) Support Operations, and 6) Evaluate Performance. What does it illustrate?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "The stages cover planning, designing, building, implementing, operating, and evaluating an information system. Together they describe an information-system development life cycle.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz04_q12_a01",
+          "text": "The main phases of information-system development (a development life cycle)",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz04_q12_a02",
+          "text": "Information-system characteristics",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz04_q12_a03",
+          "text": "Information-system model",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz04_q13",
+      "text": "The figure shows a client interface exchanging HTML with a web server. The server contains web-construction logic and business logic. What kind of information system is illustrated?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "A web-based information system uses a web client and server to present and process information. The browser-facing client and web-server logic in the figure identify this architecture.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz04_q13_a01",
+          "text": "Mobile information system",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz04_q13_a02",
+          "text": "Web-based information system",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz04_q13_a03",
+          "text": "E-commerce system",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz04_q14",
+      "text": "What kind of information-system development is illustrated? The diagram shows a circular, iterative process: a project begins with requirements, then development iterations add functionality and integrate/test it. Feedback leads to more iterations; after acceptance and testing, a release goes to market, while a failed test leads to recording changes and another iteration.",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Agile development builds and tests software in repeated increments, using feedback to guide later iterations. A release follows acceptance and testing rather than waiting for one uninterrupted sequence of phases.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz04_q14_a01",
+          "text": "Waterfall",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz04_q14_a02",
+          "text": "Agile",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz04_q15",
+      "text": "What kind of information-system development is illustrated? The figure shows a descending sequence of phases connected in order: Requirements → Design → Implementation → Verification → Maintenance.",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "The waterfall model progresses through defined phases in sequence, from requirements and design to implementation, verification, and maintenance. Agile methods instead emphasize iterative development and feedback.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz04_q15_a01",
+          "text": "Waterfall",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz04_q15_a02",
+          "text": "Agile",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz05_q01",
+      "text": "The figure contains a City table (ID, City, State, Longitude_E, Latitude_E) and a Weather table (City_id, Month, Temp_h, Temp_l, Rain), linked by City.ID = Weather.City_id. Which database model does it illustrate? [Source visual: div/quiz-2022/INFO 100 h_22 Quiz  5 (EN).docx, Quiz 5, Q1. Individual sample readings in the Weather table are too small to reproduce reliably; the table structure and link are visible.]",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "A relational database organizes data in tables and relates rows through shared key values. The City-to-Weather ID link identifies the model. The sample measurements are not needed to recognize it.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz05_q01_a01",
+          "text": "relational database",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz05_q01_a02",
+          "text": "object database",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz05_q01_a03",
+          "text": "graph database",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz05_q02",
+      "text": "A Student table has columns StudentID, Roll No, First Name, LastName, and Email. Its annotations mark StudentID as the primary key and Roll No and Email as alternate keys, with these columns identified as candidate keys. What do database keys help do? [Source visual: div/quiz-2022/INFO 100 h_22 Quiz  5 (EN).docx, Quiz 5, Q2.]",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "A key identifies a row uniquely, which lets a database find and relate records reliably. The primary key is the chosen identifier. Other candidate keys can be alternate keys. Keys support integrity, not secrecy.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz05_q02_a01",
+          "text": "to secure secrecy of the data in a database",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz05_q02_a02",
+          "text": "to identify any row of data in a table",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz05_q02_a03",
+          "text": "keep dependencies between data",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz05_q03",
+      "text": "What is the designated column or group of columns chosen as a table's main unique identifier?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "A primary key is the selected unique identifier for rows in a table. A superkey is any column set that guarantees uniqueness, while an alternate key is a candidate key not selected as the primary key.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz05_q03_a01",
+          "text": "super key",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz05_q03_a02",
+          "text": "alternate key",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz05_q03_a03",
+          "text": "primary key",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz05_q04",
+      "text": "What is the process of organizing data in a database to reduce data redundancy and problems caused by functional dependencies?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Normalization structures tables to reduce repeated facts and update anomalies. Functional dependencies guide the decomposition. Database design is broader and includes choices beyond normalization.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz05_q04_a01",
+          "text": "database structuring",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz05_q04_a02",
+          "text": "database design",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz05_q04_a03",
+          "text": "normalization",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz05_q05",
+      "text": "The figure shows a Product table with columns ProductID, Color, and Price. For example, ProductID 1 has Color = Yellow,Red in one cell; the revised table splits this into Color1 = Yellow and Color2 = Red, with separate columns for multiple colors. Which normal form is illustrated? [Source visual: div/quiz-2022/INFO 100 h_22 Quiz  5 (EN).docx, Quiz 5, Q5.]",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The figure presents this as a first normal form step because it splits the comma-separated Yellow,Red value into single values. Strictly, repeating Color1 and Color2 columns are not an ideal final design. A separate ProductColor table with one row per color avoids that repeating group.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz05_q05_a01",
+          "text": "1st normal form",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz05_q05_a02",
+          "text": "2nd normal form",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz05_q05_a03",
+          "text": "3rd normal form",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz05_q06",
+      "text": "The figure starts with a CourseRegistration table containing student, course, qualification, and grade information. It decomposes the data into Student_ID/Name, Student_ID/Course_Title/Grade, and Course_Title/Qualification tables. Which normal form does the figure show? [Source visual: div/quiz-2022/INFO 100 h_22 Quiz  5 (EN).docx, Quiz 5, Q6. Some example cell entries are too small to reproduce reliably; the table structure and decomposition are visible.]",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "HARD",
+      "explanation": "The source key identifies this decomposition as third normal form. The decomposition separates student facts, enrollment/grade facts, and course qualification facts so non-key attributes are associated with the key they depend on, reducing transitive dependencies and update anomalies.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz05_q06_a01",
+          "text": "1st normal form",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz05_q06_a02",
+          "text": "2nd normal form",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz05_q06_a03",
+          "text": "3rd normal form",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz05_q07",
+      "text": "Source label d. The figure annotates this statement: UPDATE country SET population = population + 1 WHERE name = 'USA'; The clauses and expression are labeled in the figure. Which language is the example written in? [Source visual: div/quiz-2022/INFO 100 h_22 Quiz  5 (EN).docx, Quiz 5, Q7 (source label d).]",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "This is SQL: UPDATE changes rows, SET specifies the new value, and WHERE selects which rows to change. XML is a markup language, and JavaScript is a programming language rather than the language used by this statement.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz05_q07_a01",
+          "text": "XML (the source option is misspelled “XLML”)",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz05_q07_a02",
+          "text": "JavaScript",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz05_q07_a03",
+          "text": "SQL",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz05_q08",
+      "text": "Source label e. The statement is: “The logical database equals (is the same as) physical database.” The accompanying diagram shows a query processor connecting a query to physical and logical databases. Is the statement true or false? [Source visual: div/quiz-2022/INFO 100 h_22 Quiz  5 (EN).docx, Quiz 5, Q8 (source label e).]",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "False. The logical database describes the data organization and structures visible to users and applications, while the physical database describes how data is stored. A DBMS maps between them, so the two are related but are not necessarily the same.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz05_q08_a01",
+          "text": "True",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz05_q08_a02",
+          "text": "False",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz05_q08_a03",
+          "text": "True in some cases, but not always.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz05_q09",
+      "text": "Source label f. The figure contrasts an object diagram on the left, with customer, bank-account, and address objects, and relational tables on the right, labeled Customers, Addresses, and BankAccounts. What does the figure illustrate? [Source visual: div/quiz-2022/INFO 100 h_22 Quiz  5 (EN).docx, Quiz 5, Q9 (source label f).]",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The left side represents an object-oriented database, where records are modeled as objects and references. The right side represents a relational database, where data is stored in tables connected through key values.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz05_q09_a01",
+          "text": "Two examples of object-oriented databases",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz05_q09_a02",
+          "text": "Two examples of relational database",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz05_q09_a03",
+          "text": "One object-oriented database (on the left) and one relational database (on the right)",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz06_q01",
+      "text": "Which system development method is a purely Agile method?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Extreme programming (XP) is an Agile method built around short development cycles, frequent feedback, and practices such as continuous integration. Waterfall is sequential, while the spiral model combines iterative work with more traditional planning and risk analysis.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz06_q01_a01",
+          "text": "Spiral",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz06_q01_a02",
+          "text": "Waterfall",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz06_q01_a03",
+          "text": "Extreme programming (XP)",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz06_q02",
+      "text": "The figure outlines a Scrum cycle: work is selected from a product backlog during sprint planning, completed in a 1–4 week sprint, and reviewed; it also shows daily Scrum meetings, a burndown chart, and a retrospective. Scrum system development is iterative. [Source visual: div/quiz-2022/INFO100 h22  Quiz No 6 (4).docx, Quiz 6, Q2.]",
+      "type": "TRUE_FALSE",
+      "difficulty": "EASY",
+      "explanation": "True. Scrum repeats a time-boxed sprint cycle. Each sprint produces an increment of work, and review and retrospective activities inform the next cycle.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz06_q02_a01",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz06_q02_a02",
+          "text": "False",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz06_q03",
+      "text": "The spiral-model figure loops through determining objectives, identifying risks, development and testing, and planning the next iteration; it also marks successive prototypes. The spiral model of system development is considered to be what? [Source visual: div/quiz-2022/INFO100 h22  Quiz No 6 (4).docx, Quiz 6, Q3.]",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The source answer is traditional development with elements of Agile. Spiral development uses planned, risk-driven cycles, but also builds through iterations and prototypes. That combination distinguishes it from a purely sequential Waterfall process and from a purely Agile method such as XP.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz06_q03_a01",
+          "text": "Traditional system development",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz06_q03_a02",
+          "text": "Agile system development",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz06_q03_a03",
+          "text": "Traditional with elements of agile",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz06_q04",
+      "text": "What does structured system development mean?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Structured development uses an organized, standardized understanding of development approaches and techniques. That supports consistent work. It does not simply mean rigid practice or an Agile approach chosen for speed.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz06_q04_a01",
+          "text": "a rigid practice of system development that helps develop systems of high quality",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz06_q04_a02",
+          "text": "an Agile approach to system development that is time efficient",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz06_q04_a03",
+          "text": "a deepened understanding of system development approaches and techniques assembled to enable a competent and standardized way of system development",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz06_q05",
+      "text": "The figure shows requirements planning, followed by repeated work with users to design the system and build it, then implementation through introducing the new system. Which method does the source quiz associate with this figure? [Source visual: div/quiz-2022/INFO100 h22  Quiz No 6 (4).docx, Quiz 6, Q5. The diagram is generic and does not label the method.]",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "HARD",
+      "explanation": "The source key gives Rapid Application Development (RAD). RAD commonly uses rapid, iterative design and construction with user involvement. The figure is not labeled and its iterative user-design/build cycle could also suggest DSDM, so the source key’s identification is ambiguous.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz06_q05_a01",
+          "text": "Rapid Application Development (RAD), an example of structured system development",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz06_q05_a02",
+          "text": "Dynamic System Development Method (DSDM)",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz06_q05_a03",
+          "text": "A combination of traditional and Agile development",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz06_q06",
+      "text": "Which numbered Agile Manifesto statement below is incorrect?\nIndividuals and interactions over processes and tools (1).\nWorking software over comprehensive documentation (2).\nContract negotiation over customer collaboration (3).\nResponding to change over following a plan (4).",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Number 3 is incorrect because the Agile Manifesto values customer collaboration over contract negotiation. The other three statements are established Agile values.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz06_q06_a01",
+          "text": "number 1",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz06_q06_a02",
+          "text": "number 3",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz06_q06_a03",
+          "text": "number 4",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz06_q07",
+      "text": "Kanban is an Agile system development approach that does what?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Kanban visualizes work through stages such as to do, ongoing, and done. Teams can limit work in progress to make bottlenecks visible. Kanban is not defined by user stories or a fixed sprint length.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz06_q07_a01",
+          "text": "pays attention to the time of development",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz06_q07_a02",
+          "text": "enables user stories",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz06_q07_a03",
+          "text": "structures development around phases such as done, ongoing, and to do",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz06_q08",
+      "text": "What is the maximum length of one development cycle, or sprint, in Scrum?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "A Scrum sprint is time-boxed and lasts one month or less. The source quiz expresses that maximum as up to four weeks.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz06_q08_a01",
+          "text": "up to 4 months",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz06_q08_a02",
+          "text": "up to 4 weeks",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz06_q08_a03",
+          "text": "up to 4 days",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz06_q09",
+      "text": "The figure shows a sticky note with the template “As a <role>, I want <goal>, so that <benefit>,” followed by an acceptance-criteria section. What is the figure an example of? [Source visual: div/quiz-2022/INFO100 h22  Quiz No 6 (4).docx, Quiz 6, Q9.]",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "This is a user story. The role, goal, and benefit give a concise user-centered statement of need. Acceptance criteria make the conditions for completing the story testable.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz06_q09_a01",
+          "text": "KANBAN",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz06_q09_a02",
+          "text": "user story",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz06_q09_a03",
+          "text": "product backlog",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz06_q10",
+      "text": "The figure is a photograph of a large office with individual cubicles and separated workstations. In the source quiz, this office is characteristic of teams working with which approach? [Source visual: div/quiz-2022/INFO100 h22  Quiz No 6 (4).docx, Quiz 6, Q10.]",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "The source associates the separated, cubicle-based layout with traditional development teams, which are often organized around more distinct roles and work areas. Office layout is an illustration rather than a definitive test of a team’s process.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz06_q10_a01",
+          "text": "Agile development",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz06_q10_a02",
+          "text": "traditional development",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz06_q11",
+      "text": "The figure is a burndown chart with sprint days on the horizontal axis and story points remaining in the sprint backlog on the vertical axis; the plotted work trends from about 30 points to zero over 10 days. In which kind of development is this chart used to measure progress? [Source visual: div/quiz-2022/INFO100 h22  Quiz No 6 (4).docx, Quiz 6, Q11.]",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The source answer is Agile. A burndown chart tracks remaining work against time, making it useful for monitoring progress during an Agile sprint. The downward trend shows work being completed as the sprint proceeds.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz06_q11_a01",
+          "text": "Traditional",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz06_q11_a02",
+          "text": "Agile",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz06_q11_a03",
+          "text": "Both traditional and agile",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz06_q12",
+      "text": "The figure is a Gantt-style schedule: tasks appear as rows, dates run across a calendar timeline, and horizontal bars show task durations and sequencing. According to the source quiz’s conventional contrast, which kind of development is it associated with? [Source visual: div/quiz-2022/INFO100 h22  Quiz No 6 (4).docx, Quiz 6, Q12. Some task-grid values are too small to reproduce reliably; the timeline and bars are visible.]",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The source key gives traditional development. Gantt charts support up-front scheduling by showing planned task durations and dependencies. Agile teams can also use them when a timeline view is useful.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz06_q12_a01",
+          "text": "Traditional",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz06_q12_a02",
+          "text": "Agile",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz06_q12_a03",
+          "text": "Both traditional and agile",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz06_q13",
+      "text": "Which approach to system development is described as emergent, process-focused, always ready for change, and evolving?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Agile development treats requirements and solutions as evolving through collaboration and feedback. Traditional approaches more often emphasize defined plans and stages, though real projects can combine practices from both.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz06_q13_a01",
+          "text": "Traditional",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz06_q13_a02",
+          "text": "Agile",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz06_q14",
+      "text": "The figure places a project manager/team lead above two rows of team members in a clear hierarchy. In the source quiz, which kind of teams is this structure characteristic of? [Source visual: div/quiz-2022/INFO100 h22  Quiz No 6 (4).docx, Quiz 6, Q14.]",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "The source associates a centralized manager-over-team hierarchy with traditional teams. Agile teams are often described as more collaborative and self-organizing, although actual organizational structures vary.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz06_q14_a01",
+          "text": "Traditional teams",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz06_q14_a02",
+          "text": "Agile teams",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz06_q14_a03",
+          "text": "Both traditional and agile teams",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz06_q15",
+      "text": "The figure shows a development lifecycle from Concept through Design and Development to Support. It includes a roadmap, UI design mockups, proof of concept, first and future releases, and feedback activities such as requirements, usability, prototyping, and incremental functionality. Which focus does the source quiz assign to this development? [Source visual: div/quiz-2022/INFO100 h22  Quiz No 6 (4).docx, Quiz 6, Q15. The figure does not explicitly name the platform or focus.]",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "HARD",
+      "explanation": "The source key gives mobile systems. The sequence of mockups, prototypes, releases, and usability feedback can also look like a user-centered development process, and the figure itself does not explicitly identify a mobile platform. The keyed choice is therefore ambiguous from the visual alone.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz06_q15_a01",
+          "text": "Graphical User Interface (GUI)",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz06_q15_a02",
+          "text": "mobile systems",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz06_q15_a03",
+          "text": "user-centered systems",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz07_q01",
+      "text": "Which term means both the state of being protected or safe from harm and the things done to make people or places safe?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Security can refer to being protected from harm and to the measures taken to provide that protection. Privacy concerns control over personal information, while cybersecurity focuses on digital systems and information.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz07_q01_a01",
+          "text": "privacy",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz07_q01_a02",
+          "text": "security",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz07_q01_a03",
+          "text": "cybersecurity",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz07_q02",
+      "text": "The right of people to choose freely under what circumstances and to what extent they reveal themselves, their attitudes, and their behavior to others is the definition of what?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "This describes privacy: a person’s ability to control the circumstances and extent of disclosure about themselves. Security is about protection from threats, though security measures can help protect privacy.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz07_q02_a01",
+          "text": "privacy",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz07_q02_a02",
+          "text": "security",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz07_q02_a03",
+          "text": "cybersecurity",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz07_q03",
+      "text": "When people freely reveal private information in exchange for real benefits, what is this called?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "This is voluntary disclosure: a person chooses to share information, often in return for a benefit. Informed consent is related but emphasizes understanding what is being agreed to and the consequences of that choice.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz07_q03_a01",
+          "text": "agreeing to cookies",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz07_q03_a02",
+          "text": "giving informed consent",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz07_q03_a03",
+          "text": "voluntary disclosure",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz07_q04",
+      "text": "In 1980, the OECD developed an eight-point list of privacy principles known as the Fair Information Practices. The figure lists Limited Collection, Quality, Purpose, Use Limitation, Security, Openness, Participation, and Accountability. It states: “Personal data should not be disclosed or used for purposes other than those stated in the Purpose Principle, except with the consent of the individual or by authority of law.” Which principle is described? [Source visual: div/quiz-2022/INFO100 h22  Quiz No 7.docx, Quiz 7, Q4.]",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Use Limitation restricts the use or disclosure of personal data to specified purposes, unless the individual consents or the law authorizes another use. Purpose states why data is collected. Use Limitation constrains what happens to it afterward.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz07_q04_a01",
+          "text": "Purpose",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz07_q04_a02",
+          "text": "Use Limitation",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz07_q04_a03",
+          "text": "Security",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz07_q05",
+      "text": "In the pictured flow, a user requests a news website; the news site causes the browser to contact third-party trackers, which set a tracking cookie. As the user visits other sites, those trackers follow activity and share or trade information. Which statement best describes this flow? [Source visual: div/quiz-2022/INFO100 h22  Quiz No 7.docx, Quiz 7, Q5.]",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The flow shows visited websites causing browser requests to third-party content providers, which can observe visits and build a cross-site profile. This matches option B. The pictured example is a news site and tracker flow, not a shop sending a customer list to advertisers.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz07_q05_a01",
+          "text": "Malware is installed on our computers to start tracking our activities.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz07_q05_a02",
+          "text": "Websites we visit automatically send details about our visits to other content providers.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz07_q05_a03",
+          "text": "Websites of businesses or shops we visit online send our information to other companies that would like to advertise or sell things or services to us.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz07_q06",
+      "text": "How does ordinary HTTP cookie transmission work? The accompanying figure depicts a separate attack in which a perpetrator injects a malicious script into a vulnerable website; the script steals a visitor’s session cookie. [Source visual: div/quiz-2022/INFO100 h22  Quiz No 7.docx, Quiz 7, Q6.]",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Ordinary cookies are transmitted in HTTP headers, so option B answers the stated question. The pictured script-based attack is a way to steal a cookie. That is distinct from how a browser sends a cookie with an HTTP request.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz07_q06_a01",
+          "text": "malware",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz07_q06_a02",
+          "text": "using header fields in the HTTP protocol",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz07_q06_a03",
+          "text": "both malware and header fields in the HTTP protocol",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz07_q07",
+      "text": "The figure shows traffic flowing from the Internet through a firewall and then to a home or business network with several computers. Which definition best describes a firewall? [Source visual: div/quiz-2022/INFO100 h22  Quiz No 7.docx, Quiz 7, Q7.]",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "A firewall is software or hardware that filters network traffic entering or leaving a protected network or computer. It applies rules to allow or block traffic, rather than only monitoring internal traffic.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz07_q07_a01",
+          "text": "A program that controls internal network traffic and protects it from external threats.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz07_q07_a02",
+          "text": "A program designed to deal with unauthorized external and internal information traffic.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz07_q07_a03",
+          "text": "A program or hardware device that filters information coming through the Internet connection into your private network or computer system.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz07_q08",
+      "text": "The figure labels GDPR and shows compliance, a 25 May 2018 date, data breaches, personal data, and a data protection officer. What was the General Data Protection Regulation from 2018? [Source visual: div/quiz-2022/INFO100 h22  Quiz No 7.docx, Quiz 7, Q8.]",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "GDPR is an EU regulation, a form of binding legislation, governing the processing and protection of personal data. It is not merely a recommendation or a voluntary standard.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz07_q08_a01",
+          "text": "EU legislation that protects personal data",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz07_q08_a02",
+          "text": "a new EU recommendation for data safety",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz07_q08_a03",
+          "text": "a new EU standard for data safety",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz07_q09",
+      "text": "The figure is a triangle labeled Confidentiality, Integrity, and Availability around Information Security. What is the CIA triad? [Source visual: div/quiz-2022/INFO100 h22  Quiz No 7.docx, Quiz 7, Q9.]",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The CIA triad is a widely used model for information security. Confidentiality limits access to authorized parties, integrity protects information from improper alteration, and availability keeps systems and data accessible when needed.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz07_q09_a01",
+          "text": "a set of recommendations for dealing with security threats from malware",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz07_q09_a02",
+          "text": "a regulation that covers all three dimensions of security",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz07_q09_a03",
+          "text": "a widely accepted model designed to guide policies for information security in secure systems",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz07_q10",
+      "text": "Which CIA component concerns ensuring that data has not been altered or modified by an unauthorized party?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Integrity concerns the accuracy and completeness of information and protection against unauthorized changes. Confidentiality concerns who can see information, while availability concerns access when needed.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz07_q10_a01",
+          "text": "confidentiality",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz07_q10_a02",
+          "text": "integrity",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_seminar_2022_qz07_q10_a03",
+          "text": "availability",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz07_q11",
+      "text": "What are Privacy Enhancing Technologies (PETs)?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "PETs are technological tools and solutions that help protect privacy, making option C the best answer. Option B describes privacy-oriented requirements-engineering methods used early in system development, not technologies themselves. The source answer key marks B, which conflicts with the standard meaning of PETs.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz07_q11_a01",
+          "text": "standardized protocols for implementing security solutions",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz07_q11_a02",
+          "text": "security-oriented requirements-engineering methodologies that consider security issues, including privacy, during early system development",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz07_q11_a03",
+          "text": "a set of technological solutions for different user groups to protect privacy and safety",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_seminar_2022_qz07_q12",
+      "text": "The figure maps organizational roles—such as account manager, sales consultant, IT administrator, software developer, and user—to systems such as a customer database, mainframe, Salesforce, email, SAP, Unix, directory, and corporate network. Which method restricts network access based on users’ roles within an enterprise? [Source visual: div/quiz-2022/INFO100 h22  Quiz No 7.docx, Quiz 7, Q12.]",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Role-Based Access Control (RBAC) assigns permissions to roles, then assigns users to those roles. This makes it easier to manage access consistently than granting every user permissions individually. NFR and PriS are privacy-oriented requirements methods, not role-based access-control models.",
+      "answers": [
+        {
+          "id": "info100_seminar_2022_qz07_q12_a01",
+          "text": "the NFR (Non-Functional Requirement Framework) method",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz07_q12_a02",
+          "text": "the PriS (Privacy Safeguard) method",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_seminar_2022_qz07_q12_a03",
+          "text": "the RBAC (Role-Based Access Control) method",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

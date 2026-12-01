@@ -1,0 +1,1077 @@
+{
+  "id": "info100_tenkt_eksamen_1",
+  "title": "INFO100 – tenkt eksamen 1",
+  "categoryName": "INFO100",
+  "difficulty": "MEDIUM",
+  "tags": [
+    "INFO100",
+    "øvingsquiz",
+    "datamaskinarkitektur",
+    "programmering",
+    "nettverk",
+    "informasjonssystemer",
+    "databaser",
+    "SQL",
+    "XML",
+    "UML"
+  ],
+  "questionCount": 37,
+  "plays": 0,
+  "topic": "Bred eksamensøving basert på INFO100-forelesningene og eksamensfokuset i Forelesning 14",
+  "description": "En tenkt INFO100-øvingsprøve som følger eksamensstrukturen i Forelesning 14: 35 flervalgsoppgaver og 2 kortsvarsoppgaver (100 poeng totalt). Kortsvarene har modellbesvarelser og veiledende vurderingsmomenter basert på rubrikken 4+3+5+3. Forklaringer og svarforslag er ikke offisiell fasit.",
+  "questions": [
+    {
+      "id": "info100_tenkt_eksamen_1_q01",
+      "text": "Hvilken hovedoppgave har CPU-en når et program kjøres?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "CPU-en utfører programmets instruksjoner og behandler data. RAM brukes som arbeidsminne, mens SSD eller harddisk brukes til mer varig lagring.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_1_q01_a01",
+          "text": "Å utføre instruksjoner og behandle data.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q01_a02",
+          "text": "Å holde instruksjoner og data midlertidig tilgjengelig i arbeidsminnet.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q01_a03",
+          "text": "Å lagre filer varig, også når datamaskinen er slått av.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q01_a04",
+          "text": "Å oversette kildekode til maskininstruksjoner før programmet kjøres.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_1_q02",
+      "text": "Hvilken beskrivelse oppsummerer best fetch-execute-syklusen?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Fetch-execute-syklusen gjentas mens prosessoren kjører et program: den henter og tolker en instruksjon, henter relevante data, utfører operasjonen og lagrer resultatet. Dette er den overordnede arbeidsflyten; det er ikke nødvendig å kunne detaljert CPU-arkitektur.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_1_q02_a01",
+          "text": "Først tolke instruksjonen, så hente den fra minnet og til slutt utføre den.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q02_a02",
+          "text": "Hente instruksjon, tolke den, hente relevante data, utføre operasjonen og lagre resultatet.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q02_a03",
+          "text": "Hente og tolke instruksjonen, men lagre et resultat uten å utføre operasjonen.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q02_a04",
+          "text": "Utføre instruksjonen først og hente den fra minnet etterpå.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_1_q03",
+      "text": "Et system skal behandle stadig flere studentoppføringer. Hva bør utviklerne undersøke når de vurderer om algoritmen vil fungere godt også når datamengden øker?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Skalering handler om hvordan ressursbruken utvikler seg når datamengden vokser. En algoritme med mye unødvendig gjentatt arbeid kan bli merkbart tregere når systemet får flere oppføringer.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_1_q03_a01",
+          "text": "Om programmet er skrevet i et kompilert språk eller et tolket språk.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q03_a02",
+          "text": "Om prosessoren har samme klokkehastighet uansett hvor stor listen blir.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q03_a03",
+          "text": "Hvordan arbeidsmengden vokser når datamengden blir større.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q03_a04",
+          "text": "Om hver studentoppføring har like mange felt, uavhengig av arbeidsmengden.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_1_q04",
+      "text": "Et verktøy oversetter et kildeprogram til en kjørbar maskinkodefil før programmet startes. Hvilken type verktøy beskrives?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "En kompilator oversetter kildekode til et annet programformat, ofte maskinkode, før kjøring. En tolk behandler programmet som del av selve kjøringen.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_1_q04_a01",
+          "text": "En tolk",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q04_a02",
+          "text": "En assembler",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q04_a03",
+          "text": "En linker",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q04_a04",
+          "text": "En kompilator",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_1_q05",
+      "text": "En algoritme skal beregne gjennomsnittet av en liste. Hva bør beskrives tydelig før fremgangsmåten kan løse oppgaven?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "En algoritme bør ha definerte inndata og utdata, entydige steg og avsluttes etter et begrenset antall steg. Her er listen med tall inndata, og gjennomsnittet er resultatet.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_1_q05_a01",
+          "text": "Hvilke data den tar inn, og hvilket resultat den skal gi.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q05_a02",
+          "text": "Hvilket programmeringsspråk fremgangsmåten skal skrives i.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q05_a03",
+          "text": "Hvordan resultatet skal vises i brukergrensesnittet.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q05_a04",
+          "text": "Hvilken database som skal lagre resultatet etter beregningen.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_1_q06",
+      "text": "I objektorientert programmering beskriver klassen `Student` egenskaper som navn og studentnummer. Hva er et konkret studentobjekt?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "En klasse beskriver en type eller mal, mens et objekt er en konkret instans med bestemte verdier. Her er `Student` klassen og den enkelte studenten et objekt.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_1_q06_a01",
+          "text": "Klassen `Student`, som beskriver egenskaper og operasjoner.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q06_a02",
+          "text": "Et konkret studentobjekt, altså en instans av klassen `Student`.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q06_a03",
+          "text": "Et attributt, for eksempel et studentnummer.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q06_a04",
+          "text": "En metode, for eksempel en funksjon for studentregistrering.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_1_q07",
+      "text": "En ansatt vil hente navnene på studentene som er registrert i en tabell, uten å endre dataene. Hvilken SQL-kommando er mest relevant?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "SELECT brukes til å hente data fra en tabell. INSERT legger til nye rader, mens UPDATE og DELETE endrer eller fjerner eksisterende data.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_1_q07_a01",
+          "text": "INSERT INTO",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q07_a02",
+          "text": "DELETE",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q07_a03",
+          "text": "SELECT",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q07_a04",
+          "text": "UPDATE",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_1_q08",
+      "text": "To systemer skal utveksle et datasett med felter som `navn` og `studentnummer`. Hvorfor kan JSON være nyttig?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "JSON gir en strukturert representasjon av data som ulike systemer kan utveksle. Feltnavn kobles til verdier, slik at mottakeren kan tolke opplysningene.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_1_q08_a01",
+          "text": "Det er et fast tabellformat der alle rader må ha de samme kolonnene.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q08_a02",
+          "text": "Det er et spørrespråk som henter og endrer data i en database.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q08_a03",
+          "text": "Det er en kommunikasjonsprotokoll som krypterer data mellom systemer.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q08_a04",
+          "text": "Det organiserer data i nøkkel–verdi-par som systemer kan utveksle.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_1_q09",
+      "text": "I en tabell for bestillinger gjentas kundenavn og adresse i hver rad. Når kunden flytter, kan noen rader få ny adresse mens andre beholder den gamle. Hva viser eksemplet, og hva er et mål med normalisering?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "HARD",
+      "explanation": "Når samme kundeopplysning lagres i mange rader, kan endringer gi motstridende verdier. Normalisering organiserer data slik at unødvendig gjentakelse reduseres og hver opplysning kan lagres på et passende sted.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_1_q09_a01",
+          "text": "Unødvendig duplisering kan gi motstridende data; normalisering reduserer gjentakelsen ved å lagre hver opplysning på et passende sted.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q09_a02",
+          "text": "En fremmednøkkelfeil; normalisering fjerner koblinger mellom tabeller i stedet for å redusere gjentakelse.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q09_a03",
+          "text": "En datatypefeil; normalisering løses ved å kopiere samme verdi til flere rader før en endring.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q09_a04",
+          "text": "En tilgangsfeil; normalisering krypterer hver gjentatt opplysning for å hindre motstridende verdier.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_1_q10",
+      "text": "Tabellen `Reservasjon(ReservasjonID, Status)` inneholder reservasjoner. Hvilken SQL-setning endrer statusen til reservasjon 42 til `Bekreftet` uten å endre andre rader?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "UPDATE endrer rader i en tabell, SET angir den nye verdien, og WHERE begrenser endringen til raden med ReservasjonID 42. Uten WHERE ville alle reservasjonene fått den nye statusen.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_1_q10_a01",
+          "text": "UPDATE Status SET Reservasjon = 'Bekreftet' WHERE ReservasjonID = 42;",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q10_a02",
+          "text": "UPDATE Reservasjon SET Status = 'Bekreftet' WHERE ReservasjonID = 42;",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q10_a03",
+          "text": "UPDATE Reservasjon SET Status = 'Bekreftet';",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q10_a04",
+          "text": "UPDATE Reservasjon WHERE ReservasjonID = 42 SET Status = 'Bekreftet';",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_1_q11",
+      "text": "Et universitet vil legge inn en ny rad i tabellen `Påmelding`. Hvilken SQL-kommando brukes til å legge inn data?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "INSERT brukes til å legge til data i en tabell. SELECT henter rader, UPDATE endrer eksisterende rader, og CREATE TABLE oppretter tabellstrukturen.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_1_q11_a01",
+          "text": "SELECT",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q11_a02",
+          "text": "UPDATE",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q11_a03",
+          "text": "INSERT INTO",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q11_a04",
+          "text": "CREATE TABLE",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_1_q12",
+      "text": "Hva er forskjellen mellom en database og et databasehåndteringssystem (DBMS)?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Databasen er samlingen av lagrede data. DBMS-et er programvaren som gjør det mulig å lagre, hente og administrere dataene.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_1_q12_a01",
+          "text": "DBMS-et viser bare brukergrensesnittet, mens databasen alene henter og endrer data.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q12_a02",
+          "text": "Databasen er strukturen eller definisjonen av feltene, mens DBMS-et er de lagrede radene.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q12_a03",
+          "text": "DBMS-et er en enkelt tabell, mens databasen er programmet som viser tabellen.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q12_a04",
+          "text": "Databasen lagrer dataene, mens DBMS-et håndterer lagring, henting og administrasjon.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_1_q13",
+      "text": "Hvilken påstand beskriver best forskjellen mellom analog og digital representasjon?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Analoge data varierer kontinuerlig, mens digitale data representeres med diskrete verdier. Datamaskiner behandler informasjon digitalt, som til slutt representeres med biter.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_1_q13_a01",
+          "text": "Analog representasjon er kontinuerlig, mens digital representasjon bruker diskrete verdier.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q13_a02",
+          "text": "Digital informasjon er kontinuerlig, mens analog informasjon alltid består av adskilte måleverdier.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q13_a03",
+          "text": "Digital representasjon bruker verdier som varierer kontinuerlig, mens analog bruker biter.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q13_a04",
+          "text": "De to formene skiller seg først og fremst etter hvor dataene lagres, ikke hvordan verdiene representeres.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_1_q14",
+      "text": "Hvilken beskrivelse skiller best mellom hovedrollene til IP og TCP?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "IP håndterer adressering og ruting av pakker, mens TCP bidrar til pålitelig levering og riktig rekkefølge. Rollene utfyller hverandre.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_1_q14_a01",
+          "text": "TCP håndterer adressering og ruting, mens IP sørger for pålitelig levering og rekkefølge.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q14_a02",
+          "text": "IP håndterer adressering og ruting; TCP bidrar til pålitelig levering og rekkefølge.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q14_a03",
+          "text": "DNS håndterer adressering og ruting av pakker, mens TCP oversetter domenenavn til IP-adresser.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q14_a04",
+          "text": "IP og TCP er to navn på samme funksjon og brukes om hverandre i nettverket.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_1_q15",
+      "text": "En student skriver inn domenenavnet til læringsplattformen. Hva gjør DNS først og fremst?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "DNS oversetter et domenenavn til den tilhørende IP-adressen. Domenenavn er lettere for mennesker å huske, mens nettverk bruker IP-adresser for å finne fram.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_1_q15_a01",
+          "text": "Oversetter en IP-adresse tilbake til et domenenavn, slik at nettleseren kan vise siden.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q15_a02",
+          "text": "Tildeler enheten en lokal IP-adresse når den kobles til nettverket.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q15_a03",
+          "text": "Finner IP-adressen som hører til domenenavnet.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q15_a04",
+          "text": "Henter og sender selve HTML-innholdet fra webserveren til nettleseren.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_1_q16",
+      "text": "Et nytt saksbehandlingssystem er teknisk stabilt, men de ansatte omgår det fordi arbeidsflyten ikke passer med ansvarsfordelingen deres. Hva bør prosjektgruppen først undersøke?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Informasjonssystemer virker i en organisatorisk og menneskelig sammenheng. Prosjektgruppen bør undersøke arbeidspraksis, roller og behov sammen med de ansatte, ikke bare øke den tekniske kapasiteten.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_1_q16_a01",
+          "text": "Om systemets kapasitet og responstid er tilstrekkelig for de ansatte.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q16_a02",
+          "text": "Om alle arbeidsoppgavene kan flyttes til systemet uten å endre ansvarsfordelingen.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q16_a03",
+          "text": "Om flere automatiserte funksjoner kan legges til før arbeidsflyten vurderes.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q16_a04",
+          "text": "Hvordan systemets arbeidsflyt og roller passer med de ansattes faktiske arbeid.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_1_q17",
+      "text": "Et lager innfører strekkodeskannere, regler for lagerbeholdning og en rutine der ansatte følger opp varsler om lave beholdninger. Hva gjør dette til et informasjonssystem og ikke bare en samling tekniske enheter?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Et informasjonssystem oppstår når teknologi, data, rutiner og mennesker virker sammen for å støtte en oppgave eller et mål. Skannerne alene utgjør ikke hele systemet.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_1_q17_a01",
+          "text": "Teknologi, data, rutiner og mennesker er satt sammen for å støtte lagerarbeidet.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q17_a02",
+          "text": "Det består av maskinvare og programvare; mennesker og rutiner er utenfor systemet.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q17_a03",
+          "text": "Det består av data og programvare, mens ansattes roller ikke påvirker hvordan det virker.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q17_a04",
+          "text": "Det er først og fremst en samling datafiler; rutinene for å bruke dem er separate.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_1_q18",
+      "text": "Et prosjekt møter endrede brukerbehov etter at en første versjon er prøvd ut. Hvilken tilnærming passer best hvis teamet vil justere løsningen underveis?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Smidig og iterativ utvikling legger vekt på korte sykluser, tilbakemeldinger og forbedring. Fossefall følger i større grad en planlagt rekkefølge av faser.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_1_q18_a01",
+          "text": "Fossefall, fordi det følger en planlagt rekkefølge av faser.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q18_a02",
+          "text": "Smidig utvikling, fordi den legger til rette for tilpasning og tilbakemeldinger.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q18_a03",
+          "text": "Prototyping, fordi utkast kan prøves ut før løsningen bygges videre.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q18_a04",
+          "text": "En sekvensiell tilnærming, der endrede behov håndteres etter innføringen.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_1_q19",
+      "text": "Et universitet vil vise at studenter kan søke etter ledige rom og reservere et rom. Hvilken UML-modell viser best aktører og målene deres?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Et brukstilfellediagram viser hvem som bruker systemet og hva de ønsker å gjøre. Det fokuserer på aktører og mål, ikke på detaljert programkode eller arbeidsflyt.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_1_q19_a01",
+          "text": "Aktivitetsdiagram.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q19_a02",
+          "text": "Klassediagram.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q19_a03",
+          "text": "Brukstilfellediagram.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q19_a04",
+          "text": "Sekvensdiagram.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_1_q20",
+      "text": "Et team vil vise stegene i romreservasjonsprosessen, inkludert valget mellom «rom ledig» og «rom opptatt». Hvilken UML-modell passer best?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Et aktivitetsdiagram viser hvordan en arbeidsprosess forløper, inkludert steg og forgreninger. Brukstilfelle viser aktører og mål, mens klasse viser informasjonen systemet håndterer.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_1_q20_a01",
+          "text": "Brukstilfellediagram.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q20_a02",
+          "text": "Klassediagram.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q20_a03",
+          "text": "Sekvensdiagram.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q20_a04",
+          "text": "Aktivitetsdiagram.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_1_q21",
+      "text": "Et team skal beskrive hvilke typer opplysninger et romreservasjonssystem må håndtere, for eksempel rom, student og reservasjon. Hvilken UML-modell viser dette best?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Et klassediagram viser hvilken informasjon systemet trenger og hvordan sentrale begreper henger sammen. Det utfyller diagrammer for brukerens mål og arbeidsprosesser.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_1_q21_a01",
+          "text": "Klassediagram.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q21_a02",
+          "text": "Brukstilfellediagram.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q21_a03",
+          "text": "Aktivitetsdiagram.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q21_a04",
+          "text": "Sekvensdiagram.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_1_q22",
+      "text": "En tekstfil med norske tegn skal åpnes på flere ulike operativsystemer. Hvorfor er det nyttig at systemene bruker samme tegnkoding, for eksempel UTF-8?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "En tegnkoding definerer hvordan tegn representeres som byteverdier. Når systemer bruker samme koding, kan de tolke tekst, inkludert norske bokstaver, på en konsistent måte.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_1_q22_a01",
+          "text": "Alle systemene må ha samme skrifttype installert for å tolke bokstavene likt.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q22_a02",
+          "text": "De kan tolke byteverdiene som de samme tegnene.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q22_a03",
+          "text": "Tegnkodingen komprimerer teksten slik at den bruker mindre lagringsplass.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q22_a04",
+          "text": "Tegnkodingen bestemmer hvem som har tillatelse til å lese filens innhold.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_1_q23",
+      "text": "En student lagrer et dokument på en SSD og slår deretter av datamaskinen. Hvilken forklaring er riktig?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "En SSD er sekundærlagring som beholder data uten strøm. RAM brukes som arbeidsminne og mister normalt innholdet når maskinen slås av.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_1_q23_a01",
+          "text": "Dokumentet blir liggende i RAM, som beholder innholdet selv når strømmen er slått av.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q23_a02",
+          "text": "SSD-en er flyktig arbeidsminne, mens RAM lagrer filer varig.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q23_a03",
+          "text": "Dokumentet kan fortsatt ligge på SSD-en etter at strømmen er slått av.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q23_a04",
+          "text": "Dokumentet lagres i prosessorens hurtigbuffer og blir værende der etter avslåing.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_1_q24",
+      "text": "Et universitet behandler studentopplysninger i et nytt system. Hvilken arbeidsmåte følger best Privacy by Design?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Privacy by Design innebærer å vurdere personvern fra krav og design til implementering og drift. Det er bedre å forebygge unødvendig innsamling og tilgang enn å rette opp problemer etter lansering.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_1_q24_a01",
+          "text": "Kartlegge personvern først når systemet er ferdig, og deretter legge til tiltak ved behov.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q24_a02",
+          "text": "Samle inn alle data som kan bli nyttige, og avklare formålet senere.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q24_a03",
+          "text": "Vurdere bare tilgangskontroll, siden datamengde og lagringstid ikke er designvalg.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q24_a04",
+          "text": "Avklare formålet og bygge nødvendige personverntiltak inn fra starten.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_1_q25",
+      "text": "Hva er en viktig oppgave TCP bidrar med når data sendes over internett?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "TCP bidrar til at data leveres pålitelig og i riktig rekkefølge. IP håndterer i hovedsak adressering og ruting.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_1_q25_a01",
+          "text": "Støtte pålitelig levering og riktig rekkefølge.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q25_a02",
+          "text": "TCP oversetter domenenavn til IP-adresser før kommunikasjonen starter.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q25_a03",
+          "text": "TCP velger ruten IP-pakkene skal følge mellom nettverk.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q25_a04",
+          "text": "TCP krypterer forbindelsen mellom nettleseren og webserveren.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_1_q26",
+      "text": "En nettleser ber om en nettside, og en annen datamaskin behandler forespørselen og sender innhold tilbake. Hvilken modell beskriver dette?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "I klient–tjener-modellen sender klienten en forespørsel, og serveren behandler den og sender et svar.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_1_q26_a01",
+          "text": "Klient–tjener-modell med rollene byttet.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q26_a02",
+          "text": "Klient–tjener-modellen.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q26_a03",
+          "text": "Node-til-node-modell.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q26_a04",
+          "text": "Distribuert datamodell.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_1_q27",
+      "text": "Hvilket alternativ beskriver et viktig kjennetegn ved en god algoritme?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "En algoritme bør ha definerte inndata og utdata, entydige steg og avsluttes etter et begrenset antall steg.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_1_q27_a01",
+          "text": "Den må gi samme resultat uansett hvilke inndata den får.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q27_a02",
+          "text": "Den må være skrevet med gyldig syntaks i et bestemt programmeringsspråk.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q27_a03",
+          "text": "Den har definerte inndata og utdata og tydelige steg som avsluttes.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q27_a04",
+          "text": "Den trenger ikke ha en avslutning dersom den gjentar tydelige steg.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_1_q28",
+      "text": "En student ser en liste med eksamensresultater, en graf som viser utviklingen, og bruker grafen til å planlegge videre studier. Hva er kunnskapsdelen i DIK-modellen?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Resultatene er data, grafen organiserer dem til informasjon, og bruken av mønsteret til å ta en beslutning viser kunnskap.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_1_q28_a01",
+          "text": "Data: de enkelte eksamensresultatene som ennå ikke er tolket.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q28_a02",
+          "text": "Informasjon: grafen som viser hvordan resultatene utvikler seg over tid.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q28_a03",
+          "text": "Data: databasen der resultatene er lagret før de brukes til en vurdering.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q28_a04",
+          "text": "Kunnskap: å tolke mønsteret i grafen og bruke det til å planlegge videre studier.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_1_q29",
+      "text": "Hvorfor er en primærnøkkel nyttig i en relasjonsdatabase?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "En primærnøkkel identifiserer hver rad entydig. Den gjør det mulig å skille mellom oppføringer selv når andre beskrivelser er like.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_1_q29_a01",
+          "text": "En primærnøkkel identifiserer én bestemt rad entydig.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q29_a02",
+          "text": "En fremmednøkkel viser til en rad i en annen tabell.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q29_a03",
+          "text": "En indeks kan gjøre søk raskere, men identifiserer ikke nødvendigvis raden.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q29_a04",
+          "text": "En tilgangsregel begrenser hvem som kan lese opplysningene.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_1_q30",
+      "text": "En nettside lar brukere skrive innlegg, legge til merkelapper og kommentere hverandres innhold. Hvilket trekk ved Web 2.0 illustreres?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Web 2.0 legger vekt på deltakelse og brukerbidrag. Brukerne skaper og organiserer innhold som kan være nyttig for andre.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_1_q30_a01",
+          "text": "Redaksjonen publiserer statiske sider, mens brukerne bare leser innholdet.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q30_a02",
+          "text": "Brukerne bidrar aktivt med innhold og samarbeid.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q30_a03",
+          "text": "Brukerne kan tilpasse farger lokalt, men kan ikke bidra med eller dele innhold.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q30_a04",
+          "text": "Web 2.0 betyr at alt innhold lagres på én sentral datamaskin.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_1_q31",
+      "text": "Hvilken påstand viser best hvordan ulike typer informasjon kan behandles digitalt?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Tekst, bilder, lyd og video kan representeres digitalt med biter. De konkrete metodene varierer, men all digital informasjon behandles som verdier i et endelig sett av tilstander.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_1_q31_a01",
+          "text": "Digital informasjon er kontinuerlig, mens analog informasjon består av avgrensede verdier.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q31_a02",
+          "text": "Digital representasjon kan brukes til tekst, men ikke til lyd eller bilder.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q31_a03",
+          "text": "Ulike typer informasjon kan representeres digitalt med biter.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q31_a04",
+          "text": "Digital informasjon må være tekst før en datamaskin kan lagre den som biter.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_1_q32",
+      "text": "Hvorfor lar en utviklergruppe representative studenter prøve en ny app før lansering?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Brukertesting viser hvordan målgruppen forstår og bruker løsningen. Observasjoner og tilbakemeldinger kan avdekke problemer mens designet fortsatt kan forbedres.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_1_q32_a01",
+          "text": "For å måle bare appens tekniske responstid før lansering.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q32_a02",
+          "text": "For å sammenligne hvor mange funksjoner studentene ønsker seg, uten å observere oppgaver.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q32_a03",
+          "text": "For å bekrefte at appen fungerer som utviklerne hadde tenkt, uten å endre designet.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q32_a04",
+          "text": "For å avdekke brukerbehov og utfordringer før løsningen tas i bruk.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_1_q33",
+      "text": "Et studentverktøy samler timeplan og frister på ett sted og er lett å lære. Hvilken modell forklarer best hvorfor studenter kan velge å ta det i bruk?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "TAM knytter teknologibruk blant annet til opplevd nytte og opplevd brukervennlighet. Når en tjeneste både hjelper brukeren og oppleves enkel, øker sannsynligheten for at den tas i bruk.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_1_q33_a01",
+          "text": "TAM, med opplevd nytte og opplevd brukervennlighet.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q33_a02",
+          "text": "Brukersentrert design, som beskriver hvordan brukere involveres i utviklingsprosessen.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q33_a03",
+          "text": "DIK-modellen, som beskriver forholdet mellom data, informasjon og kunnskap.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q33_a04",
+          "text": "CIA-triaden, som beskriver sikkerhetsmål for informasjon.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_1_q34",
+      "text": "Et studentresultatsystem viser karakterer til uvedkommende, selv om karakterene er riktige og systemet er tilgjengelig. Hvilket sikkerhetsmål er særlig brutt?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Konfidensialitet handler om å hindre at uvedkommende får tilgang til informasjon. Integritet gjelder beskyttelse mot uautoriserte endringer, mens tilgjengelighet gjelder tilgang for autoriserte brukere når de trenger den.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_1_q34_a01",
+          "text": "Integritet.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q34_a02",
+          "text": "Konfidensialitet.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q34_a03",
+          "text": "Tilgjengelighet.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q34_a04",
+          "text": "Sporbarhet.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_1_q35",
+      "text": "En student bruker generativ KI til å lage et sammendrag av en fagtekst. Hva er den mest ansvarlige arbeidsmåten?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Et KI-svar kan inneholde feil eller utelate nyanser. Studenten bør kontrollere sammendraget mot kilden og vurdere personvern og opphavsrett ved bruk eller deling.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_1_q35_a01",
+          "text": "Kontrollere fakta, men bruke tjenesten uten å vurdere om personopplysninger deles.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q35_a02",
+          "text": "Unngå å dele personopplysninger, men bruke sammendraget uten å kontrollere det mot kilden.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q35_a03",
+          "text": "Kontrollere sammendraget mot kilden og vurdere kvalitet, personvern og opphavsrett.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_1_q35_a04",
+          "text": "Kontrollere sammendraget, men anta at alt generert innhold er fritt å bruke.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_1_q36",
+      "text": "Kortsvar (15 poeng): Et universitet skal lage et system for reservasjon av grupperom. Forklar hva et brukstilfellediagram, et klassediagram og et aktivitetsdiagram hver kan bidra med. Bruk relevante eksempler fra reservasjonssystemet.",
+      "type": "OPEN_ENDED",
+      "difficulty": "HARD",
+      "explanation": "Et brukstilfellediagram kan vise aktører som student og bibliotekansatt og mål som å søke etter, reservere eller avbestille et rom. Et klassediagram kan vise sentrale opplysninger om Rom, Student og Reservasjon, og hvordan de henger sammen. Et aktivitetsdiagram kan vise stegene fra valg av tidspunkt til systemet kontrollerer ledighet og enten bekrefter reservasjonen eller viser at rommet er opptatt. Modellene gir ulike, komplementære perspektiver uten at man trenger detaljert UML-syntaks.\n\nVurder eget svar mot den veiledende rubrikken fra Forelesning 14: besvare spørsmålet (4 poeng), bruke fagbegreper (3), forklare sammenhenger og begrunnelser (5), og bruke et relevant eksempel eller anvendelse (3). Modellsvaret er et forslag, ikke en offisiell fasit.",
+      "answers": [
+        {
+          "text": "Ja",
+          "isCorrect": true,
+          "id": "info100_tenkt_eksamen_1_q36_a01"
+        },
+        {
+          "text": "Nei",
+          "isCorrect": false,
+          "id": "info100_tenkt_eksamen_1_q36_a02"
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_1_q37",
+      "text": "Kortsvar (15 poeng): En emnepåmeldingstabell gjentar studentens navn og e-postadresse i hver påmelding. Forklar hvordan dette kan skape problemer ved endringer, og foreslå hvordan Student- og Påmelding-tabeller kan redusere gjentakelsen. Forklar hvilke nøkler som kan koble tabellene.",
+      "type": "OPEN_ENDED",
+      "difficulty": "HARD",
+      "explanation": "Når studentens navn og e-post lagres på nytt for hver påmelding, må alle kopiene endres hvis opplysningene endrer seg. Hvis én rad ikke oppdateres, blir registeret motstridende. En egen Student-tabell kan lagre navn og e-post én gang med StudentNr som primærnøkkel. Påmelding-tabellen kan lagre StudentNr som fremmednøkkel til Student-tabellen og EmneKode som fremmednøkkel til Emne-tabellen. Slik kan hver påmelding vise til riktig student og emne uten å gjenta studentens navn og e-postadresse.\nVurder ditt eget svar opp mot disse momentene:\n- Forklarer hvordan gjentatte opplysninger gir unødvendig duplisering eller motstridende endringer.\n- Foreslår separate Student- og Påmelding-tabeller.\n- Bruker StudentNr til å identifisere studenten og koble tabellene, for eksempel som primærnøkkel i Student og fremmednøkkel i Påmelding.\n\nVurder eget svar mot den veiledende rubrikken fra Forelesning 14: besvare spørsmålet (4 poeng), bruke fagbegreper (3), forklare sammenhenger og begrunnelser (5), og bruke et relevant eksempel eller anvendelse (3). Modellsvaret er et forslag, ikke en offisiell fasit.",
+      "answers": [
+        {
+          "text": "Ja",
+          "isCorrect": true,
+          "id": "info100_tenkt_eksamen_1_q37_a01"
+        },
+        {
+          "text": "Nei",
+          "isCorrect": false,
+          "id": "info100_tenkt_eksamen_1_q37_a02"
+        }
+      ]
+    }
+  ]
+}

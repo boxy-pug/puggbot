@@ -1,0 +1,1075 @@
+{
+  "id": "info100_tenkt_eksamen_3",
+  "title": "INFO100 – tenkt eksamen 3",
+  "categoryName": "INFO100",
+  "difficulty": "MEDIUM",
+  "tags": [
+    "INFO100",
+    "øvingsprøve",
+    "interaksjonsdesign",
+    "UML",
+    "IKT i samfunnet",
+    "generativ KI",
+    "universell utforming",
+    "databaser"
+  ],
+  "questionCount": 37,
+  "plays": 0,
+  "topic": "Bred eksamensøving basert på INFO100-forelesningene og eksamensfokuset i Forelesning 14",
+  "description": "En tenkt INFO100-øvingsprøve som følger eksamensstrukturen i Forelesning 14: 35 flervalgsoppgaver og 2 kortsvarsoppgaver (100 poeng totalt). Kortsvarene har modellbesvarelser og veiledende vurderingsmomenter basert på rubrikken 4+3+5+3. Forklaringer og svarforslag er ikke offisiell fasit.",
+  "questions": [
+    {
+      "text": "Et team observerer fem førstegangsbrukere som prøver å bestille time i en ny prototype. Fire fullfører, men alle fem stopper ved det samme feltet og lurer på hva det betyr. Hva er den mest nyttige tolkningen?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "At fire av fem fullfører, sier noe om måloppnåelsen, men det gjentatte stoppet viser en konkret forståelsesbarriere. Teamet bør undersøke hva brukerne misforstår og teste en forbedring, ikke bare rapportere fullføringsandelen.",
+      "id": "info100_tenkt_eksamen_3_q01",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_3_q01_a01",
+          "text": "Det gjentatte stoppet tyder på et problem som bør undersøkes og testes på nytt.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q01_a02",
+          "text": "Fire fullførte oppgaven, så feltet fungerer godt nok og krever ingen videre undersøkelse.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q01_a03",
+          "text": "Fem deltakere er for få til å lære noe av testen, selv når alle stopper ved samme felt.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q01_a04",
+          "text": "Endre feltet med en gang uten å undersøke hva deltakerne misforsto eller teste en ny versjon.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En student fullfører en oppgave raskt i en ny app, men sier etterpå at det var uklart om bestillingen faktisk ble sendt. Hvilken evaluering gir best innsikt i denne forskjellen?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Tidsbruk viser hvor effektivt oppgaven ble utført, men sier ikke alene hvordan løsningen opplevdes. Ved å spørre om trygghet og tydelighet etter oppgaven kan teamet avdekke et UX-problem som tidsmålingen overser.",
+      "id": "info100_tenkt_eksamen_3_q02",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_3_q02_a01",
+          "text": "Mål bare tiden på nytt; rask fullføring viser også at bekreftelsen var tydelig.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q02_a02",
+          "text": "Spør brukeren hvordan det var å forstå og stole på bekreftelsen, og vurder svaret sammen med observasjonen.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q02_a03",
+          "text": "Spør bare om brukeren likte appen, uten å undersøke forståelsen av bekreftelsen.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q02_a04",
+          "text": "La utviklerne vurdere bekreftelsen selv, siden de kjenner hensikten med den.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Et team lager en ny studenttjeneste. Hvilken arbeidsmåte er best i tråd med brukersentrert design?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Brukersentrert design tar utgangspunkt i brukernes behov og mål og involverer dem gjennom designprosessen. Det gjør det lettere å undersøke om løsningen faktisk støtter oppgavene deres.",
+      "id": "info100_tenkt_eksamen_3_q03",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_3_q03_a01",
+          "text": "La ledelsen definere alle behov og involver brukerne først når løsningen er ferdig.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q03_a02",
+          "text": "Gjennomfør en ekspertgjennomgang og anta at den dekker alle brukeres oppgaver.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q03_a03",
+          "text": "Undersøke brukernes behov og bruke tilbakemelding fra dem gjennom designarbeidet.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q03_a04",
+          "text": "Velg funksjoner ut fra hva som er lettest å programmere, og test etter lansering.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Et bibliotek utvikler en selvbetjent låneløsning. Hvilket tiltak viser best universell utforming i selve grunnløsningen?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Universell utforming søker å redusere barrierer for flest mulig ved å ta hensyn til ulike forutsetninger fra starten. For eksempel støtter tydelig kontrast, tastaturnavigasjon og skjermleser flere måter å bruke samme tjeneste på.",
+      "id": "info100_tenkt_eksamen_3_q04",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_3_q04_a01",
+          "text": "Bruke farge alene for å skille mellom bøker som kan lånes og bøker som ikke kan lånes.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q04_a02",
+          "text": "Gi skjermleserstøtte, men ikke støtte for tastaturbetjening eller tydelig fokus.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q04_a03",
+          "text": "Lage en separat tilgjengelig variant som brukerne må be om i stedet for å redusere barrierer i hovedløsningen.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q04_a04",
+          "text": "Kombinere lesbar tekst, tydelig kontrast, tastaturbetjening og støtte for skjermleser.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "I en nettbasert søknad får brukeren beskjed om feilfelt bare ved at feltet blir rødt. Hvilken endring vil best støtte flere brukere?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "En feilmelding bør ikke være avhengig av fargesyn alene. En tydelig tekstbeskjed som er knyttet programmatisk til feltet, og som kan nås med tastatur og skjermleser, gjør feilen lettere å finne og rette.",
+      "id": "info100_tenkt_eksamen_3_q05",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_3_q05_a01",
+          "text": "Legg til en tekstlig feilmelding, knytt den til feltet og gjør den tilgjengelig for hjelpemidler.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q05_a02",
+          "text": "Legg til tekst, men ikke knytt feilmeldingen til feltet eller hjelpemidler.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q05_a03",
+          "text": "Vis feilen som et separat bilde uten tekstalternativ eller feltkobling.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q05_a04",
+          "text": "Gjør feltet mørkere rødt, men ikke legg til en tekstlig forklaring.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En student skal reservere lesesalsplass. Flyten er: velg tidspunkt, finn plass, kontroller om plassen er ledig; hvis ja, opprett reservasjon, ellers vis feilmelding. Hvilken UML-modell passer best til å vise stegene og forgreningen?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Et aktivitetsdiagram viser en arbeidsprosess med aktiviteter, rekkefølge og beslutninger. Det passer derfor til å beskrive både kontrollen av ledighet og de to mulige utfallene.",
+      "id": "info100_tenkt_eksamen_3_q06",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_3_q06_a01",
+          "text": "Datamodell med tabellnøkler",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q06_a02",
+          "text": "Aktivitetsdiagram",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q06_a03",
+          "text": "Brukstilfellediagram",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q06_a04",
+          "text": "Klassediagram",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Etter en brukertest finner teamet at flere personer tolker et sentralt valg ulikt. Hva er det beste neste steget i en iterativ designprosess?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Iterativt design bruker observasjoner fra testing til å forbedre løsningen, og tester deretter endringen. Slik kan teamet undersøke om justeringen faktisk gjør valget tydeligere for brukerne.",
+      "id": "info100_tenkt_eksamen_3_q07",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_3_q07_a01",
+          "text": "Beholde valget, fordi teamets opprinnelige designbeslutning bør veie tyngre enn testfunn.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q07_a02",
+          "text": "La designerne velge en løsning ut fra egen erfaring uten å prøve den med brukere.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q07_a03",
+          "text": "Endre valget ut fra funnene og teste den reviderte løsningen med representative brukere.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q07_a04",
+          "text": "Utsette endringen til etter lansering, selv om flere har samme problem.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En digital tjeneste skal brukes av personer med ulike språkferdigheter, erfaringer og funksjonsevner. Hvilket designvalg støtter inkludering best?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Universell utforming og inkluderende design søker å gjøre løsninger tilgjengelige for flere med ulike forutsetninger. Tydelig tekst, tastaturbetjening og støtte for hjelpemidler kan redusere barrierer.",
+      "id": "info100_tenkt_eksamen_3_q08",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_3_q08_a01",
+          "text": "Bruke én fast arbeidsflyt og tilby andre valg bare etter særskilte forespørsler.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q08_a02",
+          "text": "Støtte skjermleser, men utelate tastaturbetjening, kontrast og lesbar tekst.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q08_a03",
+          "text": "La brukerne endre farger, men ikke tilby tastaturstøtte eller hjelpemiddelkompatibilitet.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q08_a04",
+          "text": "Bruke tydelig språk, god kontrast, tastaturstøtte og kompatibilitet med hjelpemidler.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Et universitet lagrer emner, studenter og påmeldinger i tabeller med faste felt og kobler radene med nøkler. Hvilken databasemodell passer best som utgangspunkt?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Relasjonsdatabaser organiserer data i tabeller med rader, kolonner og nøkler. Det passer når data har tydelige felt og relasjoner som kan kobles sammen.",
+      "id": "info100_tenkt_eksamen_3_q09",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_3_q09_a01",
+          "text": "Relasjonsdatabase.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q09_a02",
+          "text": "Grafdatabase",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q09_a03",
+          "text": "Dokumentdatabase",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q09_a04",
+          "text": "Nøkkel–verdi-database",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En viktig nettjeneste blir utilgjengelig, og organisasjonen mangler en alternativ rutine. Hva illustrerer dette om digital avhengighet?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Når viktige oppgaver avhenger av digitale systemer, kan nedetid gjøre organisasjoner og brukere sårbare. Alternative rutiner kan begrense konsekvensene når infrastrukturen svikter.",
+      "id": "info100_tenkt_eksamen_3_q10",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_3_q10_a01",
+          "text": "Bare tekniske feil kan skape sårbarhet; arbeidsrutiner påvirkes ikke av nedetid.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q10_a02",
+          "text": "Avhengighet av digitale systemer kan skape sårbarhet når tjenesten svikter.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q10_a03",
+          "text": "Når en digital tjeneste først er innført, er det ikke lenger nødvendig med alternative rutiner.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q10_a04",
+          "text": "Nedetid påvirker bare brukernes opplevelse, ikke organisasjonens evne til å utføre oppgaver.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Et digitalt søknadssystem skal brukes av hele befolkningen. Hvilken kartlegging gir det mest dekkende bildet av det digitale skillet?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Det digitale skillet handler ikke bare om å ha internett. Tilgang til passende utstyr, kostnader, digitale ferdigheter, språk og universell utforming kan alle påvirke om folk faktisk kan bruke tjenesten.",
+      "id": "info100_tenkt_eksamen_3_q11",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_3_q11_a01",
+          "text": "Kartlegge tilgang til enheter og nett, men ikke ferdigheter eller barrierer ved bruk.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q11_a02",
+          "text": "Måle innbyggernes digitale ferdigheter, men ikke økonomi, språk eller tilgang.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q11_a03",
+          "text": "Tilgang, økonomi, ferdigheter, språk og barrierer knyttet til tilgjengelighet.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q11_a04",
+          "text": "Telle hvor mange som bruker appen, og bruke tallet som eneste mål på inkludering.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Et system foreslår kandidater til lederstillinger basert på historiske ansettelser. Tidligere ble få kvinner ansatt i slike stillinger. Hvilken risiko bør organisasjonen undersøke først?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Historiske data gjenspeiler tidligere beslutninger og kan videreføre skjevheter. En modell kan lære mønstre som indirekte nedprioriterer kvinner, selv om den ikke bruker kjønn som et eksplisitt felt.",
+      "id": "info100_tenkt_eksamen_3_q12",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_3_q12_a01",
+          "text": "Et stort datasett vil automatisk rette opp skjevheter i de historiske ansettelsene.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q12_a02",
+          "text": "Fjerne kjønn som felt, siden det alene garanterer at rangeringen ikke blir skjev.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q12_a03",
+          "text": "Vurdere bare samlet treffsikkerhet, uten å undersøke resultater for ulike grupper.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q12_a04",
+          "text": "At historisk skjeve ansettelser får modellen til å rangere kvalifiserte kvinner lavere.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "En kommune har stabil digital infrastruktur, men innbyggerne mangler ferdigheter og tillit til tjenestene. Hva viser dette om digitalisering?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Digitalisering handler om mer enn teknologi. Mennesker, organisasjoner, tillit, kompetanse og infrastruktur må fungere sammen for at digitale tjenester skal bli nyttige og tatt i bruk.",
+      "id": "info100_tenkt_eksamen_3_q13",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_3_q13_a01",
+          "text": "Teknologi alene er ikke nok; kompetanse, tillit og organisatorisk tilpasning betyr også noe.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q13_a02",
+          "text": "God infrastruktur er tilstrekkelig hvis tjenesten har et moderne grensesnitt.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q13_a03",
+          "text": "Kompetanse og tillit er nok; arbeidsrutinene trenger ikke tilpasses.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q13_a04",
+          "text": "En teknisk velfungerende tjeneste vil normalt bli brukt selv om ansatte ikke får opplæring.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "To studenter bruker samme app til samme oppgave. En erfaren student synes den er enkel, mens en førstegangsbruker blir forvirret. Hva er den beste tolkningen?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Brukeropplevelse er subjektiv og påvirkes blant annet av erfaring og situasjon. Designere kan legge til rette for en ønsket opplevelse, men bør undersøke hvordan ulike brukere faktisk opplever løsningen.",
+      "id": "info100_tenkt_eksamen_3_q14",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_3_q14_a01",
+          "text": "Utforme appen for erfarne brukere først, siden førstegangsbrukere kan lære den senere.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q14_a02",
+          "text": "Ulik erfaring kan gi ulike opplevelser; teamet bør undersøke begge perspektivene og designe for ønsket opplevelse.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q14_a03",
+          "text": "Bruke gjennomsnittlig tilfredshet som bevis på at alle grupper opplever appen likt.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q14_a04",
+          "text": "Teste bare om oppgaven kan fullføres, uten å undersøke hvordan ulike brukere forstår løsningen.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En generativ KI-tjeneste gir et flytende og selvsikkert svar på et fagspørsmål. Hva bør brukeren gjøre?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Et velformulert svar kan likevel inneholde feil eller oppdiktede opplysninger. Kritisk bruk innebærer å kontrollere viktige påstander mot pålitelige kilder før svaret brukes.",
+      "id": "info100_tenkt_eksamen_3_q15",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_3_q15_a01",
+          "text": "Kontrollere svaret bare hvis det virker usikkert; et selvsikkert svar kan vanligvis brukes direkte.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q15_a02",
+          "text": "Sammenligne formuleringen med én annen KI-tjeneste i stedet for å kontrollere faglige kilder.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q15_a03",
+          "text": "Kontrollere påstandene mot pålitelige kilder før svaret brukes.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q15_a04",
+          "text": "Kontrollere kilden først etter at svaret er brukt i en viktig beslutning.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Studenter får så mange varsler og meldinger fra en læringsplattform at de strever med å finne det viktigste. Hvilket designgrep treffer problemet best?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Informasjonsoverflod kan gi kognitiv belastning, gjøre prioritering vanskelig og føre til beslutningstretthet. Å gruppere og prioritere informasjon og gi brukeren kontroll over varsler kan redusere belastningen.",
+      "id": "info100_tenkt_eksamen_3_q16",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_3_q16_a01",
+          "text": "Sortere alle meldinger kronologisk, men ikke skille viktige beskjeder fra mindre viktige.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q16_a02",
+          "text": "La systemet velge hvilke varsler brukeren får, uten innstillinger eller forklaring.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q16_a03",
+          "text": "Vise bare de nyeste meldingene, slik at eldre viktige frister forsvinner fra oversikten.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q16_a04",
+          "text": "Gruppere og prioritere beskjeder tydelig og la brukeren styre mindre viktige varsler.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "En organisasjon vil bruke et KI-generert bilde i en offentlig kampanje. Hva bør den vurdere?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Generativ KI fjerner ikke behovet for kritisk vurdering. Organisasjonen bør undersøke kvalitet, relevant opphavsrett og hvordan innholdet brukes.",
+      "id": "info100_tenkt_eksamen_3_q17",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_3_q17_a01",
+          "text": "Vurdere kvalitet, rettigheter og ansvarlig bruk av bildet.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q17_a02",
+          "text": "Bare bildekvalitet, uten å undersøke rettigheter eller hvordan bildet brukes.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q17_a03",
+          "text": "Anta at rettighetene automatisk tilhører den som skrev prompten.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q17_a04",
+          "text": "Bare vurdere om bildet viser en virkelig person, ikke kvalitet eller bruksrett.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Et KI-system foreslår hvem som bør gå videre i en ansettelsesprosess. Hvilken praksis ivaretar best menneskelig ansvar?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "KI kan støtte arbeidet, men mennesker og organisasjonen må kontrollere resultatet og stå ansvarlige for beslutningen. Anbefalinger bør vurderes opp mot originalinformasjon og mulige skjevheter.",
+      "id": "info100_tenkt_eksamen_3_q18",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_3_q18_a01",
+          "text": "La en medarbeider godkjenne KI-rangeringen uten å se på søknadene eller begrunnelsen.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q18_a02",
+          "text": "La ansvarlige mennesker kontrollere anbefalingene og ta den endelige beslutningen.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q18_a03",
+          "text": "Bruke poengsummen som eneste grunnlag, men la en leder trykke på den endelige godkjenningsknappen.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q18_a04",
+          "text": "Kontrollere bare samlet nøyaktighet, uten å undersøke om enkelte grupper påvirkes ulikt.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En åpen KI-tjeneste tilbyr å analysere kundehenvendelser. Henvendelsene inneholder navn, kontaktopplysninger og helseopplysninger. Hva bør organisasjonen gjøre?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Personopplysninger og kundeinformasjon bør ikke deles med åpne KI-tjenester uten at bruken er vurdert og godkjent. Organisasjonen bør minimere eller fjerne identifiserende data og bruke en løsning som oppfyller kravene til sikker og ansvarlig behandling.",
+      "id": "info100_tenkt_eksamen_3_q19",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_3_q19_a01",
+          "text": "Bytte navn med student-ID, men laste opp resten uten å vurdere om opplysningene kan identifisere personer.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q19_a02",
+          "text": "Få en generell godkjenning fra leder og laste opp hele materialet uten å begrense opplysningene.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q19_a03",
+          "text": "Vurdere personvern og godkjent løsning, minimere data og fjerne identifiserende opplysninger når mulig.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q19_a04",
+          "text": "Fjerne navn, men beholde helseopplysninger og andre detaljer som kan identifisere personene.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En app er lett å lære og fungerer raskt, men mangler muligheten til å eksportere rapporten brukerne trenger. Hvilket brukbarhetsmål er først og fremst svekket?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Nytteverdi handler om hvorvidt systemet tilbyr funksjonene brukerne trenger. En løsning kan være rask og lett å lære, men likevel ha lav nytteverdi dersom en sentral oppgave ikke støttes.",
+      "id": "info100_tenkt_eksamen_3_q20",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_3_q20_a01",
+          "text": "Ressurseffektivitet",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q20_a02",
+          "text": "Lett å lære",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q20_a03",
+          "text": "Sikkerhet",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q20_a04",
+          "text": "Nytteverdi",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "Før programmeringen starter, lager et team en enkel modell av et komplekst system. Hvilken nytte gir modellen først og fremst?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "En modell er en forenkling som gjør bestemte deler av virkeligheten lettere å forstå og diskutere. Den kan støtte kommunikasjon og avdekke problemer tidlig, men ingen enkelt modell viser alle sider ved systemet.",
+      "id": "info100_tenkt_eksamen_3_q21",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_3_q21_a01",
+          "text": "Den gjør det lettere å kommunisere, planlegge og oppdage problemer før de blir dyrere å endre.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q21_a02",
+          "text": "Modellen er en fullstendig kopi av virkeligheten og bør inneholde alle detaljer.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q21_a03",
+          "text": "Modellen kan først lages etter implementering, fordi den bare dokumenterer ferdig programkode.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q21_a04",
+          "text": "Modellen gjør det unødvendig å avklare brukerbehov eller teste løsningen.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Hva er en rimelig forståelse av universell utforming av digitale tjenester?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Universell utforming søker å gjøre løsninger tilgjengelige og inkluderende for flest mulig. Det garanterer ikke at én løsning fungerer for alle uten tilpasning, men oppmuntrer til å redusere barrierer fra starten.",
+      "id": "info100_tenkt_eksamen_3_q22",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_3_q22_a01",
+          "text": "Lage en egen tilgjengelig løsning bare for dem som ber om det, og la hovedløsningen være uendret.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q22_a02",
+          "text": "Utforme løsningen slik at flest mulig kan bruke den, og redusere barrierer.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q22_a03",
+          "text": "Utforme for de fleste brukere og overse hjelpemidler fordi én løsning ikke kan passe alle.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q22_a04",
+          "text": "Legge til tekstalternativ, men fjerne tastaturbetjening for å forenkle grensesnittet.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Et helseforetak vil at pasienter og ansatte skal påvirke utformingen av en ny timebestilling. Hvilken praksis ligger nærmest deltakende design?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Deltakende design innebærer aktivt samarbeid om løsningen og innflytelse på designbeslutninger. Å samle inn meninger uten at deltakerne får påvirke valgene, er ikke det samme som reell medvirkning.",
+      "id": "info100_tenkt_eksamen_3_q23",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_3_q23_a01",
+          "text": "La pasienter og ansatte prøve ferdige skjermbilder, men ikke gi dem påvirkning på valg eller krav.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q23_a02",
+          "text": "Spørre ledere om brukernes behov og informere pasientene etter at løsningen er bestemt.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q23_a03",
+          "text": "La pasienter og ansatte utvikle og vurdere løsningsforslag sammen med designteamet, med reell påvirkning på valgene.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q23_a04",
+          "text": "Samle inn innspill fra pasienter, men ikke forklare hvordan innspillene påvirker designet.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Et team gjennomfører en ekspertgjennomgang av en prototype og finner flere mulige problemer. Hva bør teamet være oppmerksomt på når det tolker funnene?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "En ekspertgjennomgang kan være rask og nyttig tidlig, men bygger på evaluatorenes vurderinger. Den kan overse barrierer faktiske brukere møter, så relevante oppgaver bør også prøves med representative brukere.",
+      "id": "info100_tenkt_eksamen_3_q24",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_3_q24_a01",
+          "text": "En ekspertgjennomgang kan erstatte brukertesting når ekspertene kjenner vanlige designprinsipper.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q24_a02",
+          "text": "En ekspertgjennomgang er tilstrekkelig til å fastslå at prototypen fungerer for alle brukere.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q24_a03",
+          "text": "Eksperter kan vurdere farger og utseende, men ikke arbeidsflyt eller interaksjon.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q24_a04",
+          "text": "Funnene er nyttige, men bør om mulig suppleres med testing på faktiske brukere.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "En organisasjon vurderer å la KI ta en viktig beslutning om enkeltpersoner uten menneskelig kontroll. Hva bør den særlig vurdere?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Kritisk og ansvarlig teknologibruk innebærer å vurdere kvalitet, personvern, mulige skjevheter og konsekvenser. Mennesker bør forstå og kontrollere hvordan KI-forslag brukes i viktige beslutninger.",
+      "id": "info100_tenkt_eksamen_3_q25",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_3_q25_a01",
+          "text": "Feil, skjevheter, personvern og hvordan mennesker beholder ansvar.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q25_a02",
+          "text": "Vurdere bare hvor raskt KI-en lager svar; høy fart gjør menneskelig kontroll unødvendig.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q25_a03",
+          "text": "Kryptere dataene og la KI-en ta beslutningen automatisk uten å undersøke skjevheter.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q25_a04",
+          "text": "La en person godkjenne resultatet uten å kunne se grunnlaget for anbefalingen.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Et team vil sammenligne to utkast til et bestillingsskjema. Hvilken framgangsmåte gir best grunnlag for å finne ut hvilket utkast som fungerer bedre for målgruppen?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "En sammenlignende brukertest bør bruke representative deltakere og relevante, sammenlignbare oppgaver. Ved å observere fullføring, tid, feil og opplevelse kan teamet begrunne valget og identifisere hva som bør forbedres.",
+      "id": "info100_tenkt_eksamen_3_q26",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_3_q26_a01",
+          "text": "La ulike brukergrupper prøve hvert sitt utkast på ulike oppgaver, og sammenlign bare sluttiden.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q26_a02",
+          "text": "La representative brukere løse de samme oppgavene i begge utkastene, og sammenlign observasjoner og tilbakemeldinger.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q26_a03",
+          "text": "La representative brukere prøve begge utkastene, men velg etter utseende uten å vurdere oppgavene.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q26_a04",
+          "text": "La designerne utføre de samme oppgavene i begge utkastene, og anta at resultatet gjelder målgruppen.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En student bruker generativ KI til å få en vanskelig fagtekst forklart med enklere ord. Hvilken vurdering er mest rimelig?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Generativ KI kan støtte læring, språkhjelp og tilgjengelighet ved å forklare eller omformulere tekst. Studenten bør likevel kontrollere at forklaringen bevarer de sentrale poengene og følge reglene for bruk i emnet.",
+      "id": "info100_tenkt_eksamen_3_q27",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_3_q27_a01",
+          "text": "Bruke forklaringen som fasit dersom den er enklere å forstå enn originalteksten.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q27_a02",
+          "text": "Sammenligne bare ordvalget og anta at faglige nyanser er bevart.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q27_a03",
+          "text": "Språkstøtte kan være nyttig, men kontroller at forklaringen bevarer faginnholdet i originalteksten.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q27_a04",
+          "text": "Unngå språkstøtte, fordi KI ikke kan bidra til forståelse av fagtekst.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Et sosialt medium rangerer innlegg etter hvor sannsynlig det er at brukere klikker eller deler dem. Hvilken virkning bør plattformen være oppmerksom på?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Anbefalingssystemer påvirker hvilket innhold som blir synlig, hva brukerne engasjerer seg i, og hva som oppfattes som viktig. Rangeringen er derfor ikke en nøytral visning av alt innhold og kan påvirke den offentlige samtalen.",
+      "id": "info100_tenkt_eksamen_3_q28",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_3_q28_a01",
+          "text": "Innlegg som rangeres høyt, må være de mest pålitelige og samfunnsviktige innleggene.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q28_a02",
+          "text": "Rangeringen påvirker bare teknisk lagring og ikke hva brukerne får se.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q28_a03",
+          "text": "Brukere ser nødvendigvis alle innlegg i samme rekkefølge, uavhengig av rangering.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q28_a04",
+          "text": "Rangeringen kan påvirke synlighet og oppmerksomhet, og dermed hvilke temaer brukerne møter mest.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "text": "En student klikker på «Lagre» i et skjema, men grensesnittet viser ingen bekreftelse, selv om dataene blir lagret. Hva mangler først og fremst?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Tilbakemelding forteller brukeren hva som skjedde etter en handling. Uten synlig bekreftelse kan brukeren bli usikker og for eksempel sende inn samme skjema flere ganger.",
+      "id": "info100_tenkt_eksamen_3_q29",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_3_q29_a01",
+          "text": "Tilbakemelding fra systemet",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q29_a02",
+          "text": "Feilforebygging",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q29_a03",
+          "text": "Affordance",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q29_a04",
+          "text": "Konsistens",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En student bruker ulike digitale plattformer til emnediskusjoner og jobbsøking. Hva bør studenten særlig tenke på om digital identitet?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Mennesker presenterer seg ulikt i forskjellige digitale rom. Det er relevant å tenke over hva som deles, hvem som kan se det, og hvordan innholdet kan oppfattes av ulike publikum.",
+      "id": "info100_tenkt_eksamen_3_q30",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_3_q30_a01",
+          "text": "At offentlige innlegg når samme publikum på alle plattformer uansett delingsvalg.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q30_a02",
+          "text": "At hvem som ser innleggene kan variere, og at deling former hvordan studenten framstår i ulike sammenhenger.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q30_a03",
+          "text": "At innhold på nett forsvinner idet brukeren logger ut og ikke påvirker senere inntrykk.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q30_a04",
+          "text": "At digital identitet bare handler om brukernavn og passord, ikke innlegg eller sammenheng.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "En arbeidsplass automatiserer deler av saksbehandlingen. Hvilken vurdering beskriver best en samfunnsorientert tilnærming til endringen?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Automatisering kan effektivisere arbeid, men også endre oppgaver, kompetansebehov og hvem som får gevinst eller bærer kostnader. En samfunnsorientert vurdering undersøker både konsekvenser og hvordan berørte ansatte kan få informasjon, opplæring og medvirkning.",
+      "id": "info100_tenkt_eksamen_3_q31",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_3_q31_a01",
+          "text": "Måle tidsbesparelsen og anta at nytten og ulempene fordeles likt mellom ansatte.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q31_a02",
+          "text": "Fokusere på teknisk presisjon og utsette opplæring og medvirkning til etter innføringen.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q31_a03",
+          "text": "Undersøke hvem som får nytte eller ulemper, hvordan oppgavene endres, og hvilken opplæring og medvirkning som trengs.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q31_a04",
+          "text": "La leverandøren beskrive konsekvensene uten å undersøke endringer i arbeidsoppgaver lokalt.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_3_q32",
+      "text": "En værstasjon registrerer temperaturer, en rapport organiserer målingene, og bonden bruker rapporten til å velge når åkeren skal vannes. Hva er kunnskapsdelen i DIK-modellen?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Målingene er data, og den organiserte rapporten er informasjon. Når bonden tolker informasjonen og bruker den til en beslutning, anvendes kunnskap.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_3_q32_a01",
+          "text": "Data: å bruke rapporten til å velge når åkeren skal vannes.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q32_a02",
+          "text": "Data: de enkelte målingene, etter at de er organisert og tolket.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q32_a03",
+          "text": "Informasjon: sensorens registreringer før de blir satt i sammenheng.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q32_a04",
+          "text": "Kunnskap: å bruke rapporten og forståelsen av målingene til å velge når åkeren skal vannes.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_3_q33",
+      "text": "I en relasjonsdatabase har hver student en unik nøkkel, og en Påmelding-tabell viser til den nøkkelen. Hva er hensikten med nøklene?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "En primærnøkkel identifiserer en rad entydig, mens en fremmednøkkel kan vise til en rad i en annen tabell. Sammen gjør de det mulig å koble data uten å gjenta alle opplysningene.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_3_q33_a01",
+          "text": "Nøkler identifiserer rader og gjør det mulig å koble relaterte tabeller.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q33_a02",
+          "text": "Primærnøkkelen viser til en annen tabell; fremmednøkkelen identifiserer raden.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q33_a03",
+          "text": "Nøkler sorterer tabellen etter studentnummer, men kobler ikke relaterte rader.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q33_a04",
+          "text": "Nøkler krypterer feltverdier i stedet for å identifisere eller koble rader.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_3_q34",
+      "text": "En student skriver et domenenavn for å åpne en nettjeneste. Hvilken beskrivelse av DNS og klient–tjener passer best?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "DNS oversetter domenenavnet til en IP-adresse. Deretter kan klienten sende en forespørsel til serveren, som behandler den og sender et svar.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_3_q34_a01",
+          "text": "DNS tildeler klienten en IP-adresse, og DHCP oversetter domenenavnet før serveren svarer.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q34_a02",
+          "text": "DNS finner IP-adressen, og klienten sender en forespørsel til serveren.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q34_a03",
+          "text": "Serveren ber nettleseren om innhold, mens klienten sender den ferdige nettsiden tilbake.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q34_a04",
+          "text": "DNS sender forespørselen til serveren, mens klient–tjener beskriver hvordan IP-pakker rutes.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_3_q35",
+      "text": "To metoder løser samme oppgave. Den ene gjør mye gjentatt arbeid når listen vokser, og blir derfor stadig tregere. Hvilken vurdering passer best?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Algoritmers ressursbruk kan vokse ulikt når datamengden øker. Det er viktig å forstå kvalitativt hvordan en løsning skalerer, uten å regne Big-O eller sammenligne mange kompleksitetsklasser.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_3_q35_a01",
+          "text": "Mål bare tiden på en liten liste; den testen viser hvordan arbeidsmengden vokser.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q35_a02",
+          "text": "Metoder som gir samme svar vil ha omtrent samme ressursbruk når listen øker.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q35_a03",
+          "text": "Den kan skalere dårligere fordi mengden gjentatt arbeid øker når listen vokser.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_3_q35_a04",
+          "text": "Tregheten skyldes nødvendigvis maskinvaren, ikke hvordan algoritmen gjentar arbeid.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "text": "Kortsvar (15 poeng): En organisasjon vil bruke generativ KI til å oppsummere søknader. Forklar én mulig fordel og én konkret risiko, og foreslå hvordan mennesker bør kontrollere resultatet og ta ansvar for beslutningen.",
+      "type": "OPEN_ENDED",
+      "difficulty": "HARD",
+      "explanation": "KI kan oppsummere mange søknader raskt og hjelpe saksbehandlere med å finne relevant erfaring. Samtidig kan et sammendrag overse nyanser, inneholde feil eller videreføre skjevheter fra historiske data; for eksempel kan like kvalifiserte søkere bli vurdert ulikt. En ansvarlig medarbeider bør kontrollere sammendraget mot originalsøknaden, vurdere anbefalingene kritisk og ta ansvar for den endelige beslutningen. Personopplysninger må behandles med omtanke.\n\nVurder eget svar mot den veiledende rubrikken fra Forelesning 14: besvare spørsmålet (4 poeng), bruke fagbegreper (3), forklare sammenhenger og begrunnelser (5), og bruke et relevant eksempel eller anvendelse (3). Modellsvaret er et forslag, ikke en offisiell fasit.",
+      "id": "info100_tenkt_eksamen_3_q36",
+      "answers": [
+        {
+          "text": "Ja",
+          "isCorrect": true,
+          "id": "info100_tenkt_eksamen_3_q36_a01"
+        },
+        {
+          "text": "Nei",
+          "isCorrect": false,
+          "id": "info100_tenkt_eksamen_3_q36_a02"
+        }
+      ]
+    },
+    {
+      "text": "Kortsvar (15 poeng): En studenttjeneste samler timeplan og frister på ett sted. Bruk Technology Acceptance Model (TAM) til å forklare hvorfor studenter kan velge å ta tjenesten i bruk. Forklar opplevd nytte og opplevd brukervennlighet, og knytt begge til et konkret eksempel.",
+      "type": "OPEN_ENDED",
+      "difficulty": "HARD",
+      "explanation": "TAM forklarer teknologibruk blant annet med opplevd nytte og opplevd brukervennlighet. Opplevd nytte handler om hvorvidt brukeren mener tjenesten gjør en oppgave enklere eller mer effektiv; en samlet oversikt kan for eksempel gjøre det lettere å holde frister. Opplevd brukervennlighet handler om hvor lett tjenesten er å lære og bruke; en tydelig oversikt kan hjelpe en ny student raskt i gang. Når brukerne opplever både nytte og enkel bruk, øker sannsynligheten for at de velger tjenesten. Et sterkt svar definerer begrepene, forklarer sammenhengen med bruk og anvender dem på et konkret trekk ved løsningen.\n\nVurder eget svar mot den veiledende rubrikken fra Forelesning 14: besvare spørsmålet (4 poeng), bruke fagbegreper (3), forklare sammenhenger og begrunnelser (5), og bruke et relevant eksempel eller anvendelse (3). Modellsvaret er et forslag, ikke en offisiell fasit.",
+      "id": "info100_tenkt_eksamen_3_q37",
+      "answers": [
+        {
+          "text": "Ja",
+          "isCorrect": true,
+          "id": "info100_tenkt_eksamen_3_q37_a01"
+        },
+        {
+          "text": "Nei",
+          "isCorrect": false,
+          "id": "info100_tenkt_eksamen_3_q37_a02"
+        }
+      ]
+    }
+  ]
+}

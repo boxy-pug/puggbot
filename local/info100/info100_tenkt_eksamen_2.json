@@ -1,0 +1,1076 @@
+{
+  "id": "info100_tenkt_eksamen_2",
+  "title": "INFO100 – tenkt eksamen 2",
+  "categoryName": "INFO100",
+  "difficulty": "MEDIUM",
+  "tags": [
+    "INFO100",
+    "nettverk",
+    "Web",
+    "personvern",
+    "GDPR",
+    "datasikkerhet",
+    "databaser",
+    "SQL",
+    "JSON"
+  ],
+  "questionCount": 37,
+  "plays": 0,
+  "topic": "Bred eksamensøving basert på INFO100-forelesningene og eksamensfokuset i Forelesning 14",
+  "description": "En tenkt INFO100-øvingsprøve som følger eksamensstrukturen i Forelesning 14: 35 flervalgsoppgaver og 2 kortsvarsoppgaver (100 poeng totalt). Kortsvarene har modellbesvarelser og veiledende vurderingsmomenter basert på rubrikken 4+3+5+3. Forklaringer og svarforslag er ikke offisiell fasit.",
+  "questions": [
+    {
+      "id": "info100_tenkt_eksamen_2_q01",
+      "text": "En student sender en e-post til studieveilederen sent på kvelden. Veilederen leser den neste morgen og svarer da, uten at de to er pålogget samtidig. Hvilken kommunikasjonstype beskriver situasjonen best?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Dette er asynkron kommunikasjon: avsender og mottaker bruker ikke nødvendigvis tjenesten samtidig. E-post er et typisk eksempel, fordi meldingen kan lagres og leses eller besvares senere.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_2_q01_a01",
+          "text": "Asynkron kommunikasjon",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q01_a02",
+          "text": "Synkron kommunikasjon",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q01_a03",
+          "text": "Sanntidskommunikasjon",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q01_a04",
+          "text": "Kringkasting",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_2_q02",
+      "text": "Hva bidrar HTTPS først og fremst med når en nettleser kommuniserer med et nettsted?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "HTTPS beskytter forbindelsen ved å kryptere data under overføring. Det garanterer ikke at innholdet på nettstedet er sant eller at tjenesten har et godt formål.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_2_q02_a01",
+          "text": "HTTPS krypterer først og fremst filer som allerede er lagret på webserveren.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q02_a02",
+          "text": "Det beskytter data under overføring ved å kryptere forbindelsen.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q02_a03",
+          "text": "HTTPS beviser at informasjonen på nettsiden er korrekt, selv om forbindelsen ikke krypteres.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q02_a04",
+          "text": "HTTPS oversetter domenenavn til IP-adresser, mens DNS beskytter dataene under overføring.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_2_q03",
+      "text": "Et bibliotek sender en stor PDF-fil til en student. Filen må komme fram komplett og i riktig rekkefølge, selv om enkelte datapakker må sendes på nytt. Hvilken transportprotokoll passer best til dette behovet?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "TCP holder oversikt over data, setter segmenter sammen i riktig rekkefølge og kan sende tapte data på nytt. Dette passer godt når fullstendig filoverføring er viktigere enn å unngå all forsinkelse.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_2_q03_a01",
+          "text": "UDP",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q03_a02",
+          "text": "IP",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q03_a03",
+          "text": "TCP",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q03_a04",
+          "text": "HTTP",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_2_q04",
+      "text": "En ruter mottar en pakke som skal til en server utenfor det lokale nettverket. Hvilken opplysning bruker ruteren særlig for å avgjøre hvor pakken skal videresendes?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Rutere undersøker pakkens destinasjons-IP-adresse og bruker rutingtabellen til å velge et neste hopp mot målnettverket.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_2_q04_a01",
+          "text": "Kildens IP-adresse i pakkehodet.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q04_a02",
+          "text": "MAC-adressen til neste nettverkshopp.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q04_a03",
+          "text": "TCP-porten til mottakerprogrammet.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q04_a04",
+          "text": "Destinasjons-IP-adressen i pakkehodet.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_2_q05",
+      "text": "En student skriver domenenavnet til læringsplattformen i nettleseren. Hvilken tjeneste finner IP-adressen som hører til navnet?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "DNS oversetter domenenavn til IP-adresser. Dermed kan brukere bruke navn som er lettere å huske, mens nettverket bruker adressen for å finne fram.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_2_q05_a01",
+          "text": "DNS.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q05_a02",
+          "text": "DHCP",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q05_a03",
+          "text": "TCP",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q05_a04",
+          "text": "HTTP",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_2_q06",
+      "text": "En student bruker en nettleser til å be om en timeplan fra en nettjeneste, som sender et svar tilbake. Hvilken modell beskriver dette?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "I klient–tjener-modellen sender klienten en forespørsel, og serveren behandler den og sender et svar. Nettleseren er klienten i dette eksemplet.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_2_q06_a01",
+          "text": "Klient–tjener-modell med rollene byttet: serveren spør nettleseren.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q06_a02",
+          "text": "Klient–tjener-modell: nettleseren ber om innhold, og serveren svarer.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q06_a03",
+          "text": "Node-til-node-modell, der enheter utveksler data direkte.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q06_a04",
+          "text": "Distribuert datamodell, der timeplanen lagres flere steder.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_2_q07",
+      "text": "Et universitet kobler sammen datamaskiner i én bygning og forbinder også campus med et annet studiested langt unna. Hvilket begrepspar passer best?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Et LAN dekker et lokalt område, mens et WAN knytter sammen nettverk over større geografiske avstander.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_2_q07_a01",
+          "text": "LAN beskriver en trådløs tilkobling, mens WAN beskriver en kablet tilkobling.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q07_a02",
+          "text": "Et nettverk i én bygning er et WAN, mens forbindelsen mellom fjerne steder er et LAN.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q07_a03",
+          "text": "LAN for det lokale nettverket og WAN for forbindelsen over større avstand.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q07_a04",
+          "text": "LAN og WAN skiller mellom kryptert og ukryptert trafikk, ikke geografisk omfang.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_2_q08",
+      "text": "En læringsplattform skal vise en viktig feilmelding også til brukere som bruker skjermleser. Hvilket tiltak støtter dette best?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "En melding som er kodet semantisk og gjort tilgjengelig for hjelpemiddelteknologi, kan oppfattes av skjermlesere. Farge alene formidler ikke nødvendigvis feilen til alle brukere.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_2_q08_a01",
+          "text": "Bruk en sterkere rød farge og regn med at skjermleseren formidler fargen.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q08_a02",
+          "text": "Les meldingen høyt automatisk, men ikke vis den som tekst på skjermen.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q08_a03",
+          "text": "Bruk tekst, men legg den inn som et bilde uten alternativ tekst eller semantikk.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q08_a04",
+          "text": "Vis meldingen med tekst og tilgjengelig semantikk, ikke bare med en rød farge.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_2_q09",
+      "text": "Et universitet samler inn telefonnummer for å sende driftsmeldinger om en studentapp. En annen avdeling vil bruke numrene til reklame for betalte kurs. Hvilken vurdering er best?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Formålsbegrensning innebærer at personopplysninger samles inn for tydelige formål og ikke uten videre brukes til et uforenlig nytt formål. Reklameformålet må vurderes særskilt, med et gyldig behandlingsgrunnlag og tydelig informasjon til studentene.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_2_q09_a01",
+          "text": "Numrene kan ikke uten videre gjenbrukes til reklame; det nye formålet må vurderes og kommuniseres med gyldig grunnlag.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q09_a02",
+          "text": "Når innsamlingen først var lovlig, kan opplysningene brukes til ethvert internt formål uten ny vurdering.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q09_a03",
+          "text": "Telefonnumre regnes ikke som personopplysninger når de brukes til reklame i stedet for driftsmeldinger.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q09_a04",
+          "text": "Det er tilstrekkelig å informere studentene etter at reklamen er sendt; nytt formål trenger ikke vurderes på forhånd.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_2_q10",
+      "text": "En enkel bookingtjeneste trenger å sende en bekreftelse på e-post, men ber også om fødselsnummer, privat adresse og arbeidsgiver uten at tjenesten bruker disse opplysningene. Hvilket GDPR-prinsipp peker tydeligst på problemet?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Dataminimering betyr at tjenesten bare skal samle inn personopplysninger som er nødvendige og relevante for det angitte formålet. Opplysninger som ikke trengs for booking eller bekreftelse, bør ikke samles inn uten en egen begrunnelse.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_2_q10_a01",
+          "text": "Formålsbegrensning",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q10_a02",
+          "text": "Dataminimering",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q10_a03",
+          "text": "Lagringsbegrensning",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q10_a04",
+          "text": "Konfidensialitet",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_2_q11",
+      "text": "Et arrangementssystem vil beholde deltakerlister med kontaktopplysninger i mange år, selv om formålet med listene er avsluttet etter arrangementet. Hvilket tiltak følger best prinsippet om lagringsbegrensning?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Personopplysninger skal ikke identifisere personer lenger enn det formålet krever. Universitetet bør fastsette en begrunnet slettefrist, slette eller anonymisere opplysningene når de ikke lenger trengs, og ta hensyn til eventuelle lovkrav om oppbevaring.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_2_q11_a01",
+          "text": "Dataminimering, som begrenser hvilke opplysninger som samles inn til det nødvendige.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q11_a02",
+          "text": "Formålsbegrensning, som knytter bruken til tydelig angitte formål.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q11_a03",
+          "text": "Fastsette en begrunnet slettefrist og fjerne eller anonymisere opplysningene når de ikke lenger trengs.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q11_a04",
+          "text": "Konfidensialitet, som begrenser hvem som kan lese opplysningene.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_2_q12",
+      "text": "En student ber universitetet om innsyn i personopplysningene det behandler om henne. Hvilken rettighet i GDPR er særlig relevant?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Den registrerte har rett til innsyn i personopplysninger som behandles om vedkommende, med informasjon om behandlingen. Retten har nærmere vilkår og unntak, men en forespørsel skal håndteres gjennom etablerte rutiner.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_2_q12_a01",
+          "text": "Rett til retting",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q12_a02",
+          "text": "Rett til dataportabilitet",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q12_a03",
+          "text": "Rett til sletting",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q12_a04",
+          "text": "Rett til innsyn",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_2_q13",
+      "text": "En ny studentportal skal som standard vise studentens timeplan bare til studenten selv. Hvilket personvernprinsipp beskriver best dette valget?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Innebygd personvern og personvern som standard betyr blant annet at standardinnstillingene begrenser behandling og deling til det som er nødvendig. Brukeren skal ikke måtte finne og slå av en unødvendig offentlig deling selv.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_2_q13_a01",
+          "text": "Personvern som standard",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q13_a02",
+          "text": "Tilgangskontroll",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q13_a03",
+          "text": "Dataminimering",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q13_a04",
+          "text": "Formålsbegrensning",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_2_q14",
+      "text": "En medarbeider skal bare kunne se studentopplysninger som er nødvendige for arbeidsoppgaven. Hvilket sikkerhetsmål støttes særlig av å begrense hvem som får se dataene?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Konfidensialitet handler om å hindre at uvedkommende får tilgang til informasjon. Tilgangskontroll og rollebaserte rettigheter er tiltak som kan støtte dette målet.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_2_q14_a01",
+          "text": "Integritet",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q14_a02",
+          "text": "Konfidensialitet.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q14_a03",
+          "text": "Tilgjengelighet",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q14_a04",
+          "text": "Autentisering",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_2_q15",
+      "text": "På et universitet skal en sensor kunne registrere karakterer for sine emner, mens en emneassistent bare skal kunne se innleveringer i emnet. Hvordan bør tilgangene vanligvis organiseres med RBAC?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Rollebasert tilgangskontroll knytter rettigheter til roller, for eksempel sensor og emneassistent. Rollene bør få minst mulig tilgang som trengs for oppgavene, og omfanget bør begrenses til relevante emner.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_2_q15_a01",
+          "text": "Gi hver ansatt direkte rettigheter individuelt, uten å gruppere dem etter arbeidsoppgaver.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q15_a02",
+          "text": "Opprette roller som passer til arbeidsoppgaver, men gi alle ansatte samme rolle.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q15_a03",
+          "text": "Gi roller avgrensede rettigheter for oppgaver og emner, og tilordne ansatte relevante roller.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q15_a04",
+          "text": "Knytte roller til enkeltdata i stedet for til brukere og deres arbeidsbehov.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_2_q16",
+      "text": "En bærbar PC med en lokal kopi av sensitive studentdokumenter blir stjålet. Hvilket tiltak beskytter særlig dokumentenes konfidensialitet dersom uvedkommende får tak i disken?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Kryptering av disken gjør innholdet uleselig uten nødvendig nøkkel eller autentisering. Tilgangskontroll og sikker håndtering er også viktig, men kryptering beskytter særlig konfidensialiteten ved fysisk tap av enheten.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_2_q16_a01",
+          "text": "Bruke et sterkt passord for brukerkontoen, men la disken være ukryptert.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q16_a02",
+          "text": "Sikkerhetskopiere dokumentene til en annen enhet, uten å beskytte den stjålne disken.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q16_a03",
+          "text": "Begrense nettverkstilgang til universitetets servere, selv om kopien ligger lokalt.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q16_a04",
+          "text": "Kryptere disken og beskytte nøkkelen med sikker autentisering.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_2_q17",
+      "text": "En karakter skal ikke kunne endres av uvedkommende. Hvilket CIA-mål handler særlig om å beskytte data mot uautoriserte endringer?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Integritet handler om at informasjon forblir korrekt og ikke endres uten tillatelse. Rollebasert tilgang kan begrense hvem som får endre karakterer.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_2_q17_a01",
+          "text": "Integritet.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q17_a02",
+          "text": "Konfidensialitet",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q17_a03",
+          "text": "Tilgjengelighet",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q17_a04",
+          "text": "Autentisering",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_2_q18",
+      "text": "Studentportalen bør være tilgjengelig når studenter og ansatte trenger den. Hvilket CIA-mål beskriver dette?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Tilgjengelighet betyr at autoriserte brukere kan få tilgang til informasjon og tjenester når de trenger det. Det er ett av målene i CIA-triaden.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_2_q18_a01",
+          "text": "Konfidensialitet",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q18_a02",
+          "text": "Tilgjengelighet.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q18_a03",
+          "text": "Integritet",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q18_a04",
+          "text": "Sporbarhet",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_2_q19",
+      "text": "En organisasjon kombinerer små digitale spor fra flere tjenester og oppdager at de samlet kan beskrive en persons vaner. Hva er en viktig personvernrisiko?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Digitale spor kan hver for seg virke små, men når de kombineres kan de danne detaljerte profiler. Personvern handler derfor også om kontroll over hvordan opplysninger kobles sammen og brukes.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_2_q19_a01",
+          "text": "Opplysningene er anonyme hvis navn ikke står i én av kildene.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q19_a02",
+          "text": "Sammenstilling fjerner identitetsrisiko fordi hver enkelt opplysning er lite detaljert.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q19_a03",
+          "text": "Sporene kan sammenstilles til en detaljert profil av personen.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q19_a04",
+          "text": "En profil kan bare oppstå når alle kildene lagrer samme direkte identifikator.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_2_q20",
+      "text": "Et universitetssystem skal lagre emner, studenter, påmeldinger og karakterer. Systemet trenger tydelige regler for gyldige koblinger mellom data og ofte må informasjon hentes på tvers av tabeller. Hvilken database passer best som utgangspunkt?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "En relasjonsdatabase passer godt når data har tydelige sammenhenger og systemet trenger nøkler, referanseintegritet og spørringer på tvers av tabeller. Valget avhenger likevel av kravene; relasjonsdatabaser er ikke best for alle typer arbeidslast.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_2_q20_a01",
+          "text": "En dokumentdatabase, særlig når oppføringer har ulik struktur og hentes som hele dokumenter.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q20_a02",
+          "text": "En grafdatabase, særlig når komplekse forbindelser mellom personer eller emner undersøkes.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q20_a03",
+          "text": "En nøkkel–verdi-database, særlig når data hentes med en enkel, unik oppslagsnøkkel.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q20_a04",
+          "text": "En relasjonsdatabase med relevante primær- og fremmednøkler.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_2_q21",
+      "text": "I en Påmelding-tabell viser `StudentNr` til den tilsvarende studenten i Student-tabellen. Hvilken rolle har `StudentNr` i Påmelding-tabellen?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "En fremmednøkkel viser til en nøkkel i en annen tabell og gjør det mulig å koble relaterte data.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_2_q21_a01",
+          "text": "Fremmednøkkel.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q21_a02",
+          "text": "Primærnøkkel",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q21_a03",
+          "text": "Indeks",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q21_a04",
+          "text": "Sammensatt nøkkel",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_2_q22",
+      "text": "En student oppdager at universitetet har registrert feil adresse. Hvilken GDPR-rettighet kan brukes til å be om at opplysningen korrigeres?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Den registrerte kan be om retting av uriktige personopplysninger. Universitetet må ha rutiner for å behandle slike forespørsler og oppdatere opplysningene når vilkårene er oppfylt.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_2_q22_a01",
+          "text": "Rett til innsyn",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q22_a02",
+          "text": "Rett til retting",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q22_a03",
+          "text": "Rett til dataportabilitet",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q22_a04",
+          "text": "Rett til sletting",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_2_q23",
+      "text": "Et helsesystem lagrer diagnoser og medisinopplysninger i pasientjournaler. Hva gjør slike opplysninger særlig sensitive?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Helseopplysninger er personlige og kan få langvarige konsekvenser for den enkelte. Derfor bør de beskyttes godt, og bare personer med et relevant behov bør få tilgang.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_2_q23_a01",
+          "text": "De kan bare være sensitive hvis de offentliggjøres på internett.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q23_a02",
+          "text": "De regnes ikke som personopplysninger dersom pasientens navn lagres separat.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q23_a03",
+          "text": "De kan være svært personlige og få langvarige konsekvenser for pasienten.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q23_a04",
+          "text": "De blir mindre sensitive når de registreres i en digital journal.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_2_q24",
+      "text": "Hvorfor brukes JSON ofte når en tjeneste sender data til et annet system?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "JSON er en strukturert måte å representere informasjon på, med felter koblet til verdier. Det gjør det mulig for ulike systemer å utveksle og tolke data organisert.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_2_q24_a01",
+          "text": "Det er et spørrespråk for å hente og endre data i relasjonsdatabaser.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q24_a02",
+          "text": "Det er et format for å beskrive nettsiders utseende og plassering av elementer.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q24_a03",
+          "text": "Det er en transportprotokoll som sender pakker mellom to nettverk.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q24_a04",
+          "text": "Det gir en strukturert representasjon av data for utveksling mellom systemer.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_2_q25",
+      "text": "En nettbutikk lagrer aktive handlekurver som oppslag fra en unik øktnøkkel til en enkel verdi. Hvilken databasemodell passer særlig godt til slike direkte nøkkeloppslag?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "En nøkkel–verdi-database lagrer verdier som hentes direkte med en unik nøkkel. Det passer godt til enkle oppslag som å finne en handlekurv ved hjelp av øktnøkkelen.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_2_q25_a01",
+          "text": "Nøkkel–verdi-database",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q25_a02",
+          "text": "Grafdatabase",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q25_a03",
+          "text": "Dokumentdatabase",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q25_a04",
+          "text": "Relasjonsdatabase",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_2_q26",
+      "text": "Et nettsted bruker HTTPS. Hvilken konklusjon er mest presis?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "HTTPS beskytter kommunikasjonen under overføring, men sier ikke i seg selv om innholdet er korrekt eller til å stole på. Innhold og kilde må fortsatt vurderes kritisk.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_2_q26_a01",
+          "text": "HTTPS krypterer forbindelsen, og beskytter i tillegg automatisk alle filer som lagres på serveren.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q26_a02",
+          "text": "Forbindelsen beskyttes under overføring, men innholdet må fortsatt vurderes.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q26_a03",
+          "text": "HTTPS bekrefter innholdets riktighet, men forbindelsen mellom nettleser og server er ukryptert.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q26_a04",
+          "text": "HTTPS skjuler domenenavnet og IP-adressen fullstendig for alle som overvåker nettverket.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_2_q27",
+      "text": "En stor melding deles opp i mindre pakker som kan følge ulike ruter gjennom nettverket. Hvilket begrep beskriver dette?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Pakkesvitsjing deler data opp i pakker som kan sendes uavhengig. Pakkene kan komme fram i ulik rekkefølge før de settes sammen til meldingen.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_2_q27_a01",
+          "text": "Kretsvitsjing",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q27_a02",
+          "text": "Ruting",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q27_a03",
+          "text": "Pakkesvitsjing.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q27_a04",
+          "text": "TCP-gjenoverføring",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_2_q28",
+      "text": "En kundeadresse gjentas i mange rader, og kopiene blir ulike etter en endring. Hva er et mål med normalisering?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Normalisering reduserer unødvendig gjentakelse av opplysninger og dermed risikoen for motstridende kopier. Nøkler kan brukes til å koble opplysninger som er lagret på passende steder.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_2_q28_a01",
+          "text": "Lagre adressen i hver ordre slik at hver rad kan leses uten å koble til kundetabellen.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q28_a02",
+          "text": "Bruke kundens navn som nøkkel og kopiere adressen ved hver oppdatering.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q28_a03",
+          "text": "Kryptere adressefeltet, slik at gjentakelsen ikke påvirker datakvaliteten.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q28_a04",
+          "text": "Redusere unødvendig duplisering og forbedre datakvaliteten.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_2_q29",
+      "text": "Et system skal kartlegge forbindelser mellom personer og organisasjoner. Hvilken databaseform er særlig egnet når relasjonene er sentrale?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "En grafdatabase representerer ofte entiteter som noder og forbindelser som kanter. Det passer når man vil undersøke relasjonene mellom data.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_2_q29_a01",
+          "text": "Grafdatabase.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q29_a02",
+          "text": "Relasjonsdatabase",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q29_a03",
+          "text": "Dokumentdatabase",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q29_a04",
+          "text": "Nøkkel–verdi-database",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_2_q30",
+      "text": "Et team lager en forenklet framstilling av et komplekst system for å diskutere løsningen før den bygges. Hva er en viktig nytte ved modellen?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Modeller gjør komplekse systemer lettere å forstå og kommunisere om. De kan også støtte planlegging og avdekke problemer før implementering.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_2_q30_a01",
+          "text": "Modellen bør være en fullstendig kopi av systemet, med alle detaljer på samme nivå.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q30_a02",
+          "text": "Den hjelper teamet å forstå, kommunisere og planlegge løsningen.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q30_a03",
+          "text": "Modellen brukes først etter implementering for å dokumentere det ferdige produktet.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q30_a04",
+          "text": "En modell viser at løsningen er korrekt, slik at testing ikke lenger er nødvendig.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_2_q31",
+      "text": "Studenter på ulike typer PC-er og mobiler kan bruke samme nettjeneste. Hva gjør det mulig for enhetene å kommunisere selv om maskinvare og operativsystem varierer?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Felles kommunikasjonsstandarder og protokoller, som TCP/IP, gjør at ulike enheter kan utveksle data. De behøver derfor ikke å ha samme operativsystem eller maskinvare.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_2_q31_a01",
+          "text": "Alle enhetene må bruke samme operativsystem for å kunne følge felles protokoller.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q31_a02",
+          "text": "Felles protokoller betyr at alle enheter må bruke samme applikasjonsprogram.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q31_a03",
+          "text": "De følger felles kommunikasjonsstandarder og protokoller.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q31_a04",
+          "text": "En felles filtype er tilstrekkelig; nettverksprotokoller trengs bare for servere.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_2_q32",
+      "text": "En student vil hente alle emner fra en database uten å endre dem. Hvilken SQL-kommando brukes først og fremst til å hente data?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "SELECT henter data fra tabeller. INSERT legger til rader, UPDATE endrer eksisterende rader, og DELETE fjerner dem.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_2_q32_a01",
+          "text": "INSERT INTO.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q32_a02",
+          "text": "UPDATE.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q32_a03",
+          "text": "DELETE.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q32_a04",
+          "text": "SELECT.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_2_q33",
+      "text": "En emnepåmeldingstabell gjentar studentens navn og kontaktinformasjon i hver rad. Hvilken løsning følger best den grunnleggende ideen bak normalisering?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "En egen Student-tabell kan lagre studentopplysningene én gang, mens Påmelding viser til studenten med en nøkkel. Dette reduserer gjentakelse og risiko for motstridende verdier.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_2_q33_a01",
+          "text": "Lagre studentopplysningene én gang og koble påmeldinger til studenten med en nøkkel.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q33_a02",
+          "text": "Bruke studentens navn som kobling, siden navn vanligvis identifiserer én student entydig.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q33_a03",
+          "text": "Lagre studentopplysninger i Student-tabellen, men ikke ta med StudentNr i Påmelding.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q33_a04",
+          "text": "Opprette en ny Student-rad for hver påmelding, slik at opplysningene fortsatt gjentas.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_2_q34",
+      "text": "Et prosjekt har behov som kan endre seg mens brukerne prøver løsningen. Hvilken modell legger best til rette for tilbakemeldinger og forbedringer?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Iterative og agile tilnærminger utvikler løsningen i flere runder og bruker tilbakemeldinger til å forbedre den. Fossefall følger i større grad en planlagt rekkefølge.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_2_q34_a01",
+          "text": "Fossefallsmodell",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q34_a02",
+          "text": "Iterativ eller agil utvikling",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q34_a03",
+          "text": "Prototyping uten gjentatte brukertilbakemeldinger",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q34_a04",
+          "text": "Sekvensiell innføring",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_2_q35",
+      "text": "Et team vil vise hvem som bruker en app og hva de ønsker å oppnå, uten å vise klassene eller arbeidsflyten. Hvilken modell passer best?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Et brukstilfellediagram viser aktører og målene deres. Klassediagram viser informasjonen systemet håndterer, mens aktivitetsdiagram viser arbeidsprosesser.",
+      "answers": [
+        {
+          "id": "info100_tenkt_eksamen_2_q35_a01",
+          "text": "Sekvensdiagram",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q35_a02",
+          "text": "Tilstandsdiagram",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q35_a03",
+          "text": "Brukstilfellediagram.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_tenkt_eksamen_2_q35_a04",
+          "text": "Aktivitetsdiagram",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_2_q36",
+      "text": "Kortsvar (15 poeng): Et universitet vurderer en app for å registrere studenters oppmøte. Forklar hvordan Privacy by Design kan brukes fra planlegging til drift. Ta med formål, nødvendige opplysninger, lagringstid og tilgang, og bruk et konkret eksempel.",
+      "type": "OPEN_ENDED",
+      "difficulty": "HARD",
+      "explanation": "En god løsning begynner med et tydelig og legitimt formål, for eksempel å dokumentere oppmøte når det er nødvendig. Universitetet bør vurdere om det holder å registrere student, undervisningsøkt og oppmøtestatus, uten kontinuerlig posisjonssporing eller andre overflødige data. Det bør fastsettes en begrunnet lagringstid og slette- eller anonymiseringsrutine. Tilgang bør begrenses etter rolle og arbeidsoppgave, med sikker innlogging og sporbar administrasjon. Studentene bør få forståelig informasjon om formål, datatyper, lagring, tilgang, rettigheter og kontaktpunkt før løsningen tas i bruk. Vurder ditt eget svar opp mot disse momentene:\n- Beskriver et konkret formål og vurderer nødvendighet og behandlingsgrunnlag.\n- Foreslår dataminimering og unngår unødvendig sporing eller innsamling.\n- Angir en begrunnet lagringsfrist og sletting eller anonymisering.\n- Begrenses tilgang etter rolle og behov, og tilgangen beskyttes og logges.\n- Forklarer hvordan studentene informeres om behandlingen og rettighetene sine.\n\nVurder eget svar mot den veiledende rubrikken fra Forelesning 14: besvare spørsmålet (4 poeng), bruke fagbegreper (3), forklare sammenhenger og begrunnelser (5), og bruke et relevant eksempel eller anvendelse (3). Modellsvaret er et forslag, ikke en offisiell fasit.",
+      "answers": [
+        {
+          "text": "Ja",
+          "isCorrect": true,
+          "id": "info100_tenkt_eksamen_2_q36_a01"
+        },
+        {
+          "text": "Nei",
+          "isCorrect": false,
+          "id": "info100_tenkt_eksamen_2_q36_a02"
+        }
+      ]
+    },
+    {
+      "id": "info100_tenkt_eksamen_2_q37",
+      "text": "Kortsvar (15 poeng): Et resultatsystem skal beskytte karakterer, hindre uautoriserte endringer og være tilgjengelig når det trengs. Forklar konfidensialitet, integritet og tilgjengelighet, og knytt hvert mål til et relevant tiltak.",
+      "type": "OPEN_ENDED",
+      "difficulty": "HARD",
+      "explanation": "Konfidensialitet betyr at bare autoriserte personer får se karakterene; rollebasert tilgang og kryptering kan bidra. Integritet betyr at karakterer er korrekte og ikke endres uten tillatelse; begrensede skriverettigheter, godkjenning av endringer og beskyttede revisjonslogger er eksempler. Tilgjengelighet betyr at autoriserte brukere kan bruke systemet når de trenger det; redundans, overvåking, sikkerhetskopier og testede gjenopprettingsrutiner kan redusere avbrudd. Vurder ditt eget svar opp mot disse momentene:\n- Forklarer konfidensialitet som beskyttelse mot uautorisert innsyn og knytter det til et konkret tiltak.\n- Forklarer integritet som korrekthet og beskyttelse mot uautoriserte endringer, med et tiltak.\n- Forklarer tilgjengelighet som tilgang ved behov og foreslår et tiltak for drift eller gjenoppretting.\n- Bruker eksempler som passer til karakterdata og universitetets resultatsystem.\n\nVurder eget svar mot den veiledende rubrikken fra Forelesning 14: besvare spørsmålet (4 poeng), bruke fagbegreper (3), forklare sammenhenger og begrunnelser (5), og bruke et relevant eksempel eller anvendelse (3). Modellsvaret er et forslag, ikke en offisiell fasit.",
+      "answers": [
+        {
+          "text": "Ja",
+          "isCorrect": true,
+          "id": "info100_tenkt_eksamen_2_q37_a01"
+        },
+        {
+          "text": "Nei",
+          "isCorrect": false,
+          "id": "info100_tenkt_eksamen_2_q37_a02"
+        }
+      ]
+    }
+  ]
+}

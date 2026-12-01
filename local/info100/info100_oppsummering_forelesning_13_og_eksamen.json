@@ -1,0 +1,1530 @@
+{
+  "id": "info100_oppsummering_forelesning_13_eksamen",
+  "title": "INFO100 – Forelesning 13 og eksamensøving",
+  "categoryName": "INFO100",
+  "difficulty": "MEDIUM",
+  "tags": [
+    "INFO100",
+    "forelesning 13",
+    "eksamensøving",
+    "oppsummering",
+    "TAM",
+    "KI",
+    "IKT i samfunnet",
+    "personvern"
+  ],
+  "questionCount": 52,
+  "plays": 0,
+  "topic": "Forelesning 13, pensumoppsummering, eksamensvurdering og eksamenstrening",
+  "description": "Del 3 av 3. Dekker forelesning 13 og den avsluttende pensumoppsummeringen, vurderingsrubrikken, TAM-eksemplet og eksamenstreningen. Spørsmålene er flervalg med forklaringer. Øvingsmateriale, ikke offisiell eksamen eller fasit.",
+  "questions": [
+    {
+      "id": "info100_f14_p63_q01",
+      "text": "En forsker samler temperaturmålinger. Etter å ha organisert og tolket dem, bruker hun forståelsen til å velge tidspunkt for et tiltak. Hvilken rekkefølge passer best med DIK-modellen?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "I DIK-modellen er målingene data, og når de organiseres og gis mening blir de informasjon. Kunnskap innebærer forståelse og evne til å bruke informasjon, for eksempel til å ta en beslutning.",
+      "answers": [
+        {
+          "id": "info100_f14_p63_q01_a01",
+          "text": "Målingene er informasjon, rapporten er data, og beslutningen bygger på kunnskap.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p63_q01_a02",
+          "text": "Målingene uttrykker kunnskap, rapporten er informasjon, og beslutningen er rådata.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p63_q01_a03",
+          "text": "Målinger er data, organisert tolkning er informasjon, og beslutningsgrunnlaget uttrykker kunnskap.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p63_q01_a04",
+          "text": "Målingene er data, men informasjon kan ikke brukes som grunnlag for kunnskap eller valg.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p63_q02",
+      "text": "En kommune innfører digitale tjenester, men innbyggerne mangler nødvendig kompetanse og organisasjonen har ikke tilpasset arbeidsrutinene. Hva viser dette om digitalisering?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Digitalisering handler om mer enn teknologi. Mennesker, organisasjoner og teknologi må fungere sammen, og tillit, kompetanse og infrastruktur påvirker om digitale løsninger kan brukes.",
+      "answers": [
+        {
+          "id": "info100_f14_p63_q02_a01",
+          "text": "Når infrastrukturen er moderne, er opplæring og tillit vanligvis unødvendig.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p63_q02_a02",
+          "text": "Arbeidsrutinene bør holdes uendret for at en digital tjeneste skal fungere.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p63_q02_a03",
+          "text": "Kompetanse og organisatorisk tilpasning påvirker ikke om tjenesten blir brukt.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p63_q02_a04",
+          "text": "Digitalisering krever samspill mellom mennesker, organisasjoner og teknologi.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p64_q01",
+      "text": "En nettbasert læringsressurs gjør det mulig for studenter på ulike steder å dele kunnskap og samarbeide. Hvilken mulighet ved IKT illustreres tydeligst?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "IKT kan gi bedre tilgang til informasjon, utdanning og tjenester, og gjøre samarbeid mulig på tvers av tid og sted. Dette er en samfunnsmulighet, ikke bare en teknisk egenskap.",
+      "answers": [
+        {
+          "id": "info100_f14_p64_q01_a01",
+          "text": "Tilgang, samarbeid og kunnskapsdeling på tvers av tid og sted.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p64_q01_a02",
+          "text": "IKT gjør det mulig å lagre materiale, men ikke å samarbeide på tvers av tid og sted.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p64_q01_a03",
+          "text": "Samarbeid med IKT krever at alle deltakerne er tilkoblet samtidig.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p64_q01_a04",
+          "text": "Digitale læringsressurser fungerer best når brukerne har helt lik digital kompetanse.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p64_q02",
+      "text": "Et digitalt system sprer feilinformasjon og er vanskelig å bruke for personer med svak nettilgang. Hvilke utfordringer ved IKT er særlig synlige?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "IKT kan skape samfunnsutfordringer som feilinformasjon og digital ulikhet. Avhengighet av digitale systemer og tillit til teknologien er også viktige hensyn.",
+      "answers": [
+        {
+          "id": "info100_f14_p64_q02_a01",
+          "text": "Personvernrisiko og tap av kontroll over personopplysninger.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p64_q02_a02",
+          "text": "Feilinformasjon og digital ulikhet i tilgang og bruk.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p64_q02_a03",
+          "text": "Automatisering og endringer i arbeidslivet.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p64_q02_a04",
+          "text": "Informasjonsoverflod og redusert oppmerksomhet.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p65_q01",
+      "text": "En organisasjon legger en funksjon for generativ KI inn i et eksisterende informasjonssystem. Hvilken forståelse av KI passer best med kursets perspektiv?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Generativ KI må forstås i sammenheng med informasjon, mennesker og organisasjoner, og brukes i økende grad som del av eksisterende informasjonssystemer. Det er derfor relevant å vurdere hvordan funksjonen passer inn i tjenesten og arbeidsprosessene.",
+      "answers": [
+        {
+          "id": "info100_f14_p65_q01_a01",
+          "text": "En KI-funksjon kan vurderes uavhengig av dataene og arbeidsprosessene den inngår i.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p65_q01_a02",
+          "text": "Nøyaktighet alene er nok til å vurdere KI, uavhengig av hvem som bruker resultatet.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p65_q01_a03",
+          "text": "KI kan inngå i eksisterende informasjonssystemer og må forstås i sin menneskelige og organisatoriske sammenheng.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p65_q01_a04",
+          "text": "KI bør alltid være et separat produkt uten kobling til eksisterende informasjonssystemer.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p65_q02",
+      "text": "En student bruker svar fra en generativ KI-tjeneste i en rapport. Hvilken tilnærming er mest ansvarlig?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Generativ KI kan gi nytte, men brukeren må også vurdere kvalitet og mulige feil. Personvern og opphavsrett er relevante hensyn, så teknologien bør brukes kritisk og ansvarlig.",
+      "answers": [
+        {
+          "id": "info100_f14_p65_q02_a01",
+          "text": "Bruke KI-generert tekst uten å undersøke kilder eller ansvar.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p65_q02_a02",
+          "text": "Dele personopplysninger med tjenesten uten å vurdere konsekvensene.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p65_q02_a03",
+          "text": "Gå ut fra at alle svar er korrekte fordi de er formulert flytende.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p65_q02_a04",
+          "text": "Kontrollere kvaliteten og ta hensyn til personvern og opphavsrett.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p66_q01",
+      "text": "En student bruker generativ KI til å få forslag til en disposisjon for en oppgave. Hva er en ansvarlig måte å bruke forslaget på?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Generativ KI kan være nyttig til idéutvikling og utkast, men svarene kan inneholde feil eller mangler. Studenten bør derfor kontrollere påstander mot pålitelige kilder og selv vurdere om innholdet passer oppgaven.",
+      "answers": [
+        {
+          "id": "info100_f14_p66_q01_a01",
+          "text": "Bruke forslaget som støtte, kontrollere innholdet og selv ta ansvar for den endelige teksten.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p66_q01_a02",
+          "text": "Anta at KI-en kjenner alle kilder og oppgavekrav uten å få dem oppgitt.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p66_q01_a03",
+          "text": "Levere forslaget direkte, fordi KI-generert tekst alltid er korrekt.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p66_q01_a04",
+          "text": "Unngå all vurdering av kvalitet, siden et flytende svar nødvendigvis er pålitelig.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p66_q02",
+      "text": "En ansatt vil lime inn en liste med identifiserbare studentopplysninger i et generativt KI-verktøy for å få hjelp til å oppsummere den. Hva bør den ansatte gjøre først?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Personopplysninger kan innebære personvernrisiko dersom de deles med en tjeneste uten at håndteringen er vurdert. Kritisk og ansvarlig KI-bruk innebærer å unngå å dele sensitive eller identifiserbare data unødvendig, og å vurdere kvaliteten og konsekvensene av verktøyets bruk.",
+      "answers": [
+        {
+          "id": "info100_f14_p66_q02_a01",
+          "text": "Fjern bare navnene, men behold helseopplysninger og detaljer uten å vurdere om personene fortsatt kan identifiseres.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p66_q02_a02",
+          "text": "Vurder verktøyets databehandling og personvern før deling. Ikke lim inn identifiserbare opplysninger; bruk minst mulig eller bare forsvarlig avidentifiserte data.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p66_q02_a03",
+          "text": "Del alle henvendelsene fordi verktøyet bare lager sammendrag og ikke viser originalteksten offentlig.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p66_q02_a04",
+          "text": "Del opp materialet i flere filer, siden personopplysninger ikke kan identifisere noen når de ligger hver for seg.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p68_q01",
+      "text": "En nettbutikk lagrer kundens adresse i hver ordre. Etter at kunden flytter, blir bare noen av radene oppdatert. Hvilken databaseidé kan redusere risikoen for slike motstridende verdier?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Når samme faktum gjentas mange steder, kan oppdateringer bli ufullstendige. Normalisering organiserer data slik at unødvendig gjentakelse reduseres, og relaterte tabeller kan kobles med nøkler.",
+      "answers": [
+        {
+          "id": "info100_f14_p68_q01_a01",
+          "text": "Indeksering: sortere ordre etter kundenavn for å gjøre oppslag raskere.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p68_q01_a02",
+          "text": "Kryptering: beskytte adressene mot innsyn uten å endre hvor de lagres.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p68_q01_a03",
+          "text": "Normalisering: lagre kundeopplysningene én gang og knytte ordrene til kunden med en nøkkel.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p68_q01_a04",
+          "text": "Dataminimering: redusere mengden personopplysninger som samles inn.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p68_q02",
+      "text": "En ansatt vil hente emnekoder og emnenavn fra en database uten å endre tabellen. Hvilken grunnleggende SQL-kommando brukes?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "SELECT brukes til å hente data. INSERT INTO legger til rader, UPDATE endrer eksisterende data, og DELETE fjerner rader.",
+      "answers": [
+        {
+          "id": "info100_f14_p68_q02_a01",
+          "text": "INSERT INTO",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p68_q02_a02",
+          "text": "UPDATE",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p68_q02_a03",
+          "text": "DELETE",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p68_q02_a04",
+          "text": "SELECT",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p69_q01",
+      "text": "Hvilken påstand viser best forståelse av de sentrale rollene til CPU, RAM og lagring?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "CPU-en utfører instruksjoner, RAM fungerer som raskt og flyktig arbeidsminne, og lagring bevarer data mer varig. Det er rolleforskjellen mellom disse komponentene som er viktig, ikke detaljert maskinvarehistorie.",
+      "answers": [
+        {
+          "id": "info100_f14_p69_q01_a01",
+          "text": "CPU-en behandler instruksjoner, RAM holder arbeidsdata midlertidig, og lagring bevarer data mer varig.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p69_q01_a02",
+          "text": "CPU-en holder arbeidsdata midlertidig, RAM utfører instruksjoner, og lagring bevarer data mer varig.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p69_q01_a03",
+          "text": "CPU-en behandler instruksjoner, RAM bevarer data permanent, og lagring holder arbeidsdata midlertidig.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p69_q01_a04",
+          "text": "CPU-en og RAM utfører samme oppgave, mens lagring bare inneholder programmer som ikke kan åpnes.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p69_q02",
+      "text": "Et nettbasert system mottar flere forespørsler og skal også behandle større datamengder. Hvilken oppsummering kombinerer to viktige konsepter fra internett- og algoritmetemaene?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "I klient-tjener-modellen sender klienten en forespørsel som serveren behandler og besvarer. Samtidig kan algoritmers ressursbehov vokse ulikt når datamengden øker, så skalerbarhet er viktig når systemet vokser.",
+      "answers": [
+        {
+          "id": "info100_f14_p69_q02_a01",
+          "text": "Klienten behandler forespørselen, mens tjeneren bare viser grensesnittet; datamengden påvirker ikke ressursbruk.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p69_q02_a02",
+          "text": "Klienten sender forespørsler til tjeneren, og ulike algoritmer kan kreve ressurser i ulik grad når datamengden vokser.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p69_q02_a03",
+          "text": "DNS utfører applikasjonens beregninger, slik at valg av algoritme ikke påvirker tjeneren.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p69_q02_a04",
+          "text": "Tjeneren sender forespørslene til klienten, og alle algoritmer vokser likt med datamengden.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p70_q01",
+      "text": "Når en stor melding sendes over et nettverk ved pakkesvitsjing, hva skjer med dataene på et overordnet nivå?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Pakkesvitsjing deler data opp i mindre pakker som kan sendes gjennom nettverket. Pakkene kan følge ulike ruter, og andre mekanismer bidrar til at meldingen kan settes sammen og leveres korrekt.",
+      "answers": [
+        {
+          "id": "info100_f14_p70_q01_a01",
+          "text": "Kretsvitsjing oppretter en fast forbindelse som brukes under hele kommunikasjonen.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p70_q01_a02",
+          "text": "Ruting velger hvilken vei en pakke skal sendes videre gjennom nettverket.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p70_q01_a03",
+          "text": "Dataene deles opp i pakker som sendes gjennom nettverket.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p70_q01_a04",
+          "text": "TCP sørger for at pakker kommer fram pålitelig og i riktig rekkefølge.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p70_q02",
+      "text": "Hvilken sammenligning mellom IP og TCP passer best på et grunnleggende nivå?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "IP håndterer adressering og ruting, slik at pakker kan finne veien gjennom nettverk. TCP bidrar til pålitelig levering og riktig rekkefølge, så rollene utfyller hverandre.",
+      "answers": [
+        {
+          "id": "info100_f14_p70_q02_a01",
+          "text": "TCP håndterer bare adressering, mens IP sørger for at pakker kommer i riktig rekkefølge.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p70_q02_a02",
+          "text": "IP oversetter domenenavn, mens TCP viser nettsider i nettleseren.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p70_q02_a03",
+          "text": "IP og TCP er to navn på samme nettverksrolle.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p70_q02_a04",
+          "text": "IP håndterer adressering og ruting, mens TCP bidrar til korrekt levering og rekkefølge.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p71_q01",
+      "text": "En nettjeneste sender strukturerte data mellom to ulike systemer. Hvorfor kan JSON være nyttig?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "JSON er en strukturert måte å representere data på og brukes til å utveksle informasjon mellom systemer. Poenget her er datarepresentasjon og kommunikasjon, ikke en bestemt intern modell av programmet.",
+      "answers": [
+        {
+          "id": "info100_f14_p71_q01_a01",
+          "text": "JSON gir en strukturert representasjon som systemer kan bruke til å utveksle informasjon.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p71_q01_a02",
+          "text": "JSON er et databasehåndteringssystem som lagrer og administrerer informasjon.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p71_q01_a03",
+          "text": "JSON er en krypteringsstandard som beskytter data når de sendes over nettverk.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p71_q01_a04",
+          "text": "JSON er en nettverksprotokoll som bestemmer hvordan rutere videresender pakker.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p71_q02",
+      "text": "Hvilken beskrivelse uttrykker grunnideen i objektorientert programmering (OOP) på nivået som forventes i kurset?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "OOP organiserer programmer rundt klasser og objekter; et objekt er en konkret instans av en klasse. Her er det den konseptuelle organiseringen som er sentral, ikke å kunne programmere OOP i detalj.",
+      "answers": [
+        {
+          "id": "info100_f14_p71_q02_a01",
+          "text": "Objekter er maler for data, mens klasser er konkrete instanser med verdier.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p71_q02_a02",
+          "text": "Programmer organiseres rundt klasser og objekter, der objekter er instanser av klasser.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p71_q02_a03",
+          "text": "Klasser og objekter er begge tabeller i en relasjonsdatabase.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p71_q02_a04",
+          "text": "Objektorientering organiserer programmet rundt funksjoner, men ikke data eller tilstand.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p72_q01",
+      "text": "En tjeneste blir tatt i bruk av mange fordi brukerne opplever at den gjør oppgaver enklere og er lett å lære. Hvilken modell kan brukes til å forklare dette?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Technology Acceptance Model (TAM) knytter teknologibruk blant annet til opplevd nytte og opplevd brukervennlighet. Når brukere mener at en tjeneste hjelper dem og er enkel å bruke, øker sannsynligheten for at de tar den i bruk.",
+      "answers": [
+        {
+          "id": "info100_f14_p72_q01_a01",
+          "text": "Brukersentrert design, som beskriver involvering av brukere i utviklingen.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p72_q01_a02",
+          "text": "DIK-modellen, som beskriver data, informasjon og kunnskap.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p72_q01_a03",
+          "text": "TAM, med vekt på opplevd nytte og opplevd brukervennlighet.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p72_q01_a04",
+          "text": "En brukbarhetsmåling, som vurderer erfaring uten å forklare teknologiadopsjon.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p72_q02",
+      "text": "Hvilken beskrivelse fanger Shannon-modellens grunnidé om kommunikasjon uten å gjøre en beregning?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Shannon-modellen gir et konseptuelt bilde av informasjon som overføres fra en sender til en mottaker gjennom en kanal. I denne sammenhengen er relasjonene i modellen viktige, ikke matematiske beregninger.",
+      "answers": [
+        {
+          "id": "info100_f14_p72_q02_a01",
+          "text": "Mottakeren sender en melding gjennom kanalen til senderen.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p72_q02_a02",
+          "text": "Kanalen bestemmer innholdet før senderen formulerer meldingen.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p72_q02_a03",
+          "text": "Senderen lagrer informasjon i et medium, men modellen har ingen mottaker.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p72_q02_a04",
+          "text": "En sender overfører informasjon til en mottaker gjennom en kanal.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p73_q01",
+      "text": "Et universitet utvikler en ny digital emnetjeneste. Hvilken tilnærming viser best hvordan flere temaer i kurset henger sammen?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "HARD",
+      "explanation": "En digital tjeneste består av flere sammenhengende perspektiver: databaser håndterer data, nettverk muliggjør kommunikasjon, programvare behandler forespørsler, og interaksjonsdesign støtter brukernes oppgaver. Systemutvikling må koordinere disse delene i stedet for å behandle dem som isolerte temaer.",
+      "answers": [
+        {
+          "id": "info100_f14_p73_q01_a01",
+          "text": "Planlegge data, nettverk, programvare og brukerinteraksjon som deler av én samlet systemutvikling.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p73_q01_a02",
+          "text": "Utforme grensesnittet uten å vurdere dataene eller hvordan tjenesten kommuniserer.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p73_q01_a03",
+          "text": "Velge en database og anta at resten av tjenesten oppstår automatisk.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p73_q01_a04",
+          "text": "Behandle nettverk, interaksjonsdesign og programvare som helt uavhengige av tjenesten.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p73_q02",
+      "text": "Et team vurderer en KI-funksjon i en tjeneste som behandler personopplysninger og skal støtte viktige beslutninger. Hvilket resonnement viser best en helhetlig forståelse av kurssammenhengene?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "HARD",
+      "explanation": "En funksjon i et informasjonssystem bør vurderes både ut fra hvilken nytte den gir, hvilken informasjon den bruker, og hvilke konsekvenser bruken kan få. Kvalitet, personvern og ansvar er derfor relevante sammen med teknologiens rolle i samfunnet.",
+      "answers": [
+        {
+          "id": "info100_f14_p73_q02_a01",
+          "text": "Samle inn flest mulig personopplysninger først og vurdere konsekvensene etter at løsningen er lansert.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p73_q02_a02",
+          "text": "Vurdere nytte og kvalitet sammen med databruk, personvern og samfunnsmessig ansvar.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p73_q02_a03",
+          "text": "Vurdere bare hvor ny teknologien er, siden personvern er uavhengig av systemdesign.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p73_q02_a04",
+          "text": "La KI-funksjonen ta beslutninger uten å undersøke informasjonen eller hvem som påvirkes.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p75_q01",
+      "text": "Et studentresultatsystem skal hindre uvedkommende innsyn, stoppe uautoriserte endringer og være tilgjengelig for ansatte som trenger det. Hvilken kombinasjon beskriver de tre sikkerhetsmålene?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "CIA-triaden består av konfidensialitet (hindre uautorisert innsyn), integritet (hindre uautoriserte endringer) og tilgjengelighet (sikre tilgang ved behov). De andre alternativene viser henholdsvis tiltak, TAM-faktorer og personvernprinsipper.",
+      "answers": [
+        {
+          "id": "info100_f14_p75_q01_a01",
+          "text": "Autentisering, autorisasjon og kryptering.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p75_q01_a02",
+          "text": "Opplevd nytte, opplevd brukervennlighet og sosial påvirkning.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p75_q01_a03",
+          "text": "Konfidensialitet, integritet og tilgjengelighet.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p75_q01_a04",
+          "text": "Dataminimering, formålsbegrensning og lagringsbegrensning.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p75_q02",
+      "text": "I tabellen `Påmelding` viser `StudentNr` til primærnøkkelen for riktig rad i tabellen `Student`. Hvilken rolle har `StudentNr` i `Påmelding`?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "En fremmednøkkel viser til en nøkkel i en annen tabell og gjør det mulig å koble relaterte data. Den trenger ikke være unik i Påmelding, siden en student kan ha flere påmeldinger.",
+      "answers": [
+        {
+          "id": "info100_f14_p75_q02_a01",
+          "text": "Primærnøkkel.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p75_q02_a02",
+          "text": "Sammensatt nøkkel.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p75_q02_a03",
+          "text": "Indeks.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p75_q02_a04",
+          "text": "Fremmednøkkel.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p76_q01",
+      "text": "Et team vil vise hvilke personer som bruker en romreservasjonstjeneste, og hvilke mål de ønsker å oppnå. Hvilket UML-diagram passer best?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Et brukstilfellediagram viser aktører og målene deres med systemet. Et klassediagram beskriver sentrale begreper og relasjoner, mens et aktivitetsdiagram viser steg og valg i en arbeidsflyt.",
+      "answers": [
+        {
+          "id": "info100_f14_p76_q01_a01",
+          "text": "Brukstilfellediagram.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p76_q01_a02",
+          "text": "Klassediagram.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p76_q01_a03",
+          "text": "Aktivitetsdiagram.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p76_q01_a04",
+          "text": "Sekvensdiagram.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p76_q02",
+      "text": "Et team vil beskrive typene informasjon i et emnepåmeldingssystem og relasjonene mellom Student, Emne og Påmelding. Hvilket UML-diagram passer best?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Et klassediagram viser sentrale typer informasjon og hvordan de henger sammen. Brukstilfellediagram viser aktører og mål, mens aktivitetsdiagram viser arbeidsflyt.",
+      "answers": [
+        {
+          "id": "info100_f14_p76_q02_a01",
+          "text": "Brukstilfellediagram.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p76_q02_a02",
+          "text": "Klassediagram.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p76_q02_a03",
+          "text": "Aktivitetsdiagram.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p76_q02_a04",
+          "text": "Sekvensdiagram.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p77_q01",
+      "text": "Et studentverktøy samler timeplan, frister og pensum på ett sted, slik at studenten bruker mindre tid på å lete. Hvilket TAM-begrep beskriver best dette argumentet for å ta verktøyet i bruk?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Opplevd nytte handler om hvorvidt brukeren mener teknologien gjør en oppgave enklere eller mer effektiv. Tidsbesparelsen er derfor et argument om nytte, ikke om hvor lett verktøyet er å lære.",
+      "answers": [
+        {
+          "id": "info100_f14_p77_q01_a01",
+          "text": "Opplevd brukervennlighet",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p77_q01_a02",
+          "text": "Sosial påvirkning",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p77_q01_a03",
+          "text": "Opplevd nytte",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p77_q01_a04",
+          "text": "Tilretteleggende forhold",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p77_q02",
+      "text": "Nye brukere forstår raskt hvordan de registrerer en betaling i en app, uten å måtte lese en veiledning. Hvilken TAM-faktor illustreres tydeligst?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Opplevd brukervennlighet handler om hvor lett en teknologi er å lære og bruke. At nye brukere raskt finner ut av appen, er et eksempel på denne faktoren.",
+      "answers": [
+        {
+          "id": "info100_f14_p77_q02_a01",
+          "text": "Opplevd nytte",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p77_q02_a02",
+          "text": "Opplevd risiko",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p77_q02_a03",
+          "text": "Sosial påvirkning",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p77_q02_a04",
+          "text": "Opplevd brukervennlighet",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p78_q01",
+      "text": "En ruter skal sende en pakke til et annet nettverk. Hvilken opplysning bruker den særlig for å velge hvor pakken skal videresendes?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "IP-ruting bruker destinasjons-IP-adressen sammen med rutinginformasjon for å videresende pakken. DNS oversetter domenenavn til adresser, mens transportporter peker mot tjenester på en vert.",
+      "answers": [
+        {
+          "id": "info100_f14_p78_q01_a01",
+          "text": "Destinasjons-IP-adressen.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p78_q01_a02",
+          "text": "Kildens IP-adresse.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p78_q01_a03",
+          "text": "Domenenavnet som ble skrevet i nettleseren.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p78_q01_a04",
+          "text": "TCP-porten til mottakerprogrammet.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p78_q02",
+      "text": "I en nettbutikk viser produkter, behandler priser og lagrer ordre. Hvilken del av en webapplikasjon inneholder reglene som beregner totalprisen?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Applikasjonslogikken behandler forespørsler og utfører regler som å beregne totalpris. Brukergrensesnittet viser funksjoner til brukeren, mens datalagring bevarer opplysninger.",
+      "answers": [
+        {
+          "id": "info100_f14_p78_q02_a01",
+          "text": "Brukergrensesnittet.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p78_q02_a02",
+          "text": "Applikasjonslogikken.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p78_q02_a03",
+          "text": "Datalagringen.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p78_q02_a04",
+          "text": "Nettverksprotokollen.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p79_q01",
+      "text": "Studenter vurderer en ny planleggingsapp. Den samler frister som ellers ligger flere steder, og den er lett å lære. Hvilke TAM-faktorer kan sammen bidra til at studentene tar den i bruk?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Opplevd nytte handler om hvorvidt appen hjelper brukeren med en oppgave; opplevd brukervennlighet handler om hvor lett den er å lære og bruke. Begge kan påvirke brukerens vilje til å ta teknologien i bruk.",
+      "answers": [
+        {
+          "id": "info100_f14_p79_q01_a01",
+          "text": "Konfidensialitet og integritet.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p79_q01_a02",
+          "text": "Dataminimering og lagringsbegrensning.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p79_q01_a03",
+          "text": "Opplevd nytte og opplevd brukervennlighet.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p79_q01_a04",
+          "text": "Effektivitet og tilgjengelighet i CIA-triaden.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p79_q02",
+      "text": "En student begrunner bruk av en digital innloggingstjeneste med at den gjør det raskere å komme inn på nettbanken enn med tidligere rutiner. Hvilket TAM-begrep passer best til denne begrunnelsen?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Når en tjeneste oppleves å gjøre en oppgave raskere eller mer effektiv, dreier det seg om opplevd nytte. Hvor enkel innloggingen er å lære, ville i stedet vært et argument om brukervennlighet.",
+      "answers": [
+        {
+          "id": "info100_f14_p79_q02_a01",
+          "text": "Opplevd brukervennlighet",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p79_q02_a02",
+          "text": "Sosial påvirkning",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p79_q02_a03",
+          "text": "Tilretteleggende forhold",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p79_q02_a04",
+          "text": "Opplevd nytte",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p80_q01",
+      "text": "Et universitet vil bygge personverntiltak inn i en ny studentapp før den lanseres. Hvilken arbeidsmåte passer best med Privacy by Design?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Privacy by Design betyr å ta personvern med fra planlegging og krav til implementering og drift, i stedet for å forsøke å rette opp risikoer først etter lansering.",
+      "answers": [
+        {
+          "id": "info100_f14_p80_q01_a01",
+          "text": "Vurdere personvern fra planleggingen og bygge passende tiltak inn i hele systemets livsløp.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p80_q01_a02",
+          "text": "Samle inn alle data først og vurdere personvern etter at appen er tatt i bruk.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p80_q01_a03",
+          "text": "La hver bruker selv finne ut hvilke opplysninger appen samler inn.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p80_q01_a04",
+          "text": "Vurdere personvern bare dersom det oppstår en klage.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p80_q02",
+      "text": "En student bruker generativ KI til å lage et sammendrag av en fagtekst. Hva er en ansvarlig arbeidsmåte før sammendraget brukes i en rapport?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Generativ KI kan utelate nyanser eller lage feilaktige påstander. Brukeren bør sammenligne viktige utsagn med pålitelige kilder, følge relevante regler for KI-bruk og ta ansvar for det endelige innholdet.",
+      "answers": [
+        {
+          "id": "info100_f14_p80_q02_a01",
+          "text": "Bruke sammendraget direkte hvis formuleringene virker overbevisende.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p80_q02_a02",
+          "text": "Kontrollere viktige påstander mot kildeteksten og selv vurdere kvalitet og relevans.",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p80_q02_a03",
+          "text": "Be en annen KI-tjeneste bekrefte svaret uten å sjekke fagkilden.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p80_q02_a04",
+          "text": "Gå ut fra at sammendraget inneholder alle viktige nyanser i teksten.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p82_q01",
+      "text": "En student mister et uspart dokument når datamaskinen plutselig slår seg av. Dokumentet var ikke lagret. Hva forklarer best at arbeidet forsvant?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Usparte endringer kan ligge i RAM mens programmet arbeider med dem. RAM er flyktig arbeidsminne og mister innholdet når strømmen forsvinner, i motsetning til lagring på SSD eller harddisk.",
+      "answers": [
+        {
+          "id": "info100_f14_p82_q01_a01",
+          "text": "Endringene lå i RAM, men RAM er ikke-flyktig og skulle ha bevart dem.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p82_q01_a02",
+          "text": "Endringene lå på SSD-en, som mister data når strømmen forsvinner.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p82_q01_a03",
+          "text": "Endringene lå bare i RAM, som er flyktig",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p82_q01_a04",
+          "text": "Endringene lå i CPU-ens hurtigbuffer, som er varig lagring for dokumenter.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p82_q02",
+      "text": "Et program åpner en fil fra SSD-en og lar brukeren redigere den. Hvilken beskrivelse av RAM og SSD er mest presis?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "SSD-en brukes til varig lagring, også når datamaskinen er slått av. Programmet og dataene det behandler, legges i RAM som et raskt arbeidsområde, men endringer må lagres til lagringsenheten for å bevares.",
+      "answers": [
+        {
+          "id": "info100_f14_p82_q02_a01",
+          "text": "RAM lagrer filen varig, mens SSD-en brukes som midlertidig arbeidsminne.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p82_q02_a02",
+          "text": "RAM og SSD har samme rolle; begge mister normalt data når strømmen slås av.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p82_q02_a03",
+          "text": "CPU-en erstatter både RAM og SSD ved å holde alle åpne filer.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p82_q02_a04",
+          "text": "SSD lagrer filen varig, mens RAM brukes som arbeidsminne under behandling",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p83_q01",
+      "text": "Et bibliotek får et nytt digitalt utlånssystem. Hvilken beskrivelse viser best at dette er et informasjonssystem og ikke bare et program?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Et informasjonssystem omfatter mer enn programvaren: mennesker bruker det, data behandles, og arbeidsprosesser inngår. En forståelse av hele samspillet gir et mer riktig bilde enn å vurdere teknologien alene.",
+      "answers": [
+        {
+          "id": "info100_f14_p83_q01_a01",
+          "text": "Det kombinerer ansatte, data, teknologi og arbeidsprosesser",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p83_q01_a02",
+          "text": "Det består bare av utlånsdata lagret i en database",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p83_q01_a03",
+          "text": "Det består bare av kode som installeres på bibliotekets maskiner",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p83_q01_a04",
+          "text": "Det er informasjonssystem bare hvis det bruker internett",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p83_q02",
+      "text": "Et rombookingsystem fungerer teknisk, men ansatte fortsetter å bruke gamle rutiner fordi ingen har fått opplæring. Hvilket tiltak retter seg mest direkte mot den organisatoriske tilpasningen?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Når teknologien virker, men ansatte ikke tar den i bruk, må innføringen også støtte endringer i arbeidshverdagen. Opplæring og avklarte rutiner hjelper organisasjonen og brukerne å tilpasse seg systemet.",
+      "answers": [
+        {
+          "id": "info100_f14_p83_q02_a01",
+          "text": "Legge til flere farger i skjermbildet uten å involvere ansatte",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p83_q02_a02",
+          "text": "Gi ansatte opplæring og innarbeide nye bestillingsrutiner",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p83_q02_a03",
+          "text": "Samle inn flere data før noen får bruke systemet",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p83_q02_a04",
+          "text": "Kjøpe raskere servere uten å endre innføringen",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p84_q01",
+      "text": "En studentdatabase har et unikt studentnummer for hver student. Hva er den viktigste grunnen til å bruke nummeret som primærnøkkel?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "En primærnøkkel identifiserer hver rad entydig. Et unikt studentnummer gjør det mulig å skille studenter fra hverandre selv om de har samme navn.",
+      "answers": [
+        {
+          "id": "info100_f14_p84_q01_a01",
+          "text": "Studentens fornavn, som kan være likt for flere studenter.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p84_q01_a02",
+          "text": "Studieprogrammet, som kan omfatte mange studentrader.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p84_q01_a03",
+          "text": "Det identifiserer hver studentrad entydig",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p84_q01_a04",
+          "text": "En fremmednøkkel, som viser til en rad i en annen tabell.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p84_q02",
+      "text": "Flere studenter i en database kan ha samme navn. Hvilken opplysning egner seg best som primærnøkkel for å skille studentradene fra hverandre?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "En primærnøkkel må identifisere hver rad entydig. Et unikt studentnummer skiller studenter med samme navn fra hverandre, mens et navn i seg selv ikke nødvendigvis er unikt.",
+      "answers": [
+        {
+          "id": "info100_f14_p84_q02_a01",
+          "text": "Studentens fornavn.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p84_q02_a02",
+          "text": "Navnet på studieprogrammet.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p84_q02_a03",
+          "text": "En tilfeldig verdi som er lik for alle i samme kull.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p84_q02_a04",
+          "text": "Et unikt studentnummer.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p85_q01",
+      "text": "Studenter bruker ulike typer mobiler og datamaskiner for å nå den samme nettjenesten. Hva gjør at enhetene likevel kan utveksle data over internett?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Felles protokoller og standarder, som TCP/IP, beskriver hvordan enheter kommuniserer. Enhetene trenger derfor ikke å ha samme operativsystem eller maskinvare.",
+      "answers": [
+        {
+          "id": "info100_f14_p85_q01_a01",
+          "text": "Enhetene følger felles kommunikasjonsprotokoller",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p85_q01_a02",
+          "text": "Enhetene må bruke samme operativsystem og nettleser.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p85_q01_a03",
+          "text": "Enhetene må lagre data på samme type fysisk disk.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p85_q01_a04",
+          "text": "Hver enhet må ha en egen direkte kabel til nettjenesten.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p85_q02",
+      "text": "En melding deles opp i pakker på vei mellom to nettverk. Hvilken påstand beskriver best forskjellen mellom IP og TCP i denne kommunikasjonen?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "IP brukes til adressering og ruting slik at pakker kan finne veien gjennom nettverk. TCP bidrar til at data leveres pålitelig og i riktig rekkefølge.",
+      "answers": [
+        {
+          "id": "info100_f14_p85_q02_a01",
+          "text": "TCP håndterer adressering og ruting, mens IP bidrar til levering og rekkefølge.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p85_q02_a02",
+          "text": "IP håndterer adressering og ruting, mens TCP bidrar til korrekt levering og rekkefølge",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p85_q02_a03",
+          "text": "DNS ruter IP-pakker, mens TCP oversetter domenenavn til adresser.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p85_q02_a04",
+          "text": "IP og TCP er to navn på samme funksjon i kommunikasjonen.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p86_q01",
+      "text": "Før en timeplanapp lanseres, ber utviklerne studenter løse vanlige oppgaver mens gruppen observerer. Hva er den viktigste hensikten med denne brukertestingen?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Brukertesting viser hvordan målgruppen faktisk forstår og bruker løsningen. Utviklerne kan oppdage hindringer og forbedre designet før appen tas i bruk av mange.",
+      "answers": [
+        {
+          "id": "info100_f14_p86_q01_a01",
+          "text": "Måle serverens responstid og belastning under vanlig bruk.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p86_q01_a02",
+          "text": "Kontrollere at funksjonene svarer til kravene, uten å observere brukernes oppgaver.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p86_q01_a03",
+          "text": "Å finne brukerbehov og problemer mens løsningen fortsatt kan forbedres",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p86_q01_a04",
+          "text": "Finne hvilken funksjon flest studenter foretrekker, uten å se hvordan de bruker appen.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p86_q02",
+      "text": "En testperson prøver å finne neste forelesning i en app, men går seg vill i menyene. Hva bør designgruppen gjøre med denne observasjonen?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Observasjonen peker på et mulig brukbarhetsproblem i navigasjonen. Gruppen bør undersøke det med brukere og justere løsningen, fordi brukersentrert design bruker tilbakemeldinger til å forbedre grensesnittet.",
+      "answers": [
+        {
+          "id": "info100_f14_p86_q02_a01",
+          "text": "Gi brukeren opplæring og beholde menyen uten å undersøke hvorfor navigasjonen var uklar.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p86_q02_a02",
+          "text": "Fjerne alle menyer med en gang, uten å prøve om en alternativ navigasjon fungerer.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p86_q02_a03",
+          "text": "Undersøke serverens responstid først, siden tekniske feil er den sannsynlige årsaken.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p86_q02_a04",
+          "text": "Vurdere navigasjonen og bruke funnene til å teste en forbedring med brukere.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p87_q01",
+      "text": "Se på JSON-objektet: {\"id\":13,\"sporsmal\":\"Hva er JSON?\",\"forfatter\":\"Ola Hansen\"}. Hvilken verdi er knyttet til nøkkelen `sporsmal`?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "JSON representerer informasjon som nøkkel-verdi-par. Nøkkelen `sporsmal` er koblet til strengverdien `Hva er JSON?`, mens `13` er verdien til nøkkelen `id`.",
+      "answers": [
+        {
+          "id": "info100_f14_p87_q01_a01",
+          "text": "Hva er JSON?",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p87_q01_a02",
+          "text": "13",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p87_q01_a03",
+          "text": "forfatter",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p87_q01_a04",
+          "text": "Ola Hansen",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p87_q02",
+      "text": "I JSON-objektet {\"id\":13,\"sporsmal\":\"Hva er JSON?\",\"forfatter\":\"Ola Hansen\"}, hvilken beskrivelse av nøkkelen `forfatter` er riktig?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "JSON bygger på en nøkkel-verdi-kobling: nøkkelen `forfatter` peker på verdien `Ola Hansen`. Nøkkelen beskriver hva feltet inneholder, mens strengen etter kolon er verdien.",
+      "answers": [
+        {
+          "id": "info100_f14_p87_q02_a01",
+          "text": "Den betyr at hele objektet er en liste",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p87_q02_a02",
+          "text": "Den er nøkkelen som er koblet til verdien `Ola Hansen`",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p87_q02_a03",
+          "text": "Den inneholder verdien 13",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p87_q02_a04",
+          "text": "Den er verdien som er koblet til nøkkelen `id`",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p88_q01",
+      "text": "Et prosjekt følger fossefallsmodellen og går fra kravarbeid til design, deretter bygging og testing. Hvilken rekkefølge passer best med modellen?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Fossefall organiserer arbeidet i en fast, hovedsakelig sekvensiell rekkefølge. Krav avklares før design, som igjen kommer før implementering og testing.",
+      "answers": [
+        {
+          "id": "info100_f14_p88_q01_a01",
+          "text": "Testing → krav → implementering → design",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p88_q01_a02",
+          "text": "Implementering → testing → krav → design",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p88_q01_a03",
+          "text": "Krav → design → implementering → testing",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p88_q01_a04",
+          "text": "Design → implementering → krav → testing",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p88_q02",
+      "text": "Et team bruker fossefall og oppdager under testing at et viktig brukerbehov mangler i kravene. Hva kjennetegner best utfordringen ved denne modellen?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "I fossefall kommer fasene i en fast rekkefølge, så behov som oppdages sent kan kreve at tidligere arbeid tas opp igjen. Modellen legger mindre vekt på hyppig tilbakemelding og løpende endring enn iterative eller agile tilnærminger.",
+      "answers": [
+        {
+          "id": "info100_f14_p88_q02_a01",
+          "text": "Den sekvensielle modellen gjør det enkelt å endre krav sent uten omarbeiding.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p88_q02_a02",
+          "text": "Modellen bygger på korte iterasjoner der brukerne kontinuerlig påvirker kravene.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p88_q02_a03",
+          "text": "Fossefall utelater kravfasen og begynner direkte med implementering.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p88_q02_a04",
+          "text": "Den sekvensielle rekkefølgen kan gjøre sene endringer krevende",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p89_q01",
+      "text": "Et universitet planlegger en app som behandler studentopplysninger. Hvilken arbeidsmåte følger best prinsippet Privacy by Design?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Privacy by Design betyr at personvern vurderes fra starten og gjennom utvikling og drift, ikke først etter lansering. Tidlig planlegging gjør det mulig å begrense datainnsamling og bygge inn nødvendige tiltak.",
+      "answers": [
+        {
+          "id": "info100_f14_p89_q01_a01",
+          "text": "Avklare personvernbehov tidlig og bygge passende tiltak inn i løsningen",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p89_q01_a02",
+          "text": "Samle inn alle data som kan være nyttige, og vurdere personvern etter lansering",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p89_q01_a03",
+          "text": "Unngå å fortelle utviklerne hvilke data systemet skal behandle",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p89_q01_a04",
+          "text": "Utsette alle personvernvalg til brukerne klager",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p89_q02",
+      "text": "I kravfasen for en helsetjeneste vurderer teamet hvilke opplysninger som faktisk trengs, hvem som skal se dem, og hvor lenge de skal lagres. Hvilket prinsipp anvender teamet?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Dette er Privacy by Design i praksis: personvernkrav avklares tidlig og omsettes til konkrete valg om data, tilgang og lagring. Å forebygge unødvendig innsamling er bedre enn å forsøke å reparere personvernproblemer etterpå.",
+      "answers": [
+        {
+          "id": "info100_f14_p89_q02_a01",
+          "text": "Personvern vurderes først når systemet skal avvikles.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p89_q02_a02",
+          "text": "Personvern bygges inn fra starten av utviklingen",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p89_q02_a03",
+          "text": "Personvern handler hovedsakelig om grensesnittets utseende, ikke om krav til data.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p89_q02_a04",
+          "text": "Samle inn alle tilgjengelige opplysninger, og fjern dem bare hvis brukere protesterer.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p90_q01",
+      "text": "En værstasjon registrerer temperaturer, en rapport organiserer målingene etter dato, og en bonde bruker rapporten til å velge når innhøstingen bør starte. Hvilken DIK-beskrivelse passer best?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "De enkelte temperaturmålingene er data, mens en datert og organisert rapport gir målingene sammenheng og blir informasjon. Når bonden forstår rapporten og bruker den til en beslutning, anvendes kunnskap.",
+      "answers": [
+        {
+          "id": "info100_f14_p90_q01_a01",
+          "text": "Målingene er informasjon, rapporten er kunnskap, og beslutningen er data",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p90_q01_a02",
+          "text": "Alle tre er data fordi de handler om temperatur",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p90_q01_a03",
+          "text": "Målingene er data, rapporten er informasjon, og beslutningen bygger på kunnskap",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p90_q01_a04",
+          "text": "Målingene er kunnskap, rapporten er data, og beslutningen er informasjon",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p90_q02",
+      "text": "En student ser en liste med rå klikkregistreringer fra en nettside, en oversikt som viser hvilke sider som besøkes mest, og bruker oversikten til å foreslå en forbedring. Hvilken del er tydeligst informasjon?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Rå klikkregistreringer er data. Når de organiseres og oppsummeres til en oversikt over mest besøkte sider, får de mening som informasjon; å bruke oversikten til å velge en forbedring innebærer kunnskap.",
+      "answers": [
+        {
+          "id": "info100_f14_p90_q02_a01",
+          "text": "Data: de rå klikkregistreringene før de er organisert eller tolket.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p90_q02_a02",
+          "text": "Kunnskap: studentens forslag til forbedring basert på oversikten.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p90_q02_a03",
+          "text": "Lagringsmedium: stedet der klikkregistreringene er skrevet.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p90_q02_a04",
+          "text": "Informasjon: den organiserte oversikten over mest besøkte sider.",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p91_q01",
+      "text": "En utvikler skriver en funksjon i Python, og datamaskinen utfører den. Hva gjør det mulig?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Prosessoren utfører maskininstruksjoner, ikke Python-kildekode direkte. En oversetter, for eksempel en tolk eller kompilator, gjør Python-instruksjonene om til noe datamaskinen kan utføre.",
+      "answers": [
+        {
+          "id": "info100_f14_p91_q01_a01",
+          "text": "En tolk eller kompilator oversetter koden til instruksjoner datamaskinen kan utføre",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p91_q01_a02",
+          "text": "Prosessoren utfører Python-kildekode direkte uten kompilering eller tolkning.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p91_q01_a03",
+          "text": "En editor oversetter programteksten til maskininstruksjoner når den vises.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p91_q01_a04",
+          "text": "Operativsystemet gjør Python-koden om til HTML før prosessoren kan kjøre den.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "info100_f14_p91_q02",
+      "text": "Hvorfor kan ikke en vanlig prosessor bare utføre en Python-fil direkte slik den er skrevet av programmereren?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Python er laget for å være lesbart for mennesker, mens prosessoren arbeider med maskininstruksjoner. En oversettelsesprosess bygger bro mellom kildekoden og instruksjonene maskinen kan utføre.",
+      "answers": [
+        {
+          "id": "info100_f14_p91_q02_a01",
+          "text": "Prosessoren utfører Python direkte, så kildekoden trenger ikke å bli fortolket.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p91_q02_a02",
+          "text": "Prosessoren utfører maskininstruksjoner, så kildekoden må oversettes eller tolkes",
+          "isCorrect": true
+        },
+        {
+          "id": "info100_f14_p91_q02_a03",
+          "text": "RAM oversetter kildekoden til maskininstruksjoner uten at prosessoren deltar.",
+          "isCorrect": false
+        },
+        {
+          "id": "info100_f14_p91_q02_a04",
+          "text": "En kompilator oversetter maskininstruksjoner tilbake til Python under kjøring.",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

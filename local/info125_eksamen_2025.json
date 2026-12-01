@@ -1,0 +1,650 @@
+{
+  "id": "info125_eksamen_2025",
+  "title": "INFO125 – Eksamen H25",
+  "categoryName": "INFO125",
+  "difficulty": "MEDIUM",
+  "tags": ["INFO125", "databaser", "eksamen", "SQL", "ER-modell"],
+  "questionCount": 49,
+  "plays": 0,
+  "topic": "Databaser og datamodellering",
+  "description": "Quiz basert på INFO125-eksamen H25 (49 oppgaver). Ordlyd og alternativer fra vanlige flervalgsoppgaver er beholdt. Oppgaver med flere riktige svar, tallinnskriving, manglende diagrammer eller tabell-/spørringsbilder er gjort om til selvstendige flervalgsoppgaver med samme tema og omtrent samme nivå. PDF-en inneholder ingen fasit; svarene her er faglig vurderte og er ikke en offisiell fasit. I oppgave 19 og 25 er flere faglig forsvarlige svar godkjent fordi originalformuleringen er tvetydig.",
+  "questions": [
+    {
+      "id": "info125_eksamen_2025_q01",
+      "text": "Which of the following groups are the stakeholders that typically need to be consulted when designing a real world database system?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Database design normally involves end users, developers, and database administrators.",
+      "answers": [
+        {"id": "q01_a01", "text": "Developers", "isCorrect": false},
+        {"id": "q01_a02", "text": "All of the above", "isCorrect": true},
+        {"id": "q01_a03", "text": "End users", "isCorrect": false},
+        {"id": "q01_a04", "text": "Database administrators (DBAs)", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info125_eksamen_2025_q02",
+      "text": "What is the primary purpose of creating a mini world description during early database design?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "A mini-world description captures the relevant domain concepts and rules in a manageable model.",
+      "answers": [
+        {"id": "q02_a01", "text": "To generate SQL scripts automatically from the model.", "isCorrect": false},
+        {"id": "q02_a02", "text": "To deploy the database immediately in production, in a so-called mini-world.", "isCorrect": false},
+        {"id": "q02_a03", "text": "To define a simplified, controlled model of the domain that captures business rules, constraints, and key data entities.", "isCorrect": true},
+        {"id": "q02_a04", "text": "To collect user interface preferences for the application.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info125_eksamen_2025_q03",
+      "text": "Which of the following is the correct expansion of the acronym SQL?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "SQL stands for Structured Query Language.",
+      "answers": [
+        {"id": "q03_a01", "text": "Simple Query Language", "isCorrect": false},
+        {"id": "q03_a02", "text": "Standard Query Language", "isCorrect": false},
+        {"id": "q03_a03", "text": "System Query Language", "isCorrect": false},
+        {"id": "q03_a04", "text": "Structured Query Language", "isCorrect": true}
+      ]
+    },
+    {
+      "id": "info125_eksamen_2025_q04",
+      "text": "Which of the following best captures the primary advantage that a database management system (DBMS) provides over an application specific file system?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "A DBMS provides a logical view that is separated from the details of physical storage.",
+      "answers": [
+        {"id": "q04_a01", "text": "It allows developers to write applications in a higher level language.", "isCorrect": false},
+        {"id": "q04_a02", "text": "It guarantees 100 % data consistency without any additional constraints.", "isCorrect": false},
+        {"id": "q04_a03", "text": "It automatically generates all user interfaces from data definitions.", "isCorrect": false},
+        {"id": "q04_a04", "text": "It provides a common, logical view of data that is independent of physical storage.", "isCorrect": true}
+      ]
+    },
+    {
+      "id": "info125_eksamen_2025_q05",
+      "text": "Data independence refers to:",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Data independence means that changes at one level of representation need not affect higher levels.",
+      "answers": [
+        {"id": "q05_a01", "text": "The automatic replication of data across multiple servers.", "isCorrect": false},
+        {"id": "q05_a02", "text": "The separation of logical data representation from its physical storage.", "isCorrect": true},
+        {"id": "q05_a03", "text": "The enforcement of integrity constraints on all tables.", "isCorrect": false},
+        {"id": "q05_a04", "text": "The ability to change data values without affecting application logic.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info125_eksamen_2025_q06",
+      "text": "What does the following query return?\n\nSELECT Name\nFROM Students\nWHERE Major = 'CS' AND Year = 4;",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "AND requires both conditions to be true for a student to be returned.",
+      "answers": [
+        {"id": "q06_a01", "text": "All students whose major is “CS” or who are in the fourth year.", "isCorrect": false},
+        {"id": "q06_a02", "text": "All students in the fourth year or whose major is “CS”.", "isCorrect": false},
+        {"id": "q06_a03", "text": "All students in the fourth year, regardless of major.", "isCorrect": false},
+        {"id": "q06_a04", "text": "All students whose major is “CS” and who are in the fourth year.", "isCorrect": true}
+      ]
+    },
+    {
+      "id": "info125_eksamen_2025_q07",
+      "text": "Which category does the statement CREATE TABLE Employees (...); belong to?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "CREATE TABLE defines database schema, so it is a DDL statement.",
+      "answers": [
+        {"id": "q07_a01", "text": "TCL (Transaction Control Language)", "isCorrect": false},
+        {"id": "q07_a02", "text": "DDL (Data Definition Language)", "isCorrect": true},
+        {"id": "q07_a03", "text": "DML (Data Manipulation Language)", "isCorrect": false},
+        {"id": "q07_a04", "text": "DCL (Data Control Language)", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info125_eksamen_2025_q08",
+      "text": "Which of the following is an example of DML?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "INSERT changes the rows stored in a table and is a DML operation.",
+      "answers": [
+        {"id": "q08_a01", "text": "DROP TABLE Orders;", "isCorrect": false},
+        {"id": "q08_a02", "text": "COMMIT;", "isCorrect": false},
+        {"id": "q08_a03", "text": "INSERT INTO Orders VALUES (101, '2024-01-15');", "isCorrect": true},
+        {"id": "q08_a04", "text": "GRANT SELECT ON Orders TO USER1;", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info125_eksamen_2025_q09",
+      "text": "An ER diagram shows Takes with N on both ends and a double line at Course; Belongs_to has 1 at Student and N at Department; Offered_by has 1 at Course and N at Department. Which interpretation is consistent with the diagram?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Takes is many-to-many and every Course participates in at least one Takes relationship. Belongs_to allows a Student at most one Department and a Department many Students; Offered_by allows a Course at most one Department and a Department many Courses.",
+      "answers": [
+        {"id": "q09_a01", "text": "Each student can take at most one course, and each course can have at most one student.", "isCorrect": false},
+        {"id": "q09_a02", "text": "Takes is many-to-many and every Course must be taken; each Student belongs to at most one Department, while a Department may have many Students; each Course is offered by at most one Department, while a Department may offer many Courses.", "isCorrect": true},
+        {"id": "q09_a03", "text": "Each student can take many courses, but a course can be taken by at most one student.", "isCorrect": false},
+        {"id": "q09_a04", "text": "The double line means every Student must take every Course.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info125_eksamen_2025_q10",
+      "text": "An EER specialization divides Employee into the subtypes Engineer and Manager, and is marked with a d. What does the d indicate?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "A disjoint specialization means an employee cannot belong to both subtypes at the same time.",
+      "answers": [
+        {"id": "q10_a01", "text": "Every Employee must be both an Engineer and a Manager.", "isCorrect": false},
+        {"id": "q10_a02", "text": "An Employee may be both an Engineer and a Manager.", "isCorrect": false},
+        {"id": "q10_a03", "text": "An Employee cannot be both an Engineer and a Manager.", "isCorrect": true},
+        {"id": "q10_a04", "text": "Every Manager must also be an Engineer.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info125_eksamen_2025_q11",
+      "text": "An EER specialization divides Employee into Engineer and Manager, and is marked with an o. What does the o indicate?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Overlapping subtypes permit an Employee to be both an Engineer and a Manager.",
+      "answers": [
+        {"id": "q11_a01", "text": "Every Employee is a Manager.", "isCorrect": false},
+        {"id": "q11_a02", "text": "Every Engineer is an Employee.", "isCorrect": false},
+        {"id": "q11_a03", "text": "Some Employees may be both Engineers and Managers.", "isCorrect": true},
+        {"id": "q11_a04", "text": "An Employee can belong to only one subtype.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info125_eksamen_2025_q12",
+      "text": "An EER specialization divides Employee into Engineer and Manager. The line from Employee to the specialization circle is double, and the circle is marked u. Which statement follows?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The double line indicates total specialization, so every Employee must belong to at least one of the subtypes. The diagram allows an Employee to be both.",
+      "answers": [
+        {"id": "q12_a01", "text": "Every Employee is either an Engineer or a Manager (or both).", "isCorrect": true},
+        {"id": "q12_a02", "text": "Every Employee is an Engineer, but no Employee can be a Manager.", "isCorrect": false},
+        {"id": "q12_a03", "text": "Employees may belong to neither subtype.", "isCorrect": false},
+        {"id": "q12_a04", "text": "Every Manager is an Employee, but Engineers need not be Employees.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info125_eksamen_2025_q13",
+      "text": "In an ER diagram, a \"one-to-many\" relationship is best described as:",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "In a one-to-many relationship, an entity on the one side may be related to many entities on the many side, while each entity on the many side is related to at most one on the one side.",
+      "answers": [
+        {"id": "q13_a01", "text": "Each entity in set A is related to at most one entity in set B, and each entity in B is also related to at most one entity in A.", "isCorrect": false},
+        {"id": "q13_a02", "text": "Each entity in set A is related to at most one entity in set B, but each entity in B may be related to many entities in A.", "isCorrect": false},
+        {"id": "q13_a03", "text": "Each entity in set A is related to many entities in set B, and each entity in B is related to at most one entity in A.", "isCorrect": true},
+        {"id": "q13_a04", "text": "Each entity in set A is related to at least one entity in set B, and each entity in B may be related to many entities in A.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info125_eksamen_2025_q14",
+      "text": "A relation is best defined as:",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "A relation is a set of tuples over a fixed schema.",
+      "answers": [
+        {"id": "q14_a01", "text": "A list of tuples stored in a flat file.", "isCorrect": false},
+        {"id": "q14_a02", "text": "A hierarchical tree of entities and relationships.", "isCorrect": false},
+        {"id": "q14_a03", "text": "A set of ordered tuples with a fixed schema.", "isCorrect": true},
+        {"id": "q14_a04", "text": "A collection of tables linked by foreign keys.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info125_eksamen_2025_q15",
+      "text": "Which statement correctly describes the tuple in the relational model?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "A tuple associates one value with each attribute in the relation schema.",
+      "answers": [
+        {"id": "q15_a01", "text": "A tuple is a row in a table and contains a single attribute.", "isCorrect": false},
+        {"id": "q15_a02", "text": "A tuple is a collection of attribute values that may include duplicates.", "isCorrect": false},
+        {"id": "q15_a03", "text": "A tuple is an ordered set of attribute values.", "isCorrect": true},
+        {"id": "q15_a04", "text": "A tuple is a unique identifier for a table.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info125_eksamen_2025_q16",
+      "text": "In a relational schema, the domain of an attribute specifies:",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "The domain is the set of valid values for an attribute.",
+      "answers": [
+        {"id": "q16_a01", "text": "The maximum number of tuples in the relation.", "isCorrect": false},
+        {"id": "q16_a02", "text": "The set of possible values the attribute may assume.", "isCorrect": true},
+        {"id": "q16_a03", "text": "The relationships the attribute participates in.", "isCorrect": false},
+        {"id": "q16_a04", "text": "The name of the attribute.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info125_eksamen_2025_q17",
+      "text": "Which of the following is a requirement for a set of attributes to be a primary key of a relation?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "A primary key uniquely identifies each tuple and cannot contain NULL values.",
+      "answers": [
+        {"id": "q17_a01", "text": "It must contain only numeric values.", "isCorrect": false},
+        {"id": "q17_a02", "text": "It can contain NULL values as long as the set remains unique.", "isCorrect": false},
+        {"id": "q17_a03", "text": "It must be a foreign key referencing another relation.", "isCorrect": false},
+        {"id": "q17_a04", "text": "It must uniquely identify each tuple in the relation.", "isCorrect": true}
+      ]
+    },
+    {
+      "id": "info125_eksamen_2025_q18",
+      "text": "A functional dependency X → Y indicates that:",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "If two tuples agree on X, the functional dependency requires that they also agree on Y.",
+      "answers": [
+        {"id": "q18_a01", "text": "X and Y are stored in the same table.", "isCorrect": false},
+        {"id": "q18_a02", "text": "Y can be derived from X using a SQL JOIN.", "isCorrect": false},
+        {"id": "q18_a03", "text": "For any two tuples, if they agree on X, they must also agree on Y.", "isCorrect": true},
+        {"id": "q18_a04", "text": "X and Y must have the same domain.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info125_eksamen_2025_q19",
+      "text": "A relation is in First Normal Form (1NF) if:",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "1NF requires atomic values and relations have unique tuples. The source includes two alternatives that can both be read as true under the relational model; either is accepted here.",
+      "answers": [
+        {"id": "q19_a01", "text": "It contains no compound attributes, repeated groups, or lists.", "isCorrect": true},
+        {"id": "q19_a02", "text": "Every non-key attribute is fully functionally dependent on the key.", "isCorrect": false},
+        {"id": "q19_a03", "text": "All attributes are atomic and every tuple is unique.", "isCorrect": true},
+        {"id": "q19_a04", "text": "All foreign keys point to a primary key in another table.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info125_eksamen_2025_q20",
+      "text": "A relation is in Second Normal Form (2NF) if:",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "2NF rules out partial dependencies of non-key attributes on part of a candidate key.",
+      "answers": [
+        {"id": "q20_a01", "text": "Every non-key attribute is functionally dependent on the whole of a candidate key.", "isCorrect": true},
+        {"id": "q20_a02", "text": "It contains no transitive dependencies.", "isCorrect": false},
+        {"id": "q20_a03", "text": "Every functional dependency has a super-key on the left-hand side.", "isCorrect": false},
+        {"id": "q20_a04", "text": "All attributes are atomic and all tuples are unique.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info125_eksamen_2025_q21",
+      "text": "A relation is in Third Normal Form (3NF) if:",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "3NF prevents non-key attributes from depending transitively on a key (more formally, every non-trivial FD has a superkey determinant or a prime attribute on the right).",
+      "answers": [
+        {"id": "q21_a01", "text": "Every functional dependency has a super-key on the left-hand side.", "isCorrect": false},
+        {"id": "q21_a02", "text": "Every non-key attribute is functionally dependent on the whole of the key and not transitively dependent on any key.", "isCorrect": true},
+        {"id": "q21_a03", "text": "It contains no repeating groups or multi-valued attributes.", "isCorrect": false},
+        {"id": "q21_a04", "text": "Every attribute is part of at least one candidate key.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info125_eksamen_2025_q22",
+      "text": "A relation is in Boyce–Codd Normal Form (BCNF) if:",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "In BCNF, the determinant of every non-trivial functional dependency is a super-key.",
+      "answers": [
+        {"id": "q22_a01", "text": "Every attribute appears in at least one foreign-key constraint.", "isCorrect": false},
+        {"id": "q22_a02", "text": "Every non-key attribute is fully and transitively dependent on the key.", "isCorrect": false},
+        {"id": "q22_a03", "text": "It is in 3NF and has no multi-valued attributes.", "isCorrect": false},
+        {"id": "q22_a04", "text": "For every non-trivial functional dependency X → Y, X is a super-key.", "isCorrect": true}
+      ]
+    },
+    {
+      "id": "info125_eksamen_2025_q23",
+      "text": "Which type of integrity constraint ensures that a value in a column must belong to a predefined set of values?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "A domain constraint restricts an attribute to permitted values.",
+      "answers": [
+        {"id": "q23_a01", "text": "Referential integrity constraint", "isCorrect": false},
+        {"id": "q23_a02", "text": "Primary key constraint", "isCorrect": false},
+        {"id": "q23_a03", "text": "Functional dependency constraint", "isCorrect": false},
+        {"id": "q23_a04", "text": "Domain constraint", "isCorrect": true}
+      ]
+    },
+    {
+      "id": "info125_eksamen_2025_q24",
+      "text": "Which of the following best describes the impact of redundancy in a relational database?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Redundant data can become inconsistent when only some copies are updated, causing update anomalies.",
+      "answers": [
+        {"id": "q24_a01", "text": "It guarantees 100 % data integrity.", "isCorrect": false},
+        {"id": "q24_a02", "text": "It reduces storage space required.", "isCorrect": false},
+        {"id": "q24_a03", "text": "It improves query performance by storing duplicates.", "isCorrect": false},
+        {"id": "q24_a04", "text": "It increases the risk of update anomalies.", "isCorrect": true}
+      ]
+    },
+    {
+      "id": "info125_eksamen_2025_q25",
+      "text": "Which property of a database transaction guarantees that the database be in a consistent state after a failure?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The wording is ambiguous: atomicity prevents a failed transaction from leaving partial changes, while consistency means transactions preserve database constraints. Both are accepted.",
+      "answers": [
+        {"id": "q25_a01", "text": "Consistency", "isCorrect": true},
+        {"id": "q25_a02", "text": "Durability", "isCorrect": false},
+        {"id": "q25_a03", "text": "Atomicity", "isCorrect": true},
+        {"id": "q25_a04", "text": "Isolation", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info125_eksamen_2025_q26",
+      "text": "When mapping a one-to-one relationship to tables, which is a common strategy?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "A foreign key can be placed in one of the two tables, normally on the side with total participation; a uniqueness constraint enforces the one-to-one cardinality.",
+      "answers": [
+        {"id": "q26_a01", "text": "Duplicate the entire table for each instance of the relationship.", "isCorrect": false},
+        {"id": "q26_a02", "text": "Add one foreign key to one of the two tables and enforce uniqueness.", "isCorrect": true},
+        {"id": "q26_a03", "text": "Create a junction table containing both foreign keys in every case.", "isCorrect": false},
+        {"id": "q26_a04", "text": "Store unrelated entities in a single composite table.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info125_eksamen_2025_q27",
+      "text": "Which scenario would violate referential integrity?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Deleting a referenced parent row without cascading or otherwise handling its children leaves dangling foreign keys.",
+      "answers": [
+        {"id": "q27_a01", "text": "Inserting a tuple into the child table with a foreign key that matches a parent key.", "isCorrect": false},
+        {"id": "q27_a02", "text": "Deleting a parent tuple that has matching child tuples without cascade.", "isCorrect": true},
+        {"id": "q27_a03", "text": "Inserting a parent tuple before inserting its child tuple.", "isCorrect": false},
+        {"id": "q27_a04", "text": "Updating a non-key attribute in the parent table.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info125_eksamen_2025_q28",
+      "text": "The relational algebra operator π (projection):",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Projection selects specified attributes (columns) from a relation.",
+      "answers": [
+        {"id": "q28_a01", "text": "Removes duplicate rows from a relation.", "isCorrect": false},
+        {"id": "q28_a02", "text": "Returns only the specified columns from a relation.", "isCorrect": true},
+        {"id": "q28_a03", "text": "Combines two relations vertically.", "isCorrect": false},
+        {"id": "q28_a04", "text": "Filters tuples based on a predicate.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info125_eksamen_2025_q29",
+      "text": "Which constraint ensures that a particular attribute contains no duplicate values across all tuples of a relation?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "A key constraint requires key values to be unique across tuples.",
+      "answers": [
+        {"id": "q29_a01", "text": "Referential integrity constraint", "isCorrect": false},
+        {"id": "q29_a02", "text": "Check constraint", "isCorrect": false},
+        {"id": "q29_a03", "text": "Key constraint", "isCorrect": true},
+        {"id": "q29_a04", "text": "Domain constraint", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info125_eksamen_2025_q30",
+      "text": "Which of the following actions best illustrates physical data independence?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Changing physical organization, such as an index, should not require changes to queries or the logical schema.",
+      "answers": [
+        {"id": "q30_a01", "text": "Adding a new table to the database.", "isCorrect": false},
+        {"id": "q30_a02", "text": "Changing the name of a table column.", "isCorrect": false},
+        {"id": "q30_a03", "text": "Updating data values in a column.", "isCorrect": false},
+        {"id": "q30_a04", "text": "Reorganizing the index on a column without altering any queries.", "isCorrect": true}
+      ]
+    },
+    {
+      "id": "info125_eksamen_2025_q31",
+      "text": "Adapted from the image-based query question. Use Students(SID, Name, Programme, Semester) = {(1, Alice, CS, 4), (2, Bob, UX, 3), (3, Carol, CS, 3), (4, Dave, CS, 4)}.\n\nWhat set of names is returned by:\nSELECT Name FROM Students WHERE Programme = 'CS' AND Semester = 4;",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Both conditions must hold, so the result contains Alice and Dave.",
+      "answers": [
+        {"id": "q31_a01", "text": "{Bob}", "isCorrect": false},
+        {"id": "q31_a02", "text": "{Carol, Dave}", "isCorrect": false},
+        {"id": "q31_a03", "text": "{Alice, Carol}", "isCorrect": false},
+        {"id": "q31_a04", "text": "{Alice, Dave}", "isCorrect": true}
+      ]
+    },
+    {
+      "id": "info125_eksamen_2025_q32",
+      "text": "Adapted from the image-based query question. Use Enrolled(SID, CourseID, Grade) = {(1, 101, A), (1, 102, B), (2, 101, C), (3, 103, A), (4, 101, A)}.\n\nWhat set of tuples is returned by:\nSELECT SID, Grade FROM Enrolled WHERE Grade = 'A';",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The selection keeps the three rows whose Grade is A, and projection returns just SID and Grade.",
+      "answers": [
+        {"id": "q32_a01", "text": "{ (1,A), (1,B), (4,A) }", "isCorrect": false},
+        {"id": "q32_a02", "text": "{ (1,A), (3,A), (4,A) }", "isCorrect": true},
+        {"id": "q32_a03", "text": "{ (1,A), (2,A), (4,A) }", "isCorrect": false},
+        {"id": "q32_a04", "text": "{ (2,A), (3,A), (4,A) }", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info125_eksamen_2025_q33",
+      "text": "Adapted from the image-based query question. Use Students(SID, Name) = {(1, Alice), (2, Bob), (3, Carol), (4, Dave)}, Enrolled(SID, CourseID, Grade) = {(1, 101, A), (1, 102, B), (2, 101, C), (3, 103, A), (4, 101, A)}, and Courses(CourseID, Title) = {(101, Intro to CS), (102, Data Management), (103, Front-end)}.\n\nWhat set is returned by joining the three relations on their IDs, selecting rows with Grade = 'A', and projecting Name and Title?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The A-grade enrollments belong to Alice in Intro to CS, Carol in Front-end, and Dave in Intro to CS.",
+      "answers": [
+        {"id": "q33_a01", "text": "{ (Bob, Intro to CS), (Bob, Data Management) }", "isCorrect": false},
+        {"id": "q33_a02", "text": "{ (Alice, Intro to CS), (Bob, Intro to CS), (Carol, Intro to CS), (Dave, Intro to CS) }", "isCorrect": false},
+        {"id": "q33_a03", "text": "{ (Alice, Intro to CS), (Carol, Front-end), (Dave, Intro to CS) }", "isCorrect": true},
+        {"id": "q33_a04", "text": "{ (Alice, Intro to CS), (Bob, Intro to CS) }", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info125_eksamen_2025_q34",
+      "text": "Adapted from the image-based query question. Use Students(SID, Name, Programme, Semester) = {(1, Alice, CS, 4), (2, Bob, UX, 3), (3, Carol, CS, 3), (4, Dave, CS, 4)}, Enrolled(SID, CourseID) = {(1, 101), (1, 102), (2, 101), (3, 103), (4, 101)}, and Courses(CourseID, Title) = {(101, Intro to CS), (102, Data Management), (103, Front-end)}.\n\nJoin the relations on their IDs, select students in Programme = 'CS' and Semester = 4 who are enrolled in CourseID 101, and project Name and Title. What set is returned?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Alice and Dave meet the student conditions and are both enrolled in course 101, Intro to CS.",
+      "answers": [
+        {"id": "q34_a01", "text": "{ (Alice, Intro to CS), (Dave, Intro to CS) }", "isCorrect": true},
+        {"id": "q34_a02", "text": "(the empty set)", "isCorrect": false},
+        {"id": "q34_a03", "text": "{ (Alice, Intro to CS), (Carol, Front-end), (Dave, Intro to CS) }", "isCorrect": false},
+        {"id": "q34_a04", "text": "{ (Alice, Intro to CS), (Alice, Data Management), (Bob, Intro to CS), (Carol, Front-end), (Dave, Intro to CS) }", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info125_eksamen_2025_q35",
+      "text": "Given Students(SID, Name, Programme, Semester), which of the following is a functional dependency that holds in the Students relation?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "SID identifies a student, so it determines the student's name, programme, and semester.",
+      "answers": [
+        {"id": "q35_a01", "text": "{SID} → {Name, Programme, Semester}", "isCorrect": true},
+        {"id": "q35_a02", "text": "{Name} → {Programme, Semester}", "isCorrect": false},
+        {"id": "q35_a03", "text": "{Programme, Semester} → {Name}", "isCorrect": false},
+        {"id": "q35_a04", "text": "{Programme} → {Semester}", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info125_eksamen_2025_q36",
+      "text": "Given Enrolled(SID, CourseID, Grade), which of the following is a functional dependency that holds in the Enrolled relation?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The combination of SID and CourseID identifies one enrollment and therefore determines its Grade.",
+      "answers": [
+        {"id": "q36_a01", "text": "{SID, CourseID} → {Grade}", "isCorrect": true},
+        {"id": "q36_a02", "text": "{SID} → {Grade}", "isCorrect": false},
+        {"id": "q36_a03", "text": "{Grade} → {SID, CourseID}", "isCorrect": false},
+        {"id": "q36_a04", "text": "{CourseID} → {Grade}", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info125_eksamen_2025_q37",
+      "text": "For the relation Enrolled(SID, CourseID, Grade), assume (SID, CourseID) is the key. Which set is a super-key?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Any set containing a key is a super-key; adding Grade to the key preserves uniqueness.",
+      "answers": [
+        {"id": "q37_a01", "text": "{Grade, SID}", "isCorrect": false},
+        {"id": "q37_a02", "text": "The empty set", "isCorrect": false},
+        {"id": "q37_a03", "text": "{Grade, SID, CourseID}", "isCorrect": true},
+        {"id": "q37_a04", "text": "{Grade}", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info125_eksamen_2025_q38",
+      "text": "Use the sample schema Students with 4 tuples and Courses with 3 tuples. What is the cardinality of Students × Courses before and after Carol enrolls in Intro to CS (an addition to Enrolled)?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The Cartesian product has |Students| × |Courses| = 4 × 3 = 12 tuples. Adding an Enrolled tuple changes neither relation in that product.",
+      "answers": [
+        {"id": "q38_a01", "text": "12 before, 12 after", "isCorrect": true},
+        {"id": "q38_a02", "text": "12 before, 13 after", "isCorrect": false},
+        {"id": "q38_a03", "text": "7 before, 12 after", "isCorrect": false},
+        {"id": "q38_a04", "text": "12 before, 7 after", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info125_eksamen_2025_q39",
+      "text": "Which expression is logically equivalent to NOT (A OR B)?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "By De Morgan's law, NOT (A OR B) is equivalent to NOT A AND NOT B.",
+      "answers": [
+        {"id": "q39_a01", "text": "NOT A AND NOT B", "isCorrect": true},
+        {"id": "q39_a02", "text": "NOT A OR NOT B", "isCorrect": false},
+        {"id": "q39_a03", "text": "NOT (A AND B)", "isCorrect": false},
+        {"id": "q39_a04", "text": "NOT A AND B", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info125_eksamen_2025_q40",
+      "text": "Which of the alternatives describe the following WHERE clause:\n\nWHERE (Age > 18 AND Age < 25) OR (Age = 30 AND Status = 'Active')",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The WHERE clause is true either for ages strictly between 18 and 25, or for a person aged 30 whose status is Active.",
+      "answers": [
+        {"id": "q40_a01", "text": "The clause selects all people older than 18 or younger than 25 or 30 or has status “Active”.", "isCorrect": false},
+        {"id": "q40_a02", "text": "The clause selects people older than 18 and younger than 25, and also those that are exactly 30 years old with status \"Active\".", "isCorrect": true},
+        {"id": "q40_a03", "text": "The clause selects people between 18 and 25 or 30, and those with status “Active”.", "isCorrect": false},
+        {"id": "q40_a04", "text": "The clause selects all people that are younger than 18, or older than 25, except those that are exactly 30 with a status of 'Active'.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info125_eksamen_2025_q41",
+      "text": "Adapted from the sample-table question. Use Enrolled(SID, CourseID, Grade) = {(1, 101, A), (1, 102, B), (2, 101, F), (3, 103, A), (4, 101, A)}.\n\nConsider the query:\nSELECT * FROM Enrolled WHERE Grade <> 'F' OR CourseID = 102;\n\nWhich of the following tuples are not returned?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The row (2, 101, F) fails both parts of the OR condition. The source sample had grade C in this row, which made every listed tuple pass; the adapted sample uses F so the intended filtering skill has one unambiguous answer.",
+      "answers": [
+        {"id": "q41_a01", "text": "(1, 102, B)", "isCorrect": false},
+        {"id": "q41_a02", "text": "(1, 101, A)", "isCorrect": false},
+        {"id": "q41_a03", "text": "(2, 101, F)", "isCorrect": true},
+        {"id": "q41_a04", "text": "(3, 103, A)", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info125_eksamen_2025_q42",
+      "text": "Use Students(SID, Name) = {(1, Alice), (2, Bob), (3, Carol), (4, Dave)}, Enrolled(SID, CourseID, Grade) = {(1, 101, A), (1, 102, B), (2, 101, C), (3, 103, A), (4, 101, A)}, and Courses(CourseID, Title) = {(101, Intro to CS), (102, Data Management), (103, Front-end)}.\n\nConsider the query:\nSELECT s.Name, c.Title\nFROM Students s\nJOIN Enrolled e ON s.SID = e.SID\nJOIN Courses c ON e.CourseID = c.CourseID\nWHERE e.Grade = 'A';\n\nWhat describes the result?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The joins connect each A-grade enrollment to the student and course, and return their names and course titles.",
+      "answers": [
+        {"id": "q42_a01", "text": "Names of all students who are following the CS programme.", "isCorrect": false},
+        {"id": "q42_a02", "text": "All students and all courses, regardless of enrollment.", "isCorrect": false},
+        {"id": "q42_a03", "text": "Names of students who have received an A in any course, along with the titles of those courses.", "isCorrect": true},
+        {"id": "q42_a04", "text": "Only the students in the sample data who are in the fourth semester.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info125_eksamen_2025_q43",
+      "text": "Use Enrolled(SID, CourseID, Grade) = {(1, 101, A), (1, 102, B), (2, 101, C), (3, 103, A), (4, 101, A)}.\n\nConsider the query:\nSELECT SID FROM Enrolled WHERE CourseID = 101\nUNION\nSELECT SID FROM Enrolled WHERE Grade = 'A';\n\nWhat describes the result?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "UNION returns the distinct IDs that appear in either result set.",
+      "answers": [
+        {"id": "q43_a01", "text": "All distinct student IDs who are enrolled in course 101 and received an A.", "isCorrect": false},
+        {"id": "q43_a02", "text": "All student IDs from both sub queries (including duplicates).", "isCorrect": false},
+        {"id": "q43_a03", "text": "All distinct student IDs who are either enrolled in course 101 or received an A in any course.", "isCorrect": true},
+        {"id": "q43_a04", "text": "Only those student IDs that satisfy both predicates simultaneously.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info125_eksamen_2025_q44",
+      "text": "Adapted to use a valid aggregate query. Use Enrolled(SID, CourseID, Grade) = {(1, 101, A), (1, 102, B), (2, 101, C), (3, 103, A), (4, 101, A)}.\n\nConsider the query:\nSELECT Grade, COUNT(*) AS NumStudents\nFROM Enrolled\nWHERE CourseID = 101\nGROUP BY Grade;\n\nWhat describes the result?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "The query groups course 101's enrollment rows by grade and counts the rows in each grade group.",
+      "answers": [
+        {"id": "q44_a01", "text": "For each grade, the average numeric value of that grade and the number of students who received it.", "isCorrect": false},
+        {"id": "q44_a02", "text": "For each grade in course 101, the number of enrollments with that grade.", "isCorrect": true},
+        {"id": "q44_a03", "text": "The count of students and the average grade for the entire Enrolled relation.", "isCorrect": false},
+        {"id": "q44_a04", "text": "The overall average grade and total number of students in course 101.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info125_eksamen_2025_q45",
+      "text": "In a NoSQL system, “aggregates” are often the most important data structure. Which of the following best describes an aggregate?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "An aggregate is a collection of related data treated as one unit for storage and retrieval.",
+      "answers": [
+        {"id": "q45_a01", "text": "A collection of related data that is stored and retrieved together as one unit.", "isCorrect": true},
+        {"id": "q45_a02", "text": "The process of combining multiple database shards into a single logical view.", "isCorrect": false},
+        {"id": "q45_a03", "text": "A single data item that is accessed via a unique key.", "isCorrect": false},
+        {"id": "q45_a04", "text": "A special indexing mechanism that allows range queries on numeric fields.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info125_eksamen_2025_q46",
+      "text": "Which of the following best describes scaling up (also called vertical scaling) in a database system?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Vertical scaling increases the resources of one machine.",
+      "answers": [
+        {"id": "q46_a01", "text": "Adding more CPU, memory, or storage to a single machine to increase capacity.", "isCorrect": true},
+        {"id": "q46_a02", "text": "Replicating the database on several geographic locations for low latency access.", "isCorrect": false},
+        {"id": "q46_a03", "text": "Partitioning the data by hash and distributing the partitions across the same server.", "isCorrect": false},
+        {"id": "q46_a04", "text": "Adding more nodes to the cluster so that each node handles a smaller portion of data.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info125_eksamen_2025_q47",
+      "text": "Which of the following best describes scaling out (also called horizontal scaling) in a database system?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Horizontal scaling adds machines to distribute data and/or workload.",
+      "answers": [
+        {"id": "q47_a01", "text": "Upgrading the CPU clock speed of the primary server.", "isCorrect": false},
+        {"id": "q47_a02", "text": "Consolidating all data into a single shard for faster access.", "isCorrect": false},
+        {"id": "q47_a03", "text": "Adding additional servers to distribute the workload and data.", "isCorrect": true},
+        {"id": "q47_a04", "text": "Increasing the amount of RAM on the existing servers.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info125_eksamen_2025_q48",
+      "text": "What is the primary characteristic of a Key/Value NoSQL database?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "A key/value store retrieves a value using its unique key; the value is often treated as opaque by the store.",
+      "answers": [
+        {"id": "q48_a01", "text": "It stores data in tabular form with fixed schemas.", "isCorrect": false},
+        {"id": "q48_a02", "text": "It stores data as JSON documents with embedded metadata.", "isCorrect": false},
+        {"id": "q48_a03", "text": "It stores data as a graph of nodes and edges.", "isCorrect": false},
+        {"id": "q48_a04", "text": "It stores data as a simple association between a unique key and an opaque value.", "isCorrect": true}
+      ]
+    },
+    {
+      "id": "info125_eksamen_2025_q49",
+      "text": "In a Document database, documents are typically stored in what format?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Document databases store structured documents in formats such as JSON, BSON, or XML; document structures may vary.",
+      "answers": [
+        {"id": "q49_a01", "text": "As key/value pairs with a fixed schema.", "isCorrect": false},
+        {"id": "q49_a02", "text": "As flat files on disk without any indexing.", "isCorrect": false},
+        {"id": "q49_a03", "text": "As binary blobs.", "isCorrect": false},
+        {"id": "q49_a04", "text": "As JSON, BSON, or XML objects that may vary in structure.", "isCorrect": true}
+      ]
+    }
+  ]
+}

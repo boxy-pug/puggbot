@@ -1,0 +1,395 @@
+{
+  "id": "info100_ks_oving",
+  "title": "INFO100 – kortsvar-eksamen: sentrale begreper",
+  "categoryName": "INFO100",
+  "difficulty": "MEDIUM",
+  "tags": ["informasjonsvitenskap", "nettverk", "internett", "databaser", "sql", "personvern", "smidig utvikling", "eksamensøving"],
+  "questionCount": 30,
+  "plays": 0,
+  "topic": "INFO100 kortsvarsstoff",
+  "description": "Repetisjonsquiz med 30 spørsmål basert på temaene i kortsvar-eksamen.md: eksamensoppgavene fra 2021 og 2023 og de nye øvingsoppgavene. Spørsmålene er skrevet for denne quizen og tester grunnforståelse av begrepene, ikke detaljkunnskap (for eksempel kreves ikke konkrete IP-adresseområder, men den grunnleggende forskjellen på offentlig og privat IP). Dokumentet er egne notater med utkast til svar, så det finnes ingen offisiell fasit: svar og forklaringer er faglig vurdert mot kursstoffet. Distraktorene sikter mot vanlige forvekslinger, som å bytte om rollene til IP og TCP, primærnøkkel mot fremmednøkkel, eller opplevd nytte mot opplevd brukervennlighet.",
+  "questions": [
+    {
+      "id": "info100_ks_oving_q01",
+      "text": "Hva er en sentral forskjell mellom HTML og XML?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Både HTML og XML er markeringsspråk med nøstede tagger. I HTML er tagnavene forhåndsdefinerte (p, h1, title med mer) og bestemmer hvordan innholdet tolkes. I XML definerer du selv elementnavnene, slik at dataene blir beskrivende og tolkbare, og dokumentet må ha nøyaktig ett rotelement. Ingen av dem er programmeringsspråk — de beskriver struktur og innhold, ikke logikk og flytkontroll.",
+      "answers": [
+        {"id": "info100_ks_oving_q01_a01", "text": "XML kan bare brukes til å vise nettsider, mens HTML brukes til å utveksle data mellom systemer", "isCorrect": false},
+        {"id": "info100_ks_oving_q01_a02", "text": "HTML har forhåndsdefinerte tagnavn, mens man i XML selv kan definere egne elementnavn for dataene", "isCorrect": true},
+        {"id": "info100_ks_oving_q01_a03", "text": "HTML kan ha flere rotelementer, mens XML alltid må ha nøyaktig ett", "isCorrect": false},
+        {"id": "info100_ks_oving_q01_a04", "text": "XML er et programmeringsspråk med variabler og løkker, mens HTML bare beskriver utseende", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_ks_oving_q02",
+      "text": "Hvilket utsagn samsvarer best med verdiene i Agile-manifestet?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "De fire verdiene i manifestet: mennesker og samhandling framfor prosesser og verktøy; fungerende programvare framfor omfattende dokumentasjon; kundesamarbeid framfor kontraktsforhandlinger; å respondere på endringer framfor å følge en plan. De tre andre alternativene er de samme verdiene snudd på hodet — en klassisk eksamensfelle. «Framfor» betyr ikke at høyresiden er verdiløs, bare at venstresiden vektlegges mer.",
+      "answers": [
+        {"id": "info100_ks_oving_q02_a01", "text": "Å følge den opprinnelige planen er viktigere enn å respondere på endringer", "isCorrect": false},
+        {"id": "info100_ks_oving_q02_a02", "text": "Omfattende dokumentasjon er viktigere enn fungerende programvare og kundesamarbeid", "isCorrect": false},
+        {"id": "info100_ks_oving_q02_a03", "text": "Fungerende programvare er viktigere enn omfattende dokumentasjon", "isCorrect": true},
+        {"id": "info100_ks_oving_q02_a04", "text": "Prosessene og verktøyene er viktigere enn menneskene og samhandlingen", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_ks_oving_q03",
+      "text": "Hva er et typisk trekk ved fossefallsmetoden (waterfall) i programvareutvikling?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Fossefall gjennomfører fasene i fast rekkefølge: krav → design → implementering → testing → lansering. Det gir tydelig planlegging og passer når kravene er klare fra starten, men det blir kostbart å gå tilbake og endre tidligere arbeid. De tre andre alternativene beskriver smidige metoder: korte iterasjoner, tett kundeinvolvering og kontinuerlig justering av kravene.",
+      "answers": [
+        {"id": "info100_ks_oving_q03_a01", "text": "Fasene gjennomføres i fast rekkefølge, og det er kostbart å gå tilbake og endre tidligere arbeid", "isCorrect": true},
+        {"id": "info100_ks_oving_q03_a02", "text": "Korte iterasjoner og hyppige leveranser av fungerende programvare", "isCorrect": false},
+        {"id": "info100_ks_oving_q03_a03", "text": "Kunden er tett involvert og gir løpende tilbakemeldinger underveis i utviklingen", "isCorrect": false},
+        {"id": "info100_ks_oving_q03_a04", "text": "Kravene justeres kontinuerlig etter hvert som teamet lærer mer om produktet", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_ks_oving_q04",
+      "text": "Hva kjennetegner en tjener (server) i klient-tjener-modellen på nettet?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Tjener og klient er roller, ikke maskintyper. En tjener er et program som lytter etter innkommende forespørsler og svarer på dem, for eksempel med HTML, JSON og en statuskode som 404. En klient er programmet som starter forespørselen, typisk en nettleser eller app. Begge kan kjøre på hvilken som helst maskin, og oversettelse av domenenavn er DNS sin jobb.",
+      "answers": [
+        {"id": "info100_ks_oving_q04_a01", "text": "Den sender forespørsler til klienter og venter på at de returnerer innhold", "isCorrect": false},
+        {"id": "info100_ks_oving_q04_a02", "text": "Den lytter etter innkommende forespørsler og sender svar tilbake", "isCorrect": true},
+        {"id": "info100_ks_oving_q04_a03", "text": "Den er alltid en fysisk maskin i et datasenter, mens klienten alltid er et program", "isCorrect": false},
+        {"id": "info100_ks_oving_q04_a04", "text": "Den oversetter domenenavn til IP-adresser før trafikken sendes videre", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_ks_oving_q05",
+      "text": "Hva betyr det at SQL er et deklarativt spørrespråk?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Med en spørring som SELECT ... WHERE beskriver du resultatet du vil ha (hvilke tabeller, hvilke rader, hvilke kolonner), og databasehåndteringssystemet velger selv hvordan det beregner svaret. I imperativ programmering skriver du derimot stegene i rekkefølge. Deklarativt betyr ikke begrenset til lesing — INSERT, UPDATE og DELETE er også en del av SQL.",
+      "answers": [
+        {"id": "info100_ks_oving_q05_a01", "text": "Man skriver en prosedyre som angir nøyaktig hvilke steg databasesystemet skal utføre, og i hvilken rekkefølge", "isCorrect": false},
+        {"id": "info100_ks_oving_q05_a02", "text": "Spørringene kan bare brukes til å lese data, ikke til å legge til eller endre dem", "isCorrect": false},
+        {"id": "info100_ks_oving_q05_a03", "text": "Man beskriver hvilket resultat man vil ha, uten å angi steg for steg hvordan det skal beregnes", "isCorrect": true},
+        {"id": "info100_ks_oving_q05_a04", "text": "Samme resultat kan alltid nås på nøyaktig én måte, uansett hvordan spørringen er skrevet", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_ks_oving_q06",
+      "text": "I en Flight-tabell er Arrival_airport_code definert slik: FOREIGN KEY(Arrival_airport_code) REFERENCES Airport(Airport_code). Hva er Arrival_airport_code i Flight-tabellen?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "En fremmednøkkel i én tabell peker på primærnøkkelen i en annen tabell. Definisjonen her betyr at Flight bare kan registrere ankomstflyplasser som faktisk finnes i Airport. Primærnøkkelen i Flight er Flight_number, og en kandidatnøkkel er en kolonne som kunne vært primærnøkkel. En indeks er et hjelpemiddel for raskere søk, ikke en referanse mellom tabeller.",
+      "answers": [
+        {"id": "info100_ks_oving_q06_a01", "text": "En fremmednøkkel som peker på primærnøkkelen i Airport-tabellen", "isCorrect": true},
+        {"id": "info100_ks_oving_q06_a02", "text": "Primærnøkkelen i Flight-tabellen", "isCorrect": false},
+        {"id": "info100_ks_oving_q06_a03", "text": "En kandidatnøkkel som må være unik for hver rad i Flight", "isCorrect": false},
+        {"id": "info100_ks_oving_q06_a04", "text": "Et indeksfelt som bare finnes for å gjøre søk raskere", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_ks_oving_q07",
+      "text": "«Finn alle byer Norwegian flyger til.» City ligger i Airport-tabellen, Airline ligger i Flight-tabellen. Hvorfor trenger spørringen en JOIN?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Radene som skal settes sammen ligger i to ulike tabeller, så spørringen må knytte dem til hverandre: INNER JOIN Airport ON Airport_code = Arrival_airport_code kobler hver flygning til riktig flyplassrad. Deretter filtrerer WHERE på Airline = 'Norwegian', og SELECT henter ut City. Duplikater fjernes eventuelt med DISTINCT — det er en egen oppgave, ikke grunnen til JOIN.",
+      "answers": [
+        {"id": "info100_ks_oving_q07_a01", "text": "Fordi SQL krever at alle SELECT-spørringer inneholder minst én JOIN", "isCorrect": false},
+        {"id": "info100_ks_oving_q07_a02", "text": "Fordi radene som skal settes sammen ligger i to ulike tabeller, og den felles flyplasskoden er det som knytter dem sammen", "isCorrect": true},
+        {"id": "info100_ks_oving_q07_a03", "text": "Fordi JOIN fjerner duplikater i resultatet når flere flygninger går til samme by", "isCorrect": false},
+        {"id": "info100_ks_oving_q07_a04", "text": "Fordi JOIN sørger for at bare flygninger med Norwegian kommer med i resultatet", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_ks_oving_q08",
+      "text": "På Danmarksplass måles svevestøv, temperatur og trafikkmengde hver time. Målingene er organisert slik at de viser at svevestøvnivået er høyest i perioder med mye trafikk. Hva er dette organiserte mønsteret et eksempel på?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Data er registrerte observasjoner, som enkeltmålinger av svevestøv, temperatur og trafikk. Når målingene organiseres og settes i kontekst, slik at de viser et mønster, har vi informasjon. Kunnskap er slutningene vi trekker av informasjonen sammen med erfaring, for eksempel «når det er mye trafikk og lav temperatur, blir luftkvaliteten på Danmarksplass dårlig».",
+      "answers": [
+        {"id": "info100_ks_oving_q08_a01", "text": "Data", "isCorrect": false},
+        {"id": "info100_ks_oving_q08_a02", "text": "Kunnskap", "isCorrect": false},
+        {"id": "info100_ks_oving_q08_a03", "text": "Informasjon", "isCorrect": true},
+        {"id": "info100_ks_oving_q08_a04", "text": "Visdom", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_ks_oving_q09",
+      "text": "Du skriver domenet til en nettside i nettleseren. Hva er DNS sin oppgave i denne situasjonen?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "DNS er internettets navneoppslag: det oversetter domenenavnet til IP-adressen eller adressene tjeneren kan nås på, slik at klienten vet hvor den skal sende trafikken. Kryptering av forbindelsen håndteres av TLS i HTTPS, ruting av pakker av IP, og tildeling av adresser i hjemmenettverket av DHCP — tre oppgaver som lett forveksles med DNS.",
+      "answers": [
+        {"id": "info100_ks_oving_q09_a01", "text": "Å kryptere forbindelsen mellom klient og tjener før dataene sendes", "isCorrect": false},
+        {"id": "info100_ks_oving_q09_a02", "text": "Å slå opp domenenavnet og finne IP-adressen eller adressene tjeneren kan nås på", "isCorrect": true},
+        {"id": "info100_ks_oving_q09_a03", "text": "Å dele dataene opp i pakker og sørge for at de rutes til riktig ruter", "isCorrect": false},
+        {"id": "info100_ks_oving_q09_a04", "text": "Å tildele private IP-adresser til enhetene i hjemmenettverket ditt", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_ks_oving_q10",
+      "text": "Hva er fordelingen av arbeidet mellom IP og TCP når data sendes over internett?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "IP gjør jobben «best effort»: den adresserer hver pakke og får den rutet videre fra ruter til ruter, uten å love rekkefølge eller levering. TCP bygges oppå IP og ordner det IP ikke garanterer: pakkene nummereres, settes sammen i riktig rekkefølge hos mottaker, og de som gikk tapt sendes på nytt. Å bytte om rollene til IP og TCP er en klassisk forveksling.",
+      "answers": [
+        {"id": "info100_ks_oving_q10_a01", "text": "IP tar seg av adressering og ruting av pakkene, mens TCP håndterer rekkefølge, setting sammen av pakker og resending av tapte pakker", "isCorrect": true},
+        {"id": "info100_ks_oving_q10_a02", "text": "TCP tar seg av adressering og ruting av pakkene, mens IP håndterer rekkefølge og resending hos mottaker", "isCorrect": false},
+        {"id": "info100_ks_oving_q10_a03", "text": "IP krypterer innholdet i pakkene, mens TCP komprimerer dem før overføring", "isCorrect": false},
+        {"id": "info100_ks_oving_q10_a04", "text": "IP brukes til e-post og nettsider, mens TCP brukes til filoverføring og strømming", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_ks_oving_q11",
+      "text": "Når en fil overføres over internett, følger alle pakkene nøyaktig samme rute fra avsender til mottaker.",
+      "type": "TRUE_FALSE",
+      "difficulty": "MEDIUM",
+      "explanation": "Påstanden er usann. Med pakkesvitsjing deles dataene opp i pakker som rutes hver for seg, og rutingen skjer fra pakke til pakke. Pakkene kan derfor ta ulike veier gjennom nettverket og ankomme i vilkårlig rekkefølge. Det er TCP hos mottaker som setter dem sammen i riktig rekkefølge igjen.",
+      "answers": [
+        {"id": "info100_ks_oving_q11_a01", "text": "Sant", "isCorrect": false},
+        {"id": "info100_ks_oving_q11_a02", "text": "Usant", "isCorrect": true}
+      ]
+    },
+    {
+      "id": "info100_ks_oving_q12",
+      "text": "Hva er hovedforskjellen på en offentlig og en privat IP-adresse?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "En offentlig IP-adresse er unik på hele internett og kan nås utenfra; internettleverandøren gir typisk hjemmeruteren din én slik adresse. Private adresser er bare gyldige innenfor lokalnettet, og de samme adressene gjenbrukes i millioner av hjem — de kan ikke rutes på internett. Adressetype har ingenting med rollen (klient eller tjener) eller kryptering å gjøre; det er NAT i ruteren som binder de to verdenene sammen.",
+      "answers": [
+        {"id": "info100_ks_oving_q12_a01", "text": "En offentlig adresse er unik på internett og kan nås utenfra, mens en privat adresse bare er gyldig innenfor det lokale nettverket", "isCorrect": true},
+        {"id": "info100_ks_oving_q12_a02", "text": "En privat adresse er unik på internett, mens en offentlig adresse bare brukes i det lokale nettverket", "isCorrect": false},
+        {"id": "info100_ks_oving_q12_a03", "text": "Offentlige adresser brukes bare av tjenere, mens private adresser brukes bare av klienter", "isCorrect": false},
+        {"id": "info100_ks_oving_q12_a04", "text": "Private adresser sendes kryptert, mens offentlige adresser sendes i klartekst", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_ks_oving_q13",
+      "text": "Hva gjør NAT (Network Address Translation) i hjemmeruteren din?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Ruteren har én offentlig adresse utad og deler ut private adresser innad. Med NAT skrives adressene om slik at trafikk ut av hjemmet ser ut til å komme fra rutens offentlige IP, og ruteren holder oversikt over hvilken enhet innendørs som ventet på svar fra hvilken tjener. Dermed kan mange enheter dele én offentlig adresse. Navneoppslag er DNS sin oppgave, ikke ruteren sin.",
+      "answers": [
+        {"id": "info100_ks_oving_q13_a01", "text": "Den oversetter domenenavn til IP-adresser, slik at enhetene i hjemmet finner riktige tjenere", "isCorrect": false},
+        {"id": "info100_ks_oving_q13_a02", "text": "Den fordeler båndbredden likt mellom alle enhetene som er koblet til nettverket", "isCorrect": false},
+        {"id": "info100_ks_oving_q13_a03", "text": "Den lar flere enheter i hjemmenettverket dele én offentlig IP-adresse, ved at ruteren oversetter mellom privat og offentlig adresse", "isCorrect": true},
+        {"id": "info100_ks_oving_q13_a04", "text": "Den gir alle enhetene i hjemmet hver sin offentlige IP-adresse direkte fra internettleverandøren", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_ks_oving_q14",
+      "text": "Hvorfor ble IPv6 utviklet som supplement til IPv4?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "IPv4 bruker 32 bits per adresse, som gir rundt 4 milliarder kombinasjoner — ikke nok til å gi alle enheter på internett hver sin unike adresse. IPv6 bruker 128 bits og har dermed et enormt mye større adresseområde. NAT demper også IPv4-mangelen ved at mange enheter deler én offentlig adresse, men fjerner ikke selve begrensningen.",
+      "answers": [
+        {"id": "info100_ks_oving_q14_a01", "text": "IPv4 kan ikke brukes sammen med TCP, og IPv6 løste denne begrensningen", "isCorrect": false},
+        {"id": "info100_ks_oving_q14_a02", "text": "IPv4-adressene er 32 bits og gir bare rundt 4 milliarder mulige adresser, som ikke er nok til alle enheter på internett", "isCorrect": true},
+        {"id": "info100_ks_oving_q14_a03", "text": "IPv6-adressene er kortere og enklere å skrive og huske for mennesker", "isCorrect": false},
+        {"id": "info100_ks_oving_q14_a04", "text": "IPv4 fungerer bare på kablede nettverk, mens IPv6 også støtter trådløse nett", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_ks_oving_q15",
+      "text": "Hva kan tredjepartsinformasjonskapsler (tredjepartscookies) brukes til?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Informasjonskapsler er små data som lagres i nettleseren din. Førstepartscookies husker ting på ett nettsted, som at du er innlogget. Tredjepartscookies settes av en annen aktør, som en annonsør eller analysetjeneste, og kan gjenkjenne deg på mange nettsider — samme aktør følger deg på tvers av sider og kan bruke det til sporing og målrettet reklame. Cookies verken krypterer eller blokkerer noe.",
+      "answers": [
+        {"id": "info100_ks_oving_q15_a01", "text": "Å gjenkjenne en bruker på tvers av mange nettsider, for eksempel for sporing og målrettet reklame", "isCorrect": true},
+        {"id": "info100_ks_oving_q15_a02", "text": "Å lagre data permanent på tjeneren, slik at de overlever at nettleseren avinstalleres", "isCorrect": false},
+        {"id": "info100_ks_oving_q15_a03", "text": "Å kryptere påloggingsinformasjonen din på tvers av alle nettsidene du besøker", "isCorrect": false},
+        {"id": "info100_ks_oving_q15_a04", "text": "Å hindre nettsteder i å lagre noen form for data i nettleseren din", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_ks_oving_q16",
+      "text": "HTTPS krypterer forbindelsen mellom klient og tjener. Hvorfor er det likevel ikke nok til at innholdet du sender på en tjeneste er privat?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "HTTPS krypterer transporten med TLS, så ingen på veien kan lese trafikken. Men tjeneren i enden av forbindelsen ser alt i klartekst, og tjenesten kan lagre og bruke innholdet videre. E-post er et eksempel: leverandøren har som regel tilgang til innholdet ditt. Med ende-til-ende-kryptering har bare avsender og mottaker nøklene, ikke engang tjenesteleverandøren.",
+      "answers": [
+        {"id": "info100_ks_oving_q16_a01", "text": "Fordi nettstedet i enden av forbindelsen fortsatt kan se innholdet, mens ende-til-ende-kryptering bare gir avsender og mottaker tilgang", "isCorrect": true},
+        {"id": "info100_ks_oving_q16_a02", "text": "Fordi HTTPS bare krypterer overskriftene (headers) og ikke selve meldingsinnholdet", "isCorrect": false},
+        {"id": "info100_ks_oving_q16_a03", "text": "Fordi HTTPS-krypteringen bare virker på trådløse nettverk og offentlige Wi-Fi-er", "isCorrect": false},
+        {"id": "info100_ks_oving_q16_a04", "text": "Fordi HTTPS alltid sender en kopi av innholdet til internettleverandøren din", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_ks_oving_q17",
+      "text": "En oppmøteapp samler inn data om studenters oppmøte på forelesninger. Senere ønsker universitetet å bruke de samme dataene til markedsføring mot studentene. Hvilket prinsipp brytes først og fremst?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Formålsbegrensning (purpose limitation) betyr at opplysninger som er samlet inn til ett formål ikke skal brukes til helt nye formål uten nytt behandlingsgrunnlag — her gjenbrukes oppmøtedata plutselig til markedsføring. Dataminimering handler om å ikke samle inn mer enn nødvendig, og lagringsbegrensning om å slette data når formålet er unnagjort. Prinsippene henger sammen, men det er gjenbruk til et nytt formål som skjer her.",
+      "answers": [
+        {"id": "info100_ks_oving_q17_a01", "text": "Dataminimering (data minimization)", "isCorrect": false},
+        {"id": "info100_ks_oving_q17_a02", "text": "Formålsbegrensning (purpose limitation)", "isCorrect": true},
+        {"id": "info100_ks_oving_q17_a03", "text": "Lagringsbegrensning (storage limitation)", "isCorrect": false},
+        {"id": "info100_ks_oving_q17_a04", "text": "Rollebasert tilgangskontroll (least privilege)", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_ks_oving_q18",
+      "text": "Et resultatsystem skal hindre at karakterer endres av uvedkommende. Hvilket av de tre målene i CIA-triaden handler dette om?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Integritet handler om at dataene er korrekte og ikke kan endres av uvedkommende — nøyaktig det et karakterregister trenger. Konfidensialitet handler om hvem som kan lese dataene, og tilgjengelighet om at systemet virker når det trengs. Autentisering kan være et tiltak som bidrar til alle tre, men er ikke et av målene i triaden.",
+      "answers": [
+        {"id": "info100_ks_oving_q18_a01", "text": "Integritet (integrity)", "isCorrect": true},
+        {"id": "info100_ks_oving_q18_a02", "text": "Konfidensialitet (confidentiality)", "isCorrect": false},
+        {"id": "info100_ks_oving_q18_a03", "text": "Tilgjengelighet (availability)", "isCorrect": false},
+        {"id": "info100_ks_oving_q18_a04", "text": "Autentisering", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_ks_oving_q19",
+      "text": "At resultatsystemet er oppe og tilgjengelig når studentene trenger å se karakterene sine, er et eksempel på konfidensialitet (confidentiality).",
+      "type": "TRUE_FALSE",
+      "difficulty": "MEDIUM",
+      "explanation": "Påstanden er usann: at systemet er oppe og brukbart når det trengs, er tilgjengelighet (availability). Konfidensialitet handler om å begrense hvem som kan lese informasjonen. Triadens mål trekker ofte i ulike retninger i praksis — et system som er lett tilgjengelig fra mange steder, får også en større angrepsflate.",
+      "answers": [
+        {"id": "info100_ks_oving_q19_a01", "text": "Sant", "isCorrect": false},
+        {"id": "info100_ks_oving_q19_a02", "text": "Usant", "isCorrect": true}
+      ]
+    },
+    {
+      "id": "info100_ks_oving_q20",
+      "text": "Tabellen Påmelding har sammensatt primærnøkkel (StudentNr, EmneKode) og inneholder i tillegg StudentNavn og StudentEpost. Hvorfor bryter tabellen med 2. normalform?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "HARD",
+      "explanation": "2. normalform krever at attributter utenfor primærnøkkelen avhenger av hele den sammensatte nøkkelen. Her er nøkkelen (StudentNr, EmneKode), men StudentNavn og StudentEpost avhenger bare av StudentNr — en partiell funksjonell avhengighet. Løsningen er å dele tabellen i Student(StudentNr, navn, epost) og Påmelding(EmneKode, StudentNr), der StudentNr blir fremmednøkkel. Sammensatte primærnøkler er tillatt, og atomiske verdier er et krav i 1NF, ikke 2NF.",
+      "answers": [
+        {"id": "info100_ks_oving_q20_a01", "text": "StudentNavn og StudentEpost avhenger bare av en del av primærnøkkelen (StudentNr), ikke av hele nøkkelen", "isCorrect": true},
+        {"id": "info100_ks_oving_q20_a02", "text": "Tabellen mangler primærnøkkel, så ingen kolonner kan identifisere radene", "isCorrect": false},
+        {"id": "info100_ks_oving_q20_a03", "text": "StudentNavn og StudentEpost inneholder verdier som ikke er atomiske", "isCorrect": false},
+        {"id": "info100_ks_oving_q20_a04", "text": "2. normalform tillater ikke at primærnøkkelen består av flere kolonner", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_ks_oving_q21",
+      "text": "Et analogt lydsignal skal lagres digitalt. Hva er forskjellen på samplingsfrekvens (sample rate) og bitdybde?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Samplingsfrekvensen forteller hvor mange målinger som tas per sekund (CD-standard er 44 100 målinger), og den avgjør hvilke lydfrekvenser som kan fanges opp. Bitdybden forteller hvor mange biter hver enkelt måling lagres med, og avgjør hvor nøyaktig amplitudeverdien gjengis. Høyere samplingsfrekvens eller bitdybde gir bedre avbildning av lyden, men også mer data å lagre.",
+      "answers": [
+        {"id": "info100_ks_oving_q21_a01", "text": "Samplingsfrekvensen angir nøyaktigheten i hver måling, mens bitdybden angir antall målinger per sekund", "isCorrect": false},
+        {"id": "info100_ks_oving_q21_a02", "text": "Samplingsfrekvensen angir hvor ofte signalet måles per sekund, mens bitdybden angir hvor mange biter hver måling lagres med", "isCorrect": true},
+        {"id": "info100_ks_oving_q21_a03", "text": "Samplingsfrekvensen angir hvor langt opptaket blir, mens bitdybden angir hvor høyt lyden kan spilles av", "isCorrect": false},
+        {"id": "info100_ks_oving_q21_a04", "text": "Begge begrepene beskriver det samme, og bare navnet er ulikt", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_ks_oving_q22",
+      "text": "Hva kjennetegner think aloud-metoden i en brukertest?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Ved think aloud sier deltakerne høyt hva de tenker, leter etter og forventer mens de løser realistiske oppgaver. Dermed ser observatøren direkte hvor brukeren står fast, hva som forvirrer, og hvilke feil som oppstår — mens det skjer. De ti standardiserte utsagnene er SUS (et skjema etterpå), og vurdering mot ti designprinsipper er heuristisk evaluering. Begge er nyttige supplement, men noe annet enn think aloud.",
+      "answers": [
+        {"id": "info100_ks_oving_q22_a01", "text": "Deltakerne løser realistiske oppgaver og sier høyt hva de tenker underveis, slik at observatøren ser hvor de står fast og hva som forvirrer", "isCorrect": true},
+        {"id": "info100_ks_oving_q22_a02", "text": "Testlederen tenker høyt om designvalgene mens deltakerne lytter og tar notater", "isCorrect": false},
+        {"id": "info100_ks_oving_q22_a03", "text": "Deltakerne svarer på ti standardiserte utsagn om systemet etter at testen er ferdig", "isCorrect": false},
+        {"id": "info100_ks_oving_q22_a04", "text": "En ekspert går gjennom grensesnittet og vurderer det mot ti etablerte designprinsipper", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_ks_oving_q23",
+      "text": "Hva beskriver opplevd nytte (perceived usefulness) i Technology Acceptance Model?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "TAM forklarer teknologiaksept med to sentrale brukeroppfatninger: opplevd nytte (tror jeg at dette hjelper meg med å gjøre oppgavene mine bedre eller mer effektivt?) og opplevd brukervennlighet (tror jeg at dette er lett å bruke?). De to er forskjellige — et verktøy kan oppleves enkelt å bruke, men likevel ubrukelig for jobben. Hvor mange som faktisk tar teknologen i bruk, er noe modellen prøver å forklare, ikke en del av den.",
+      "answers": [
+        {"id": "info100_ks_oving_q23_a01", "text": "Hvor enkelt brukeren tror teknologen er å ta i bruk og lære seg", "isCorrect": false},
+        {"id": "info100_ks_oving_q23_a02", "text": "Hvor mange som faktisk tar teknologen i bruk i organisasjonen", "isCorrect": false},
+        {"id": "info100_ks_oving_q23_a03", "text": "I hvilken grad brukeren tror teknologen hjelper dem med å utføre oppgavene sine bedre eller mer effektivt", "isCorrect": true},
+        {"id": "info100_ks_oving_q23_a04", "text": "Hvor nyttig fageksperter vurderer teknologien til å være for brukerne", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_ks_oving_q24",
+      "text": "En organisasjon bruker generativ KI til å oppsummere jobbsøknader og foreslå hvem som bør innkalles til intervju. Hvilken risiko er viktigst å være klar over?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Generative modeller lærer mønstre fra treningsdata. Hvis dataene bærer med seg skjevheter — for eksempel hvem som historisk har blitt innkalt — kan modellen gjengi og forsterke dem, og anbefalingene kan bli vanskelige å begrunne. Derfor trengs menneskelig kontroll og ansvar for beslutningene (human-in-the-loop). KI behandler naturlig språk utmerket; problemet er skjevhet og manglende forklarbarhet, ikke lesingen av søknadene, og mer data fjerner ikke nødvendigvis skjevheten.",
+      "answers": [
+        {"id": "info100_ks_oving_q24_a01", "text": "Generativ KI kan ikke lese naturlig språk, så søknadene må struktureres som skjemaer først", "isCorrect": false},
+        {"id": "info100_ks_oving_q24_a02", "text": "Modellen garanterer rettferdige anbefalinger, så den eneste risikoen er at den jobber tregere enn mennesker", "isCorrect": false},
+        {"id": "info100_ks_oving_q24_a03", "text": "Modellen kan gjengi og forsterke skjevheter i treningsdataene, og uten menneskelig kontroll blir beslutningene vanskelige å begrunne og ta ansvar for", "isCorrect": true},
+        {"id": "info100_ks_oving_q24_a04", "text": "Modellen blir nøyaktigere jo flere søknader den vurderer, så risikoen forsvinner etter hvert", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_ks_oving_q25",
+      "text": "En organisasjon skal kartlegge forbindelser mellom personer og organisasjoner og søke mønstre på tvers av mange relasjoner. Hvilken databasemodell passer best?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Grafdatabaser lagrer enheter som noder og forbindelser som kanter, og er bygget for å traversere mange relasjoner raskt — akkurat det som trengs for å kartlegge forbindelser mellom mennesker og organisasjoner. Relasjonsdatabaser passer til strukturerte tabeller med faste felt og koblinger via fremmednøkler, mens objektorienterte databaser passer når dataene allerede er organisert som objekter med direkte referanser.",
+      "answers": [
+        {"id": "info100_ks_oving_q25_a01", "text": "Relasjonsdatabase, med data i tabeller med faste felt koblet via fremmednøkler", "isCorrect": false},
+        {"id": "info100_ks_oving_q25_a02", "text": "Grafdatabase, med enheter som noder og forbindelser som kanter", "isCorrect": true},
+        {"id": "info100_ks_oving_q25_a03", "text": "Objektorientert database, med data lagret som objekter med direkte referanser", "isCorrect": false},
+        {"id": "info100_ks_oving_q25_a04", "text": "Hierarkisk database, med data organisert i et fast tre fra toppnoden og ned", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_ks_oving_q26",
+      "text": "Hva er kjernen i Claude Shannons informasjonsteori?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Shannon behandlet kommunikasjon som et overføringsproblem: meldinger representeres som biter, usikkerheten i meldingene er målbar, kanalen har støy, og redundans i koden gjør at mottaker kan oppdage og rette feil. Teorien ble et fundament for komprimering, feilretting, lagring og effektiv dataoverføring. OSI-modellen og databasespråk hører til andre og senere kapitler i fagets historie.",
+      "answers": [
+        {"id": "info100_ks_oving_q26_a01", "text": "Å måle informasjon i biter og studere hvordan meldinger kan kodes og overføres effektivt og pålitelig, også gjennom kanaler med støy", "isCorrect": true},
+        {"id": "info100_ks_oving_q26_a02", "text": "Å bygge det første datanettverket mellom universitetene i USA", "isCorrect": false},
+        {"id": "info100_ks_oving_q26_a03", "text": "Å definere de sju lagene i OSI-modellen for nettverkskommunikasjon", "isCorrect": false},
+        {"id": "info100_ks_oving_q26_a04", "text": "Å utvikle det første spørrespråket for relasjonsdatabaser", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_ks_oving_q27",
+      "text": "Hver hullposisjon i et hullkort kunne representere én bit med informasjon: hull eller ikke hull.",
+      "type": "TRUE_FALSE",
+      "difficulty": "MEDIUM",
+      "explanation": "Påstanden er sann. Hver hullposisjon hadde to mulige tilstander — hull eller ikke hull — og der det var hull ble en elektrisk krets sluttet. Én posisjon bar altså én bit, og kortene kunne bære både data og instruksjoner. Senere erstattet transistorer vakumrørene (mindre og mer pålitelige), og integrerte kretser samlet mange transistorer på én brikke.",
+      "answers": [
+        {"id": "info100_ks_oving_q27_a01", "text": "Sant", "isCorrect": true},
+        {"id": "info100_ks_oving_q27_a02", "text": "Usant", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_ks_oving_q28",
+      "text": "Hvilken rekkefølge beskriver best stegene i fetch-execute-syklusen?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Kontrollenheten styrer syklusen, som gjentas for hver instruksjon: hent instruksjonen fra minnet, tolk den, hent eventuelle data, la ALU utføre operasjonen (regning eller logisk sammenligning), og lagre resultatet i et register eller i minnet. Alternativene bruker de samme stegene, men i rekkefølger som ikke gir mening.",
+      "answers": [
+        {"id": "info100_ks_oving_q28_a01", "text": "Utfør operasjon → hent instruksjon → tolk instruksjon → hent data → lagre resultat", "isCorrect": false},
+        {"id": "info100_ks_oving_q28_a02", "text": "Hent instruksjon → tolk instruksjon → hent data → utfør operasjon → lagre resultat", "isCorrect": true},
+        {"id": "info100_ks_oving_q28_a03", "text": "Lagre resultat → tolk instruksjon → hent instruksjon → hent data → utfør operasjon", "isCorrect": false},
+        {"id": "info100_ks_oving_q28_a04", "text": "Hent data → tolk data → hent instruksjon → utfør operasjon → lagre resultat", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_ks_oving_q29",
+      "text": "RAM er der programmene som kjører og dataene de bruker aktivt holdes, og innholdet i RAM forsvinner når strømmen kobles fra.",
+      "type": "TRUE_FALSE",
+      "difficulty": "EASY",
+      "explanation": "Påstanden er sann. RAM er prosessorens arbeidsminne: programmene som kjører og dataene de jobber med ligger der, og CPU henter og lagrer informasjon hele tiden. Innholdet er flyktig og forsvinner uten strøm. Varig lagring av filer og programmer skjer på SSD eller harddisk — det er dit dataene lastes inn fra når programmene starter.",
+      "answers": [
+        {"id": "info100_ks_oving_q29_a01", "text": "Sant", "isCorrect": true},
+        {"id": "info100_ks_oving_q29_a02", "text": "Usant", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_ks_oving_q30",
+      "text": "Hvorfor kan det være nyttig å dele nettverkskommunikasjon inn i lag, som i OSI-modellen?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Lagdeling er dele og hersk: hvert lag har en avgrenset oppgave (fysisk overføring, adressering og ruting, transport, applikasjon) og et definert grensesnitt mot nabolagene. Da kan hvert lag byttes ut og feilsøkes hver for seg, og utviklere slipper å tenke på alle detaljer samtidig. Internettet følger TCP/IP-stakken og kopierer ikke alle de sju lagene, men idéen er den samme.",
+      "answers": [
+        {"id": "info100_ks_oving_q30_a01", "text": "Hvert lag får en avgrenset oppgave og et definert grensesnitt mot nabolagene, slik at kommunikasjon blir enklere å forstå, standardisere og feilsøke", "isCorrect": true},
+        {"id": "info100_ks_oving_q30_a02", "text": "Hvert lag sender dataene parallelt, slik at overføringen blir raskere jo flere lag man bruker", "isCorrect": false},
+        {"id": "info100_ks_oving_q30_a03", "text": "Internett fungerer bare fordi alle nett kjører alle de sju lagene i OSI-modellen", "isCorrect": false},
+        {"id": "info100_ks_oving_q30_a04", "text": "Lagene sørger for at dataene ikke trenger å deles opp i pakker underveis", "isCorrect": false}
+      ]
+    }
+  ]
+}
