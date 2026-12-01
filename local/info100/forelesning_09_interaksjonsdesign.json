@@ -1,0 +1,806 @@
+{
+  "id": "inf0100_forelesning_9_interaksjonsdesign",
+  "title": "INFO100 – Forelesning 9: interaksjonsdesign",
+  "categoryName": "INFO100",
+  "difficulty": "MEDIUM",
+  "tags": [
+    "INFO100",
+    "interaksjonsdesign",
+    "HCI",
+    "UX",
+    "UI",
+    "brukbarhet",
+    "brukerinvolvering",
+    "Nielsen",
+    "SUS"
+  ],
+  "questionCount": 27,
+  "plays": 0,
+  "topic": "Interaksjonsdesign, HCI, brukbarhet, UX og evaluering",
+  "description": "27 spørsmål om fagbegreper og anvendelse fra forelesning 9. Forelesningsslidene er hovedkilde; svar og forklaringer er formulert ut fra fagstoffet, og Nielsen-navnet brukes om heuristikkene som gjennomgås. Øvingsmateriale, ikke en offisiell fasit.",
+  "questions": [
+    {
+      "id": "inf0100_f09_q01",
+      "text": "Hva undersøker HCI (Human-Computer Interaction) først og fremst?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "HCI studerer samspillet mellom mennesker og datamaskiner, med vekt på design, bruk og evaluering av interaktive systemer. Målet er blant annet å forstå hvordan teknologi kan støtte brukernes oppgaver.",
+      "answers": [
+        {
+          "id": "inf0100_f09_q01_a01",
+          "text": "Hvordan mennesker samhandler med teknologi, og hvordan interaktive systemer kan utformes og vurderes.",
+          "isCorrect": true
+        },
+        {
+          "id": "inf0100_f09_q01_a02",
+          "text": "Hvordan datamaskiner utfører beregninger, uavhengig av hvem som bruker dem.",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q01_a03",
+          "text": "Hvordan organisasjoner lagrer og behandler data i databaser.",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q01_a04",
+          "text": "Hvordan grafiske elementer kan gjøres visuelt attraktive uten å undersøke bruken.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "inf0100_f09_q02",
+      "text": "Hvorfor beskrives HCI som et tverrfaglig fagfelt?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "For å forstå og utforme samspill mellom mennesker og teknologi trengs flere perspektiver. HCI trekker blant annet på informatikk, psykologi, design og samfunnsvitenskap.",
+      "answers": [
+        {
+          "id": "inf0100_f09_q02_a01",
+          "text": "Fordi det kombinerer perspektiver fra blant annet informatikk, psykologi, design og samfunnsvitenskap.",
+          "isCorrect": true
+        },
+        {
+          "id": "inf0100_f09_q02_a02",
+          "text": "Fordi det bare handler om grensesnitt, men bruker flere programmeringsspråk.",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q02_a03",
+          "text": "Fordi det erstatter teknologisk kunnskap med brukerundersøkelser.",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q02_a04",
+          "text": "Fordi det undersøker kommunikasjon mellom mennesker, ikke menneskers bruk av datamaskiner.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "inf0100_f09_q03",
+      "text": "En student trykker «Lever oppgave». Tjenesten viser deretter «Innleveringen er mottatt». Hvilken del av informasjonsflyten i HCI beskriver meldingen best?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Tilbakemelding forteller brukeren hva som skjedde etter en handling. Meldingen bekrefter at systemet har mottatt innleveringen; den gjør systemets respons forståelig for brukeren.",
+      "answers": [
+        {
+          "id": "inf0100_f09_q03_a01",
+          "text": "Tilbakemelding (feedback)",
+          "isCorrect": true
+        },
+        {
+          "id": "inf0100_f09_q03_a02",
+          "text": "Inndata (input)",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q03_a03",
+          "text": "Tilpasning (fit)",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q03_a04",
+          "text": "Brukerens mål",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "inf0100_f09_q04",
+      "text": "Hva betyr «fit» i sammenheng med HCI?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "God HCI oppstår når bruker, oppgave og system passer godt sammen. Et system kan være teknisk velfungerende, men likevel passe dårlig hvis det ikke støtter brukernes faktiske mål eller arbeidsmåter.",
+      "answers": [
+        {
+          "id": "inf0100_f09_q04_a01",
+          "text": "At brukerens behov, oppgaven som skal løses og systemets utforming passer sammen.",
+          "isCorrect": true
+        },
+        {
+          "id": "inf0100_f09_q04_a02",
+          "text": "At brukergrensesnittet har samme visuelle stil som organisasjonens logo.",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q04_a03",
+          "text": "At systemet kan gjennomføre oppgaven raskt, uavhengig av om resultatet er riktig.",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q04_a04",
+          "text": "At alle brukere utfører oppgaven på nøyaktig samme måte.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "inf0100_f09_q05",
+      "text": "En student finner riktig eksamensdato i Studentweb, men må navigere gjennom mange unødvendige sider. Hvilken vurdering skiller best mellom effektivitet og ressurseffektivitet?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Effektivitet (effectiveness) handler om hvorvidt brukeren oppnår ønsket resultat. Ressurseffektivitet (efficiency) handler om hvor raskt og enkelt det skjer. Studenten lykkes med målet, men måten det skjer på er lite ressurseffektiv.",
+      "answers": [
+        {
+          "id": "inf0100_f09_q05_a01",
+          "text": "Målet er nådd, så effektiviteten er god; mange unødvendige steg tyder på lav ressurseffektivitet.",
+          "isCorrect": true
+        },
+        {
+          "id": "inf0100_f09_q05_a02",
+          "text": "Målet er nådd, så både effektivitet og ressurseffektivitet må være gode.",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q05_a03",
+          "text": "Mange steg viser lav effektivitet, men sier ingenting om ressurseffektivitet.",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q05_a04",
+          "text": "Situasjonen handler om nytteverdi, fordi det å finne en dato er en systemfunksjon.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "inf0100_f09_q06",
+      "text": "Hvilket designvalg støtter brukbarhetsmålet sikkerhet (safety) best?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Sikkerhet som brukbarhetsmål handler om å forebygge og håndtere brukerfeil. En bekreftelse før sletting gjør en alvorlig handling mindre utsatt for utilsiktede feil.",
+      "answers": [
+        {
+          "id": "inf0100_f09_q06_a01",
+          "text": "Systemet ber brukeren bekrefte før en viktig fil slettes.",
+          "isCorrect": true
+        },
+        {
+          "id": "inf0100_f09_q06_a02",
+          "text": "Systemet tilbyr alle funksjonene målgruppen trenger.",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q06_a03",
+          "text": "En ny bruker lærer hovedoppgavene uten å lese en veiledning.",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q06_a04",
+          "text": "En tidligere bruker husker hvordan løsningen brukes etter en pause.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "inf0100_f09_q07",
+      "text": "En kalenderapp gjør det enkelt å opprette avtaler, men lar ikke brukerne dele dem med andre, selv om deling er nødvendig for målgruppen. Hvilket brukbarhetsmål er særlig svakt?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Nytteverdi (utility) handler om hvorvidt systemet tilbyr funksjonene brukerne faktisk trenger. En app kan være enkel å bruke, men likevel ha lav nytteverdi hvis en nødvendig funksjon mangler.",
+      "answers": [
+        {
+          "id": "inf0100_f09_q07_a01",
+          "text": "Nytteverdi (utility)",
+          "isCorrect": true
+        },
+        {
+          "id": "inf0100_f09_q07_a02",
+          "text": "Lærbarhet (learnability)",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q07_a03",
+          "text": "Ressurseffektivitet (efficiency)",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q07_a04",
+          "text": "Memorabilitet (memorability)",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "inf0100_f09_q08",
+      "text": "En student bruker et system én gang i semesteret og finner raskt fram igjen etter flere måneder uten å måtte lære alt på nytt. Hvilket brukbarhetsmål viser dette tydeligst?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Memorabilitet handler om hvor lett det er å huske hvordan et system brukes etter at man ikke har brukt det på en stund. Lærbarhet handler i stedet om hvor lett det er å lære systemet første gang.",
+      "answers": [
+        {
+          "id": "inf0100_f09_q08_a01",
+          "text": "Memorabilitet (memorability)",
+          "isCorrect": true
+        },
+        {
+          "id": "inf0100_f09_q08_a02",
+          "text": "Lærbarhet (learnability)",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q08_a03",
+          "text": "Effektivitet (effectiveness)",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q08_a04",
+          "text": "Sikkerhet (safety)",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "inf0100_f09_q09",
+      "text": "Hvorfor kan to personer oppleve det samme nettstedet forskjellig?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Brukeropplevelse (UX) er subjektiv og påvirkes blant annet av brukerens erfaring, situasjon og kontekst. Derfor kan samme løsning oppleves som enkel for én person og forvirrende for en annen.",
+      "answers": [
+        {
+          "id": "inf0100_f09_q09_a01",
+          "text": "UX påvirkes av personens erfaring, behov og situasjon, så opplevelsen er ikke lik for alle.",
+          "isCorrect": true
+        },
+        {
+          "id": "inf0100_f09_q09_a02",
+          "text": "UX er en fast egenskap ved fargene i grensesnittet.",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q09_a03",
+          "text": "Brukere vurderer alltid UX likt dersom de får se de samme funksjonene.",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q09_a04",
+          "text": "UX beskriver bare hvor raskt systemet svarer teknisk.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "inf0100_f09_q10",
+      "text": "Hvilket utsagn skiller best mellom UI og UX?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "UI (user interface) viser til grensesnittet brukeren møter, som knapper, menyer og visuell presentasjon. UX (user experience) er den bredere, subjektive opplevelsen av å bruke produktet, inkludert hvordan det fungerer i brukerens situasjon.",
+      "answers": [
+        {
+          "id": "inf0100_f09_q10_a01",
+          "text": "UI er grensesnittet brukeren møter; UX er den bredere opplevelsen av å bruke produktet.",
+          "isCorrect": true
+        },
+        {
+          "id": "inf0100_f09_q10_a02",
+          "text": "UI er brukerens følelser, mens UX er knappene og menyene på skjermen.",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q10_a03",
+          "text": "UI handler om teknisk ytelse, mens UX bare handler om visuell utforming.",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q10_a04",
+          "text": "UI og UX betyr det samme og kan brukes om hverandre i alle sammenhenger.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "inf0100_f09_q11",
+      "text": "Et designteam intervjuer studenter for å forstå studiehverdagen, men studentene er ikke med på å ta designbeslutninger. Hvilken tilnærming beskriver dette best?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "I brukerorientert design studerer designerne brukerne, men brukerne deltar ikke aktivt i selve designarbeidet. Brukersentrert design involverer brukerne gjennom prosessen, mens deltakende design gir dem en aktiv rolle i designbeslutninger.",
+      "answers": [
+        {
+          "id": "inf0100_f09_q11_a01",
+          "text": "Brukerorientert design",
+          "isCorrect": true
+        },
+        {
+          "id": "inf0100_f09_q11_a02",
+          "text": "Deltakende design",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q11_a03",
+          "text": "Brukersentrert design med aktiv medbestemmelse",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q11_a04",
+          "text": "Heuristisk evaluering",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "inf0100_f09_q12",
+      "text": "Hvilket arbeidsforløp er mest typisk for brukersentrert design?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Brukersentrert design tar utgangspunkt i brukernes behov og mål, bygger på kunnskap om brukerne og oppgavene deres, og forbedrer designet gjennom testing og tilbakemeldinger fra brukerne.",
+      "answers": [
+        {
+          "id": "inf0100_f09_q12_a01",
+          "text": "Undersøke brukernes behov, utforme en løsning, teste den med brukere og forbedre den ut fra funnene.",
+          "isCorrect": true
+        },
+        {
+          "id": "inf0100_f09_q12_a02",
+          "text": "Bestemme funksjonene internt, lansere løsningen og spørre brukerne først når den ikke fungerer.",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q12_a03",
+          "text": "La brukerne prøve løsningen én gang, men beholde designet uendret uansett tilbakemelding.",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q12_a04",
+          "text": "La eksperter velge målgruppen etter at grensesnittet er ferdig utviklet.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "inf0100_f09_q13",
+      "text": "Hva kjennetegner deltakende design sammenlignet med å bare studere brukerne?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "I deltakende design samarbeider designere og brukere, og brukerne deltar aktivt i designbeslutningene. Det går lenger enn å observere eller intervjue brukere for å lære om behovene deres.",
+      "answers": [
+        {
+          "id": "inf0100_f09_q13_a01",
+          "text": "Brukerne samarbeider med designerne og deltar aktivt i designbeslutninger.",
+          "isCorrect": true
+        },
+        {
+          "id": "inf0100_f09_q13_a02",
+          "text": "Designerteamet observerer brukerne, men holder alle beslutninger for seg selv.",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q13_a03",
+          "text": "Brukerne vurderer bare det ferdige systemets tekniske ytelse.",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q13_a04",
+          "text": "Brukerne bestemmer kravene én gang, men involveres ikke i videre arbeid.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "inf0100_f09_q14",
+      "text": "Hvorfor er brukerinvolvering nyttig når et universitet utvikler et nytt administrativt system?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Brukerne kjenner egne arbeidsoppgaver og kan avdekke behov eller hindringer utviklerne ikke hadde forutsett. Innsikten gir et bedre beslutningsgrunnlag og kan gjøre løsningen mer tilpasset faktisk bruk.",
+      "answers": [
+        {
+          "id": "inf0100_f09_q14_a01",
+          "text": "Den kan avdekke behov og arbeidsmåter utviklerne ellers ikke ville oppdaget.",
+          "isCorrect": true
+        },
+        {
+          "id": "inf0100_f09_q14_a02",
+          "text": "Den sørger for at alle brukere ønsker de samme funksjonene.",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q14_a03",
+          "text": "Den gjør evaluering unødvendig fordi brukernes behov da er kjent.",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q14_a04",
+          "text": "Den garanterer at det nye systemet ikke får negative konsekvenser.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "inf0100_f09_q15",
+      "text": "Et team vil undersøke om studenter klarer å melde seg opp til et emne i en ny tjeneste. Hvilken evalueringsmetode gir direkte innsikt i hvordan oppgaven fungerer i praksis?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Ved brukertesting lar man relevante brukere utføre representative oppgaver. Teamet kan observere om oppgaven fullføres, hvor lang tid den tar og hvilke feil som oppstår.",
+      "answers": [
+        {
+          "id": "inf0100_f09_q15_a01",
+          "text": "La representative studenter utføre oppgaven mens teamet observerer og registrerer resultatene.",
+          "isCorrect": true
+        },
+        {
+          "id": "inf0100_f09_q15_a02",
+          "text": "La utviklerne diskutere om arbeidsflyten virker logisk for dem.",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q15_a03",
+          "text": "Sende ut et spørreskjema om systemets farger før noen har brukt det.",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q15_a04",
+          "text": "Kontrollere om tjenesten fungerer på flere skjermstørrelser, uten å teste oppgaven.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "inf0100_f09_q16",
+      "text": "I en brukertest skal teamet samle empiriske mål på brukbarhet. Hvilken kombinasjon er mest relevant?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Empirisk evaluering undersøker hvordan systemet fungerer i praksis. Relevante mål kan være hvor mange som fullfører oppgaven, tidsbruk, antall feil og brukernes vurdering av løsningen.",
+      "answers": [
+        {
+          "id": "inf0100_f09_q16_a01",
+          "text": "Oppgavefullføring, tidsbruk, feil og brukernes vurderinger.",
+          "isCorrect": true
+        },
+        {
+          "id": "inf0100_f09_q16_a02",
+          "text": "Antall skjermer, antall utviklere og størrelsen på programfilen.",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q16_a03",
+          "text": "Bare designernes vurdering av om grensesnittet ser ryddig ut.",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q16_a04",
+          "text": "Hvor mange funksjoner systemet har, uten å undersøke om brukerne får brukt dem.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "inf0100_f09_q17",
+      "text": "Hva er en iterativ designprosess?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Iterativt design forbedrer løsningen gjennom gjentatte runder: utforme, teste på brukere, analysere resultatene, gjøre endringer og teste på nytt. Evaluering brukes dermed aktivt til å forme neste versjon.",
+      "answers": [
+        {
+          "id": "inf0100_f09_q17_a01",
+          "text": "En gjentatt syklus med design, brukertesting, analyse og forbedring.",
+          "isCorrect": true
+        },
+        {
+          "id": "inf0100_f09_q17_a02",
+          "text": "En prosess der alle designvalg låses før brukere får se løsningen.",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q17_a03",
+          "text": "En metode som bare måler hvor raskt programvaren kjører.",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q17_a04",
+          "text": "En måte å involvere brukere på først etter at produktet er ferdig.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "inf0100_f09_q18",
+      "text": "Hva gjør en evaluator i en heuristisk evaluering?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "I en heuristisk evaluering vurderer en evaluator grensesnittet opp mot etablerte prinsipper for godt design, som Nielsens heuristikker. Hensikten er å finne mulige brukbarhetsproblemer; metoden krever ikke at faktiske brukere deltar.",
+      "answers": [
+        {
+          "id": "inf0100_f09_q18_a01",
+          "text": "Vurderer grensesnittet mot etablerte designprinsipper for å finne brukbarhetsproblemer.",
+          "isCorrect": true
+        },
+        {
+          "id": "inf0100_f09_q18_a02",
+          "text": "Måler bare teknisk responstid mens målgruppen utfører en oppgave.",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q18_a03",
+          "text": "Ber brukerne rangere opplevelsen på en standardisert skala med ti spørsmål.",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q18_a04",
+          "text": "Sammenligner kildekoden med en kravspesifikasjon uten å vurdere grensesnittet.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "inf0100_f09_q19",
+      "text": "En evaluator tester en filopplasting opp mot Nielsens heuristikk om synlig systemstatus. Hvilken endring støtter denne heuristikken best?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Synlig systemstatus innebærer at systemet holder brukeren informert om hva som skjer. En fremdriftsindikator og en bekreftelse når opplastingen er ferdig viser status underveis og resultatet av handlingen.",
+      "answers": [
+        {
+          "id": "inf0100_f09_q19_a01",
+          "text": "Vise fremdrift mens filen lastes opp, og bekrefte når opplastingen er fullført.",
+          "isCorrect": true
+        },
+        {
+          "id": "inf0100_f09_q19_a02",
+          "text": "Bruke samme plassering for opplastingsknappen på alle sider.",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q19_a03",
+          "text": "Be brukeren huske filtypen som støttes uten å vise informasjonen på siden.",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q19_a04",
+          "text": "Legge til en hjelpeside som forklarer hvordan kontoen opprettes.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "inf0100_f09_q20",
+      "text": "En tjeneste bruker ulike symboler og plasseringer for samme «Tilbake»-funksjon på forskjellige sider. Hvilken heuristikk er mest relevant å vurdere?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Konsistens betyr at like funksjoner bør oppføre seg likt og presenteres på en forutsigbar måte. Ulik utforming av samme funksjon kan gjøre det vanskeligere for brukerne å forstå og gjenkjenne den.",
+      "answers": [
+        {
+          "id": "inf0100_f09_q20_a01",
+          "text": "Konsistens",
+          "isCorrect": true
+        },
+        {
+          "id": "inf0100_f09_q20_a02",
+          "text": "Synlig systemstatus",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q20_a03",
+          "text": "Feilforebygging",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q20_a04",
+          "text": "Hjelp og dokumentasjon",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "inf0100_f09_q21",
+      "text": "Et skjema viser datoformatet «dd.mm.åååå» ved hvert datofelt i stedet for å forvente at brukeren husker formatet. Hvilken heuristikk støttes særlig?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Gjenkjenning fremfor hukommelse betyr at relevant informasjon og valg bør være synlige, slik at brukeren slipper å huske dem fra før. Å vise formatet ved feltet gjør kravet lettere å gjenkjenne.",
+      "answers": [
+        {
+          "id": "inf0100_f09_q21_a01",
+          "text": "Gjenkjenning fremfor hukommelse",
+          "isCorrect": true
+        },
+        {
+          "id": "inf0100_f09_q21_a02",
+          "text": "Konsistens",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q21_a03",
+          "text": "Synlig systemstatus",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q21_a04",
+          "text": "Nytteverdi",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "inf0100_f09_q22",
+      "text": "Et skjema validerer et telefonnummer mens brukeren skriver, og forklarer formatet hvis noe er feil. Hvilket designprinsipp er mest direkte relevant?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Feilforebygging handler om å utforme systemet slik at brukeren lettere unngår feil. Tidlig validering og tydelig veiledning kan forhindre at feil format sendes inn eller blir vanskelig å rette.",
+      "answers": [
+        {
+          "id": "inf0100_f09_q22_a01",
+          "text": "Feilforebygging",
+          "isCorrect": true
+        },
+        {
+          "id": "inf0100_f09_q22_a02",
+          "text": "Memorabilitet",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q22_a03",
+          "text": "Deltakende design",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q22_a04",
+          "text": "Ressurseffektivitet",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "inf0100_f09_q23",
+      "text": "Hva er en viktig begrensning ved heuristisk evaluering?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Heuristisk evaluering er ofte rask og krever få ressurser, men bygger på evaluatorenes vurderinger og kan overse utfordringer som bare viser seg når faktiske brukere utfører oppgaver. Derfor er det ofte nyttig å kombinere den med brukertesting.",
+      "answers": [
+        {
+          "id": "inf0100_f09_q23_a01",
+          "text": "Den kan overse problemer som faktiske brukere møter, fordi vurderingen ikke nødvendigvis bygger på brukertesting.",
+          "isCorrect": true
+        },
+        {
+          "id": "inf0100_f09_q23_a02",
+          "text": "Den kan bare brukes etter at systemet har vært i drift i flere år.",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q23_a03",
+          "text": "Den måler nøyaktig hvordan alle brukere vil oppleve systemet.",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q23_a04",
+          "text": "Den krever større utvalg av brukere enn en kontrollert brukertest.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "inf0100_f09_q24",
+      "text": "Hva beskriver System Usability Scale (SUS) best?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "SUS er en standardisert metode for å måle brukernes opplevde brukbarhet. Brukerne svarer på ti spørsmål på en fempunkts skala, og resultatet oppsummeres som én skår fra 0 til 100.",
+      "answers": [
+        {
+          "id": "inf0100_f09_q24_a01",
+          "text": "Et spørreskjema med ti spørsmål som oppsummerer opplevd brukbarhet i én skår.",
+          "isCorrect": true
+        },
+        {
+          "id": "inf0100_f09_q24_a02",
+          "text": "En ekspertevaluering der hvert grensesnitt vurderes mot Nielsens heuristikker.",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q24_a03",
+          "text": "En observert måling av hvor lang tid brukere bruker på én oppgave.",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q24_a04",
+          "text": "En teknisk test som måler antall feil i programkoden.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "inf0100_f09_q25",
+      "text": "Et system får en SUS-skår på 68. Hvilken tolkning samsvarer best med tommelfingerreglene fra forelesningen?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "SUS-skåren går fra 0 til 100, og høyere skår betyr bedre opplevd brukbarhet. Som en grov tommelfingerregel regnes omtrent 68 som gjennomsnittlig, under 50 som svakt og over 80 som godt.",
+      "answers": [
+        {
+          "id": "inf0100_f09_q25_a01",
+          "text": "Omtrent gjennomsnittlig opplevd brukbarhet.",
+          "isCorrect": true
+        },
+        {
+          "id": "inf0100_f09_q25_a02",
+          "text": "Svært svak opplevd brukbarhet, fordi alle skårer under 80 er svake.",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q25_a03",
+          "text": "God opplevd brukbarhet, fordi 68 er over grensen på 50.",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q25_a04",
+          "text": "En objektiv måling av hvor mange brukere som fullførte oppgaven.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "inf0100_f09_q26",
+      "text": "Et team gjennomfører både heuristisk evaluering og brukertesting. Hvorfor kan det være nyttig å bruke begge metodene?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "HARD",
+      "explanation": "Heuristisk evaluering kan raskt finne brudd på etablerte prinsipper, mens brukertesting viser hvordan faktiske brukere håndterer representative oppgaver. Metodene gir ulike typer innsikt og kan utfylle hverandre.",
+      "answers": [
+        {
+          "id": "inf0100_f09_q26_a01",
+          "text": "Ekspertvurdering kan avdekke kjente designproblemer, mens brukertesting viser utfordringer i faktisk bruk.",
+          "isCorrect": true
+        },
+        {
+          "id": "inf0100_f09_q26_a02",
+          "text": "Brukertesting bekrefter alltid ekspertens vurderinger, så metodene gir samme resultat.",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q26_a03",
+          "text": "Heuristisk evaluering måler brukeropplevelsen, mens brukertesting bare måler visuell konsistens.",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q26_a04",
+          "text": "Når begge brukes, er det ikke lenger nødvendig å involvere brukere i designprosessen.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "inf0100_f09_q27",
+      "text": "Hva er hovedmålet med universell utforming i digitale løsninger?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Universell utforming tar hensyn til ulike brukergrupper og forutsetninger for å redusere barrierer. Målet er at flest mulig skal kunne bruke løsningen og delta, for eksempel gjennom teksting, god kontrast og skjermleserstøtte.",
+      "answers": [
+        {
+          "id": "inf0100_f09_q27_a01",
+          "text": "Å utforme løsninger som kan brukes av flest mulig, med færre barrierer for deltakelse.",
+          "isCorrect": true
+        },
+        {
+          "id": "inf0100_f09_q27_a02",
+          "text": "Å lage ett grensesnitt som passer best mulig til den gjennomsnittlige brukeren.",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q27_a03",
+          "text": "Å fjerne avanserte funksjoner slik at alle brukere får identiske behov.",
+          "isCorrect": false
+        },
+        {
+          "id": "inf0100_f09_q27_a04",
+          "text": "Å sikre at et system fungerer teknisk, uten å vurdere tilgjengelighet eller samfunnskonsekvenser.",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}

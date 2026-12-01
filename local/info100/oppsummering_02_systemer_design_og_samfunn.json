@@ -1,0 +1,325 @@
+{
+  "id": "info100_oppsummering_02",
+  "title": "INFO100 – Oppsummering 2: systemer, design og samfunn",
+  "categoryName": "INFO100",
+  "difficulty": "MEDIUM",
+  "tags": ["INFO100", "oppsummering", "informasjonssystemer", "UX", "databaser", "personvern", "samfunn"],
+  "questionCount": 24,
+  "plays": 0,
+  "topic": "Informasjonssystemer, databaser, interaksjonsdesign, utvikling og samfunn",
+  "description": "En komprimert repetisjon av informasjonssystemer, databaser, systemutvikling, interaksjonsdesign, personvern og IKT i samfunnet. Spørsmålene vektlegger anvendelse og sammenhenger framfor gjentatte definisjoner. Svar og forklaringer er faglig vurdert, ikke en offisiell fasit.",
+  "questions": [
+    {
+      "id": "info100_oppsummering_02_q01",
+      "text": "Et nytt timeplansystem fungerer teknisk, men ansatte fortsetter å bruke gamle rutiner fordi opplæring og arbeidsflyt ikke er tilpasset. Hva viser situasjonen?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Et informasjonssystem består ikke bare av programvare. Teknologi må fungere sammen med mennesker, informasjon og arbeidsprosesser for at systemet skal støtte organisasjonens arbeid.",
+      "answers": [
+        {"id": "info100_oppsummering_02_q01_a01", "text": "Et informasjonssystem omfatter teknologi, mennesker, informasjon og arbeidsprosesser.", "isCorrect": true},
+        {"id": "info100_oppsummering_02_q01_a02", "text": "Hvis programvaren fungerer teknisk, er arbeidsmåtene irrelevante.", "isCorrect": false},
+        {"id": "info100_oppsummering_02_q01_a03", "text": "Et informasjonssystem er bare dataene som lagres i en database.", "isCorrect": false},
+        {"id": "info100_oppsummering_02_q01_a04", "text": "Manglende bruk viser at systemet nødvendigvis har en programmeringsfeil.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_oppsummering_02_q02",
+      "text": "Hva er den viktigste forskjellen mellom en database og et DBMS?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Databasen er den organiserte samlingen av data. Et databasehåndteringssystem (DBMS) er programvaren som lar brukere og applikasjoner definere, lagre, hente og oppdatere dataene.",
+      "answers": [
+        {"id": "info100_oppsummering_02_q02_a01", "text": "Databasen er programvaren, mens DBMS-et er dataene i tabellene.", "isCorrect": false},
+        {"id": "info100_oppsummering_02_q02_a02", "text": "Databasen er en organisert samling data, mens DBMS-et håndterer den.", "isCorrect": true},
+        {"id": "info100_oppsummering_02_q02_a03", "text": "Databasen er alltid relasjonell, mens DBMS-et alltid er NoSQL.", "isCorrect": false},
+        {"id": "info100_oppsummering_02_q02_a04", "text": "De er ulike navn på en tabell med primærnøkler.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_oppsummering_02_q03",
+      "text": "En database har tabellene `Student(StudentNr, Navn)` og `Påmelding(StudentNr, Emnekode)`. Hvilken rolle har `StudentNr` i `Påmelding`?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "StudentNr identifiserer en student i Student-tabellen og fungerer som en fremmednøkkel i Påmelding-tabellen. Koblingen gjør at en påmelding kan referere til en bestemt student.",
+      "answers": [
+        {"id": "info100_oppsummering_02_q03_a01", "text": "En fremmednøkkel som viser til en studentrad.", "isCorrect": true},
+        {"id": "info100_oppsummering_02_q03_a02", "text": "En primærnøkkel som må være unik for hele Påmelding-tabellen.", "isCorrect": false},
+        {"id": "info100_oppsummering_02_q03_a03", "text": "En indeks som krypterer studentens navn.", "isCorrect": false},
+        {"id": "info100_oppsummering_02_q03_a04", "text": "En SQL-kommando som oppretter en ny student.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_oppsummering_02_q04",
+      "text": "En nettbutikk kopierer kundens adresse inn i hver ordre. Når kunden flytter, blir noen ordre oppdatert og andre ikke. Hvilket databaseprinsipp kan redusere problemet?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Normalisering organiserer data slik at unødvendig gjentakelse og oppdateringsanomalier reduseres. Kundens adresse kan lagres ett sted og kobles til ordrene med en nøkkel.",
+      "answers": [
+        {"id": "info100_oppsummering_02_q04_a01", "text": "Normalisering, ved å unngå unødvendige kopier av samme opplysning.", "isCorrect": true},
+        {"id": "info100_oppsummering_02_q04_a02", "text": "Replikering, ved å lagre enda flere kopier i samme tabell.", "isCorrect": false},
+        {"id": "info100_oppsummering_02_q04_a03", "text": "Kryptering, ved å gjøre adressen vanskelig å lese.", "isCorrect": false},
+        {"id": "info100_oppsummering_02_q04_a04", "text": "Pakkesvitsjing, ved å dele opp adressen i mindre deler.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_oppsummering_02_q05",
+      "text": "En ansatt vil hente navnene på studentene som er registrert på et bestemt emne, uten å endre dataene. Hvilken SQL-operasjon er mest relevant?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "SELECT brukes til å hente data. WHERE kan avgrense hvilke rader som returneres, for eksempel til påmeldinger for ett bestemt emne.",
+      "answers": [
+        {"id": "info100_oppsummering_02_q05_a01", "text": "UPDATE", "isCorrect": false},
+        {"id": "info100_oppsummering_02_q05_a02", "text": "DELETE", "isCorrect": false},
+        {"id": "info100_oppsummering_02_q05_a03", "text": "SELECT", "isCorrect": true},
+        {"id": "info100_oppsummering_02_q05_a04", "text": "INSERT", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_oppsummering_02_q06",
+      "text": "To ulike systemer utveksler en studentpost som JSON: `{\"studentnummer\": 42, \"navn\": \"Amina\"}`. Hva er rollen til nøklene `studentnummer` og `navn`?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "JSON representerer data med blant annet nøkkel–verdi-par. Nøklene beskriver hva verdiene betyr, slik at systemene kan tolke den strukturerte informasjonen.",
+      "answers": [
+        {"id": "info100_oppsummering_02_q06_a01", "text": "Nettverksadresser som bestemmer hvilken server posten sendes til.", "isCorrect": false},
+        {"id": "info100_oppsummering_02_q06_a02", "text": "Feltetiketter som knytter navn til de tilhørende verdiene.", "isCorrect": true},
+        {"id": "info100_oppsummering_02_q06_a03", "text": "SQL-kommandoer som lagrer posten permanent.", "isCorrect": false},
+        {"id": "info100_oppsummering_02_q06_a04", "text": "Koder som krypterer verdiene før mottakeren leser dem.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_oppsummering_02_q07",
+      "text": "Hvorfor lager et utviklingsteam ofte en modell av et system før løsningen bygges?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "En modell er en forenklet framstilling av utvalgte deler av et system. Den hjelper teamet med å undersøke krav, relasjoner og mulige mangler før de blir dyrere å endre i en implementasjon.",
+      "answers": [
+        {"id": "info100_oppsummering_02_q07_a01", "text": "For å vise relevante deler og sammenhenger slik at de kan diskuteres før bygging.", "isCorrect": true},
+        {"id": "info100_oppsummering_02_q07_a02", "text": "For å sikre at den ferdige løsningen ikke trenger testing.", "isCorrect": false},
+        {"id": "info100_oppsummering_02_q07_a03", "text": "For å lage en fullstendig kopi av alle detaljer i det ferdige systemet.", "isCorrect": false},
+        {"id": "info100_oppsummering_02_q07_a04", "text": "For å erstatte behovet for å snakke med brukere og interessenter.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_oppsummering_02_q08",
+      "text": "Et team vil vise hvilke roller som bruker et rombookingsystem, og hvilke mål de har, som «reservere et rom». Hvilken UML-modell passer best?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Et use case-diagram viser aktører og målene eller funksjonene de samhandler med i systemet. Et klassediagram beskriver i stedet klasser og relasjoner mellom dem.",
+      "answers": [
+        {"id": "info100_oppsummering_02_q08_a01", "text": "Klassediagram", "isCorrect": false},
+        {"id": "info100_oppsummering_02_q08_a02", "text": "Use case-diagram", "isCorrect": true},
+        {"id": "info100_oppsummering_02_q08_a03", "text": "Aktivitetsdiagram", "isCorrect": false},
+        {"id": "info100_oppsummering_02_q08_a04", "text": "Sekvensdiagram", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_oppsummering_02_q09",
+      "text": "Et utviklingsteam vil vise stegene i en arbeidsflyt, inkludert valg og mulige veier fra start til slutt. Hvilket UML-diagram er mest egnet?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Et aktivitetsdiagram viser aktiviteter, beslutninger og flyt gjennom en prosess. Et use case-diagram viser aktører og mål, ikke detaljert rekkefølge på arbeidssteg.",
+      "answers": [
+        {"id": "info100_oppsummering_02_q09_a01", "text": "Klassediagram", "isCorrect": false},
+        {"id": "info100_oppsummering_02_q09_a02", "text": "Aktivitetsdiagram", "isCorrect": true},
+        {"id": "info100_oppsummering_02_q09_a03", "text": "Use case-diagram", "isCorrect": false},
+        {"id": "info100_oppsummering_02_q09_a04", "text": "Komponentdiagram", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_oppsummering_02_q10",
+      "text": "Et prosjekt har kjente, stabile krav og ønsker å fullføre krav, design og implementering i tydelige faser. Hvilken utviklingstilnærming passer best med beskrivelsen?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Fossefallsmodellen organiserer utviklingen i sekvensielle faser. Den kan passe når kravene er stabile, mens iterative og smidige metoder ofte håndterer endringer og tilbakemeldinger underveis bedre.",
+      "answers": [
+        {"id": "info100_oppsummering_02_q10_a01", "text": "Iterativ smidig utvikling", "isCorrect": false},
+        {"id": "info100_oppsummering_02_q10_a02", "text": "Fossefallsmodellen", "isCorrect": true},
+        {"id": "info100_oppsummering_02_q10_a03", "text": "Heuristisk evaluering", "isCorrect": false},
+        {"id": "info100_oppsummering_02_q10_a04", "text": "Databasenormalisering", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_oppsummering_02_q11",
+      "text": "Et team får tilbakemelding på en tidlig versjon av en app, endrer arbeidsflyten og tester på nytt. Hvilken arbeidsmåte beskriver dette best?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Iterativ utvikling gjentar design, bygging, testing og forbedring. Tilbakemeldinger påvirker neste versjon i stedet for at løsningen først evalueres helt til slutt.",
+      "answers": [
+        {"id": "info100_oppsummering_02_q11_a01", "text": "Sekvensiell utvikling uten å revidere tidligere beslutninger.", "isCorrect": false},
+        {"id": "info100_oppsummering_02_q11_a02", "text": "Iterativ utvikling med testing og forbedring mellom versjoner.", "isCorrect": true},
+        {"id": "info100_oppsummering_02_q11_a03", "text": "Databasenormalisering basert på tilbakemeldinger.", "isCorrect": false},
+        {"id": "info100_oppsummering_02_q11_a04", "text": "En teknisk utrulling der brukerne ikke prøver løsningen.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_oppsummering_02_q12",
+      "text": "Hva undersøker HCI (Human-Computer Interaction) i utviklingen av et digitalt system?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "HCI studerer samspillet mellom mennesker og datamaskiner, blant annet hvordan interaktive systemer utformes, brukes og evalueres. Feltet kombinerer perspektiver fra flere fagområder.",
+      "answers": [
+        {"id": "info100_oppsummering_02_q12_a01", "text": "Samspillet mellom mennesker og teknologi, inkludert design, bruk og evaluering.", "isCorrect": true},
+        {"id": "info100_oppsummering_02_q12_a02", "text": "Bare hvordan prosessorer utfører maskininstruksjoner.", "isCorrect": false},
+        {"id": "info100_oppsummering_02_q12_a03", "text": "Hvordan data lagres, uten å ta hensyn til brukere eller oppgaver.", "isCorrect": false},
+        {"id": "info100_oppsummering_02_q12_a04", "text": "Hvordan organisasjoner velger operativsystem uavhengig av arbeidsflyt.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_oppsummering_02_q13",
+      "text": "En student fullfører en registrering, men må gjennom mange unødvendige steg. Hvilken vurdering skiller best mellom effektivitet og ressurseffektivitet?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Effektivitet (effectiveness) handler om hvorvidt brukeren oppnår ønsket resultat. Ressurseffektivitet (efficiency) handler om hvor raskt og enkelt det skjer. Her ble målet nådd, men prosessen kan være lite ressurseffektiv.",
+      "answers": [
+        {"id": "info100_oppsummering_02_q13_a01", "text": "Målet ble nådd, men unødvendige steg tyder på lav ressurseffektivitet.", "isCorrect": true},
+        {"id": "info100_oppsummering_02_q13_a02", "text": "Mange steg viser at målet ikke ble nådd, selv om registreringen ble fullført.", "isCorrect": false},
+        {"id": "info100_oppsummering_02_q13_a03", "text": "Situasjonen handler bare om nytteverdi, ikke om hvordan oppgaven utføres.", "isCorrect": false},
+        {"id": "info100_oppsummering_02_q13_a04", "text": "Hvis brukeren fullfører, er både effektivitet og ressurseffektivitet automatisk gode.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_oppsummering_02_q14",
+      "text": "Hvilket utsagn skiller best mellom UI og UX?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "UI er grensesnittet brukeren møter, som knapper og menyer. UX er den bredere, subjektive opplevelsen av å bruke produktet, og påvirkes blant annet av brukerens erfaring og kontekst.",
+      "answers": [
+        {"id": "info100_oppsummering_02_q14_a01", "text": "UI er brukerens følelser; UX er bare knappene og menyene.", "isCorrect": false},
+        {"id": "info100_oppsummering_02_q14_a02", "text": "UI er grensesnittet; UX er den bredere opplevelsen av å bruke produktet.", "isCorrect": true},
+        {"id": "info100_oppsummering_02_q14_a03", "text": "UI og UX betyr det samme, men brukes av ulike faggrupper.", "isCorrect": false},
+        {"id": "info100_oppsummering_02_q14_a04", "text": "UX er en objektiv måling av responstid, mens UI er systemets nytteverdi.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_oppsummering_02_q15",
+      "text": "Et designteam intervjuer brukere, men lar dem også være med på å velge mellom alternative løsninger. Hvilken tilnærming beskriver den aktive rollen best?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "I deltakende design samarbeider brukere og designere, og brukerne deltar aktivt i designbeslutninger. Å bare studere brukere uten at de påvirker beslutningene, er en mer brukerorientert tilnærming.",
+      "answers": [
+        {"id": "info100_oppsummering_02_q15_a01", "text": "Deltakende design", "isCorrect": true},
+        {"id": "info100_oppsummering_02_q15_a02", "text": "Heuristisk evaluering", "isCorrect": false},
+        {"id": "info100_oppsummering_02_q15_a03", "text": "Sekvensiell systemutvikling", "isCorrect": false},
+        {"id": "info100_oppsummering_02_q15_a04", "text": "Brukerorientert design uten brukermedvirkning", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_oppsummering_02_q16",
+      "text": "Et team lar studenter utføre en typisk oppgave i en prototype, observerer hvor de stopper opp og noterer tidsbruk og feil. Hva slags evaluering er dette?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Dette er brukertesting med empirisk måling. Relevante brukere utfører oppgaver mens teamet observerer faktisk oppgaveløsning og kan registrere blant annet tidsbruk og feil.",
+      "answers": [
+        {"id": "info100_oppsummering_02_q16_a01", "text": "Heuristisk evaluering uten brukere.", "isCorrect": false},
+        {"id": "info100_oppsummering_02_q16_a02", "text": "Brukertesting med observasjon og empiriske mål.", "isCorrect": true},
+        {"id": "info100_oppsummering_02_q16_a03", "text": "SUS, fordi teamet vurderer prototypen på vegne av brukerne.", "isCorrect": false},
+        {"id": "info100_oppsummering_02_q16_a04", "text": "En teknisk belastningstest av serveren.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_oppsummering_02_q17",
+      "text": "En evaluator vurderer en opplastingsfunksjon opp mot Nielsens heuristikk om synlig systemstatus. Hvilken endring støtter prinsippet best?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Synlig systemstatus innebærer at systemet informerer brukeren om hva som skjer. En fremdriftsindikator og bekreftelse etter fullført opplasting gjør systemets respons tydelig.",
+      "answers": [
+        {"id": "info100_oppsummering_02_q17_a01", "text": "Vise fremdrift under opplasting og bekrefte når den er fullført.", "isCorrect": true},
+        {"id": "info100_oppsummering_02_q17_a02", "text": "Skjule statusmeldingen slik at siden ser enklere ut.", "isCorrect": false},
+        {"id": "info100_oppsummering_02_q17_a03", "text": "Be brukeren huske hvor lenge opplastingen vanligvis tar.", "isCorrect": false},
+        {"id": "info100_oppsummering_02_q17_a04", "text": "Flytte opplastingsknappen til en ny plassering på hver side.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_oppsummering_02_q18",
+      "text": "Hva måler System Usability Scale (SUS) primært?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "SUS er et standardisert spørreskjema for opplevd brukbarhet. Brukerne svarer på ti spørsmål på en fempunkts skala, og svarene oppsummeres i én skår fra 0 til 100.",
+      "answers": [
+        {"id": "info100_oppsummering_02_q18_a01", "text": "Antall programmeringsfeil som finnes i kildekoden.", "isCorrect": false},
+        {"id": "info100_oppsummering_02_q18_a02", "text": "Brukernes opplevde brukbarhet oppsummert i én standardisert skår.", "isCorrect": true},
+        {"id": "info100_oppsummering_02_q18_a03", "text": "Hvor mange brukere som fullførte en bestemt oppgave.", "isCorrect": false},
+        {"id": "info100_oppsummering_02_q18_a04", "text": "Hvor godt eksperter mener grensesnittet følger alle heuristikker.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_oppsummering_02_q19",
+      "text": "En student mener en app vil bli tatt i bruk fordi den gjør det lettere å få oversikt over frister og er enkel å lære. Hvilke TAM-begreper passer best?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "I TAM er opplevd nytteverdi troen på at systemet forbedrer oppgaveutførelsen, mens opplevd brukervennlighet handler om hvor enkelt det er å bruke. Begge kan påvirke intensjon om bruk.",
+      "answers": [
+        {"id": "info100_oppsummering_02_q19_a01", "text": "Opplevd nytteverdi og opplevd brukervennlighet.", "isCorrect": true},
+        {"id": "info100_oppsummering_02_q19_a02", "text": "Faktisk bruk og sosial påvirkning.", "isCorrect": false},
+        {"id": "info100_oppsummering_02_q19_a03", "text": "Systemstatus og feilforebygging.", "isCorrect": false},
+        {"id": "info100_oppsummering_02_q19_a04", "text": "Konfidensialitet og integritet.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_oppsummering_02_q20",
+      "text": "Et team utvikler en app som skal behandle studentopplysninger. Hvilket valg følger best prinsippet Privacy by Design?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Privacy by Design innebærer å ta personvern inn i design og utvikling fra starten. Teamet bør blant annet begrense hvilke opplysninger som samles inn, tydeliggjøre formålet og planlegge tilgang og lagring før lansering.",
+      "answers": [
+        {"id": "info100_oppsummering_02_q20_a01", "text": "Samle inn alle tilgjengelige opplysninger først og vurdere personvern etter lansering.", "isCorrect": false},
+        {"id": "info100_oppsummering_02_q20_a02", "text": "Vurdere nødvendige data, formål, tilgang og lagring allerede i designfasen.", "isCorrect": true},
+        {"id": "info100_oppsummering_02_q20_a03", "text": "Skjule personverninformasjon så brukerne ikke avbryter registreringen.", "isCorrect": false},
+        {"id": "info100_oppsummering_02_q20_a04", "text": "Erstatte tilgangskontroll med en generell melding om at systemet er sikkert.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_oppsummering_02_q21",
+      "text": "Et studentresultatsystem skal hindre uvedkommende i å lese karakterer, hindre uautoriserte endringer og være tilgjengelig når ansatte trenger det. Hvilken kombinasjon av sikkerhetsmål er dette?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "CIA-triaden består av konfidensialitet, integritet og tilgjengelighet. De tre kravene beskriver henholdsvis hvem som kan lese data, beskyttelse mot uautoriserte endringer og tilgang når systemet trengs.",
+      "answers": [
+        {"id": "info100_oppsummering_02_q21_a01", "text": "Konfidensialitet, integritet og tilgjengelighet.", "isCorrect": true},
+        {"id": "info100_oppsummering_02_q21_a02", "text": "Autentisering, kryptering og personvern.", "isCorrect": false},
+        {"id": "info100_oppsummering_02_q21_a03", "text": "Nytteverdi, ressurseffektivitet og lærbarhet.", "isCorrect": false},
+        {"id": "info100_oppsummering_02_q21_a04", "text": "Identifikasjon, normalisering og replikering.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_oppsummering_02_q22",
+      "text": "En offentlig nettside kan ikke brukes med skjermleser, og videoene mangler teksting. Hvilken konsekvens er mest relevant fra et HCI- og samfunnsperspektiv?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Manglende tilgjengelighet kan hindre enkelte grupper i å bruke tjenesten og få tilgang til informasjon. Universell utforming søker å redusere barrierer gjennom blant annet teksting og støtte for hjelpemidler.",
+      "answers": [
+        {"id": "info100_oppsummering_02_q22_a01", "text": "Det kan ekskludere brukere og begrense deltakelse og tilgang til informasjon.", "isCorrect": true},
+        {"id": "info100_oppsummering_02_q22_a02", "text": "Det påvirker bare sidens visuelle stil, ikke hvem som kan bruke tjenesten.", "isCorrect": false},
+        {"id": "info100_oppsummering_02_q22_a03", "text": "Det gjør universell utforming mindre relevant fordi innholdet er offentlig.", "isCorrect": false},
+        {"id": "info100_oppsummering_02_q22_a04", "text": "Det kan bare løses ved å lage separate tjenester for hver brukergruppe.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_oppsummering_02_q23",
+      "text": "En digital tjeneste gir innbyggere tilgang til informasjon døgnet rundt, men personer med svak nettilgang får vanskeligere for å bruke den. Hvilken samfunnsmessig vurdering er viktigst?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "IKT kan øke tilgang og gjøre tjenester mer tilgjengelige, men digitalisering kan også forsterke ulikhet hvis noen mangler nettilgang eller kompetanse. Gevinster og barrierer bør derfor vurderes sammen.",
+      "answers": [
+        {"id": "info100_oppsummering_02_q23_a01", "text": "Digitalisering gir alltid lik tilgang fordi tjenesten finnes på nett.", "isCorrect": false},
+        {"id": "info100_oppsummering_02_q23_a02", "text": "Tjenesten kan gi nye muligheter, men også skape digital ulikhet.", "isCorrect": true},
+        {"id": "info100_oppsummering_02_q23_a03", "text": "Nettilgang påvirker bare hvor raskt tjenesten lastes, ikke deltakelse.", "isCorrect": false},
+        {"id": "info100_oppsummering_02_q23_a04", "text": "Den eneste relevante vurderingen er hvor mye tjenesten koster å utvikle.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_oppsummering_02_q24",
+      "text": "Et universitet vurderer et generativt KI-verktøy for studentveiledning. Hvilken vurdering er mest helhetlig?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "HARD",
+      "explanation": "En helhetlig vurdering ser på hva verktøyet hjelper brukerne med og hvordan det inngår i organisasjonen. Den må også ta hensyn til feil i genererte svar, personvern, tilgjengelighet og hvem som påvirkes.",
+      "answers": [
+        {"id": "info100_oppsummering_02_q24_a01", "text": "Vurdere bare hvor raskt verktøyet genererer et svar.", "isCorrect": false},
+        {"id": "info100_oppsummering_02_q24_a02", "text": "Undersøke brukerbehov, arbeidsflyt, svarkvalitet, personvern og mulige konsekvenser.", "isCorrect": true},
+        {"id": "info100_oppsummering_02_q24_a03", "text": "Gå ut fra at flytende formulering betyr at svaret er korrekt.", "isCorrect": false},
+        {"id": "info100_oppsummering_02_q24_a04", "text": "La bare utviklerne avgjøre om verktøyet er nyttig for studentene.", "isCorrect": false}
+      ]
+    }
+  ]
+}

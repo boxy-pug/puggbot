@@ -1,0 +1,299 @@
+{
+  "id": "info100_oppsummering_01",
+  "title": "INFO100 – Oppsummering 1: teknologi og informasjon",
+  "categoryName": "INFO100",
+  "difficulty": "MEDIUM",
+  "tags": ["INFO100", "oppsummering", "data", "datamaskiner", "algoritmer", "nettverk"],
+  "questionCount": 22,
+  "plays": 0,
+  "topic": "Data, datamaskiner, algoritmer og nettverk",
+  "description": "En komprimert repetisjon av data og informasjon, datamaskiner, algoritmer og nettverk. Spørsmålene vektlegger forståelse og anvendelse, med færre gjentakelser enn den tidligere forelesningsoppsummeringen. Svar og forklaringer er faglig vurdert, ikke en offisiell fasit.",
+  "questions": [
+    {
+      "id": "info100_oppsummering_01_q01",
+      "text": "Et bibliotek registrerer hvor ofte bøker lånes. En rapport viser utlån per måned, og biblioteket bruker mønsteret til å bestemme hvilke bøker som skal kjøpes inn. Hva er rapporten og beslutningen best eksempler på?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Utlånstallene er data. Når de organiseres per måned og gjør et mønster synlig, formidler rapporten informasjon. Når biblioteket tolker mønsteret og bruker det til en beslutning, anvendes kunnskap.",
+      "answers": [
+        {"id": "info100_oppsummering_01_q01_a01", "text": "Rapporten er data, og beslutningen er informasjon.", "isCorrect": false},
+        {"id": "info100_oppsummering_01_q01_a02", "text": "Rapporten formidler informasjon, og beslutningen bruker kunnskap.", "isCorrect": true},
+        {"id": "info100_oppsummering_01_q01_a03", "text": "Rapporten er IKT, og beslutningen er rådata.", "isCorrect": false},
+        {"id": "info100_oppsummering_01_q01_a04", "text": "Både rapporten og beslutningen er data fordi de bygger på målinger.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_oppsummering_01_q02",
+      "text": "En kommune samler inn søknader, lagrer dem digitalt og sender statusmeldinger til innbyggerne. Hva beskriver IKT best i dette eksemplet?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "IKT omfatter teknologien og bruken av den til å opprette, behandle, lagre og utveksle informasjon. Søknadene er data eller informasjon; systemene som håndterer dem, er del av IKT.",
+      "answers": [
+        {"id": "info100_oppsummering_01_q02_a01", "text": "Bare selve søknadsteksten som innbyggerne sender inn.", "isCorrect": false},
+        {"id": "info100_oppsummering_01_q02_a02", "text": "Teknologien og arbeidsmåtene som behandler, lagrer og utveksler informasjon.", "isCorrect": true},
+        {"id": "info100_oppsummering_01_q02_a03", "text": "Bare kommunens beslutning om søknadene.", "isCorrect": false},
+        {"id": "info100_oppsummering_01_q02_a04", "text": "Datamaskinene og serverne, men ikke hvordan informasjonen brukes.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_oppsummering_01_q03",
+      "text": "Hva er den grunnleggende forskjellen på digital og analog representasjon av lyd?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "En analog representasjon varierer kontinuerlig, mens en digital representasjon uttrykker lyd med diskrete verdier, for eksempel målinger som kodes som biter.",
+      "answers": [
+        {"id": "info100_oppsummering_01_q03_a01", "text": "Analog representasjon er kontinuerlig, mens digital representasjon bruker diskrete verdier.", "isCorrect": true},
+        {"id": "info100_oppsummering_01_q03_a02", "text": "Digital lyd kan bare inneholde tale, mens analog lyd kan inneholde musikk.", "isCorrect": false},
+        {"id": "info100_oppsummering_01_q03_a03", "text": "Analog lyd består av diskrete verdier, mens digital lyd alltid er kontinuerlig.", "isCorrect": false},
+        {"id": "info100_oppsummering_01_q03_a04", "text": "Digital og analog beskriver bare ulike typer høyttalere.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_oppsummering_01_q04",
+      "text": "En melding med æ, ø og å skal kunne leses riktig på ulike operativsystemer. Hva bidrar en standard som Unicode med?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Unicode gir systemer en felles måte å representere tegn på, slik at tekst kan utveksles og tolkes på tvers av enheter og programmer. Standarden oversetter ikke teksten mellom språk.",
+      "answers": [
+        {"id": "info100_oppsummering_01_q04_a01", "text": "Den krypterer teksten slik at bare mottakeren kan lese den.", "isCorrect": false},
+        {"id": "info100_oppsummering_01_q04_a02", "text": "Den sørger for at alle systemer viser teksten med samme skrifttype.", "isCorrect": false},
+        {"id": "info100_oppsummering_01_q04_a03", "text": "Den gjør at ulike systemer kan kode og tolke tegn på en kompatibel måte.", "isCorrect": true},
+        {"id": "info100_oppsummering_01_q04_a04", "text": "Den oversetter automatisk norske ord til mottakerens språk.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_oppsummering_01_q05",
+      "text": "I en enkel kommunikasjonsmodell sender en student en melding til en medstudent via et mobilnett. Hvilken rolle har mobilnettet?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "I kommunikasjonsmodellen går en melding fra en sender til en mottaker gjennom en kanal. Her er studenten sender, medstudenten mottaker og mobilnettet kanalen.",
+      "answers": [
+        {"id": "info100_oppsummering_01_q05_a01", "text": "Meldingens innhold", "isCorrect": false},
+        {"id": "info100_oppsummering_01_q05_a02", "text": "Mottaker", "isCorrect": false},
+        {"id": "info100_oppsummering_01_q05_a03", "text": "Kanal", "isCorrect": true},
+        {"id": "info100_oppsummering_01_q05_a04", "text": "Sender", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_oppsummering_01_q06",
+      "text": "En prosessor skal både styre rekkefølgen på instruksjoner og legge sammen to tall. Hvilken rollefordeling er riktig?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Kontrollenheten koordinerer utførelsen av instruksjoner. ALU-en utfører aritmetiske og logiske operasjoner, som å legge sammen tall.",
+      "answers": [
+        {"id": "info100_oppsummering_01_q06_a01", "text": "ALU-en styrer instruksjonene, mens kontrollenheten utfører addisjonen.", "isCorrect": false},
+        {"id": "info100_oppsummering_01_q06_a02", "text": "Kontrollenheten koordinerer instruksjonene, mens ALU-en utfører addisjonen.", "isCorrect": true},
+        {"id": "info100_oppsummering_01_q06_a03", "text": "RAM styrer instruksjonene, mens SSD-en utfører addisjonen.", "isCorrect": false},
+        {"id": "info100_oppsummering_01_q06_a04", "text": "SSD-en koordinerer instruksjonene, mens RAM beregner summen.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_oppsummering_01_q07",
+      "text": "Et dokument som ikke er lagret, forsvinner når strømmen går. Hvorfor kan det skje selv om datamaskinen har en SSD?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Endringer i et åpent dokument kan ligge i RAM, som er flyktig arbeidsminne. De bevares ikke nødvendigvis på SSD-en før de lagres dit.",
+      "answers": [
+        {"id": "info100_oppsummering_01_q07_a01", "text": "Endringene kan ha ligget i flyktig RAM og aldri blitt lagret på SSD-en.", "isCorrect": true},
+        {"id": "info100_oppsummering_01_q07_a02", "text": "SSD-en brukes bare til midlertidig arbeidsminne og tømmes når strømmen går.", "isCorrect": false},
+        {"id": "info100_oppsummering_01_q07_a03", "text": "RAM er permanent lagring, men SSD-en mister data uten strøm.", "isCorrect": false},
+        {"id": "info100_oppsummering_01_q07_a04", "text": "Prosessoren sletter automatisk alle dokumenter når et program lukkes.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_oppsummering_01_q08",
+      "text": "Hvilken rekkefølge beskriver best prosessorens vanlige instruksjonssyklus?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Prosessoren henter en instruksjon, tolker den, henter relevante data, utfører operasjonen og lagrer resultatet. Denne arbeidsflyten gjentas for neste instruksjon.",
+      "answers": [
+        {"id": "info100_oppsummering_01_q08_a01", "text": "Hente instruksjon, tolke den, hente data, utføre operasjonen og lagre resultatet.", "isCorrect": true},
+        {"id": "info100_oppsummering_01_q08_a02", "text": "Hente data, lagre dem, hente neste instruksjon og deretter tolke forrige instruksjon.", "isCorrect": false},
+        {"id": "info100_oppsummering_01_q08_a03", "text": "Utføre instruksjonen, hente resultatet, tolke dataene og først til slutt hente instruksjonen.", "isCorrect": false},
+        {"id": "info100_oppsummering_01_q08_a04", "text": "Tømme RAM, lagre prosessoren på SSD og starte programmet på nytt.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_oppsummering_01_q09",
+      "text": "En algoritme for frakt har ingen regel for pakker som veier nøyaktig fem kilo. Hvilken egenskap mangler tydeligst?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Algoritmens steg må være entydige også ved grenseverdier. Hvis samme inndata kan tolkes på flere måter, mangler fremgangsmåten bestemthet.",
+      "answers": [
+        {"id": "info100_oppsummering_01_q09_a01", "text": "Endelighet, fordi algoritmen nødvendigvis fortsetter for alltid.", "isCorrect": false},
+        {"id": "info100_oppsummering_01_q09_a02", "text": "Bestemthet, fordi regelen ikke avklarer hvordan grenseverdien behandles.", "isCorrect": true},
+        {"id": "info100_oppsummering_01_q09_a03", "text": "Effektivitet, fordi alle algoritmer må bruke færrest mulig operasjoner.", "isCorrect": false},
+        {"id": "info100_oppsummering_01_q09_a04", "text": "Spesifiserte utdata, fordi algoritmen ikke kan gi noe resultat.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_oppsummering_01_q10",
+      "text": "Hvilken beskrivelse passer best på en algoritme?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "En algoritme beskriver en tydelig, endelig fremgangsmåte som tar relevante inndata mot et ønsket resultat. Den trenger ikke være skrevet i et bestemt programmeringsspråk.",
+      "answers": [
+        {"id": "info100_oppsummering_01_q10_a01", "text": "En tydelig fremgangsmåte som fører fra relevante inndata til et resultat.", "isCorrect": true},
+        {"id": "info100_oppsummering_01_q10_a02", "text": "Et datasett som et program kan bruke som inndata.", "isCorrect": false},
+        {"id": "info100_oppsummering_01_q10_a03", "text": "Et ferdig program skrevet i et bestemt programmeringsspråk.", "isCorrect": false},
+        {"id": "info100_oppsummering_01_q10_a04", "text": "Et mål for hvor rask en datamaskin er.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_oppsummering_01_q11",
+      "text": "Et team vil diskutere arbeidsflyten før de begynner å programmere. Hvilken beskrivelse skiller best mellom flytskjema og pseudokode?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Et flytskjema viser steg og valg grafisk, mens pseudokode beskriver fremgangsmåten med strukturert tekst. Begge kan brukes til å planlegge algoritmer uten å være kjørbar programkode.",
+      "answers": [
+        {"id": "info100_oppsummering_01_q11_a01", "text": "Flytskjema er kjørbar kode, mens pseudokode er et ferdig program.", "isCorrect": false},
+        {"id": "info100_oppsummering_01_q11_a02", "text": "Flytskjema er grafisk, mens pseudokode beskriver stegene med tekst.", "isCorrect": true},
+        {"id": "info100_oppsummering_01_q11_a03", "text": "Pseudokode er grafisk, mens flytskjema består av vanlige tekstinstruksjoner.", "isCorrect": false},
+        {"id": "info100_oppsummering_01_q11_a04", "text": "Begge er programmeringsspråk som prosessoren kan utføre direkte.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_oppsummering_01_q12",
+      "text": "To søkemetoder fungerer omtrent like raskt på en liten liste. Den ene undersøker hvert element én gang, mens den andre sammenligner hvert element med alle de andre. Hva er viktigst å undersøke før listen vokser?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "HARD",
+      "explanation": "Arbeidsmengden i metoden som sammenligner alle par, vokser raskere når datamengden øker. Skalering handler om hvordan ressursbruk utvikler seg med større inndata, ikke bare om ytelse på en liten test.",
+      "answers": [
+        {"id": "info100_oppsummering_01_q12_a01", "text": "Om metodene har like mange linjer kode.", "isCorrect": false},
+        {"id": "info100_oppsummering_01_q12_a02", "text": "Hvordan arbeidsmengden øker med datamengden, særlig for sammenligningen av alle par.", "isCorrect": true},
+        {"id": "info100_oppsummering_01_q12_a03", "text": "Om begge metodene gir riktig svar på den lille listen.", "isCorrect": false},
+        {"id": "info100_oppsummering_01_q12_a04", "text": "Hvilken metode som har det korteste navnet.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_oppsummering_01_q13",
+      "text": "Hvorfor trengs en kompilator eller tolk vanligvis når et program er skrevet i et høynivåspråk?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Høynivåspråk er utformet for mennesker, mens prosessoren utfører maskininstruksjoner. En kompilator eller tolk oversetter eller fortolker programmet slik at maskinen kan utføre det.",
+      "answers": [
+        {"id": "info100_oppsummering_01_q13_a01", "text": "De oversetter eller fortolker koden til instruksjoner maskinen kan utføre.", "isCorrect": true},
+        {"id": "info100_oppsummering_01_q13_a02", "text": "De bestemmer hvilke oppgaver programmet skal løse, uavhengig av koden.", "isCorrect": false},
+        {"id": "info100_oppsummering_01_q13_a03", "text": "De lagrer programmet permanent i prosessorens arbeidsminne.", "isCorrect": false},
+        {"id": "info100_oppsummering_01_q13_a04", "text": "De gjør at prosessoren kan utføre alle programmeringsspråk direkte.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_oppsummering_01_q14",
+      "text": "Hvilket utsagn skiller best mellom internett og World Wide Web?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Internett er infrastrukturen av sammenkoblede nettverk. World Wide Web er en av tjenestene som bruker internett, blant annet gjennom nettlesere og webservere.",
+      "answers": [
+        {"id": "info100_oppsummering_01_q14_a01", "text": "Internett er nettverksinfrastrukturen; Web er en tjeneste som bruker den.", "isCorrect": true},
+        {"id": "info100_oppsummering_01_q14_a02", "text": "Web er infrastrukturen; internett er navnet på alle nettsider.", "isCorrect": false},
+        {"id": "info100_oppsummering_01_q14_a03", "text": "Internett og Web er to navn på samme enkeltstående program.", "isCorrect": false},
+        {"id": "info100_oppsummering_01_q14_a04", "text": "Web brukes bare til e-post, mens internett brukes bare til nettsider.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_oppsummering_01_q15",
+      "text": "En stor melding sendes som mange mindre pakker, som kan følge ulike ruter gjennom nettverket. Hvilket prinsipp beskriver dette?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Pakkesvitsjing deler data opp i pakker som sendes gjennom nettverket. Pakkene kan ta ulike ruter og settes sammen igjen hos mottakeren.",
+      "answers": [
+        {"id": "info100_oppsummering_01_q15_a01", "text": "Kretsvitsjing", "isCorrect": false},
+        {"id": "info100_oppsummering_01_q15_a02", "text": "Pakkesvitsjing", "isCorrect": true},
+        {"id": "info100_oppsummering_01_q15_a03", "text": "Tegnkoding", "isCorrect": false},
+        {"id": "info100_oppsummering_01_q15_a04", "text": "Klient-tjener-modellen", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_oppsummering_01_q16",
+      "text": "En pakke skal gjennom flere nettverk og deretter leveres pålitelig i riktig rekkefølge til et program. Hvilken rollefordeling mellom IP og TCP passer best?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "IP står for adressering og ruting av pakker. TCP bidrar blant annet til pålitelig overføring og riktig rekkefølge, slik at data kan settes sammen korrekt.",
+      "answers": [
+        {"id": "info100_oppsummering_01_q16_a01", "text": "TCP ruter pakker mellom nettverk, mens IP sørger for riktig rekkefølge.", "isCorrect": false},
+        {"id": "info100_oppsummering_01_q16_a02", "text": "IP oversetter domenenavn, mens TCP lagrer nettsider.", "isCorrect": false},
+        {"id": "info100_oppsummering_01_q16_a03", "text": "IP håndterer adressering og ruting; TCP støtter pålitelig levering og rekkefølge.", "isCorrect": true},
+        {"id": "info100_oppsummering_01_q16_a04", "text": "IP og TCP er alternative navn på samme funksjon.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_oppsummering_01_q17",
+      "text": "En bruker skriver inn et domenenavn i nettleseren. Hva gjør DNS i den vanlige tilkoblingen?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "DNS finner IP-adressen som hører til domenenavnet. Nettleseren kan deretter kontakte riktig tjener via nettverket.",
+      "answers": [
+        {"id": "info100_oppsummering_01_q17_a01", "text": "Finner IP-adressen som er knyttet til domenenavnet.", "isCorrect": true},
+        {"id": "info100_oppsummering_01_q17_a02", "text": "Krypterer nettsidens innhold før nettleseren mottar det.", "isCorrect": false},
+        {"id": "info100_oppsummering_01_q17_a03", "text": "Velger skrifttypen som skal brukes på nettsiden.", "isCorrect": false},
+        {"id": "info100_oppsummering_01_q17_a04", "text": "Sørger for at alle datapakker kommer fram i riktig rekkefølge.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_oppsummering_01_q18",
+      "text": "En nettleser ber om en timeplan, og en annen datamaskin behandler forespørselen og sender timeplanen tilbake. Hvilken beskrivelse passer?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "explanation": "Nettleseren er klienten som sender en forespørsel. Serveren behandler forespørselen og sender et svar tilbake; de trenger ikke være på samme maskin.",
+      "answers": [
+        {"id": "info100_oppsummering_01_q18_a01", "text": "Serveren spør, og klienten leverer timeplanen.", "isCorrect": false},
+        {"id": "info100_oppsummering_01_q18_a02", "text": "Klienten spør, og serveren svarer med timeplanen.", "isCorrect": true},
+        {"id": "info100_oppsummering_01_q18_a03", "text": "Nettleseren er serveren fordi den viser svaret.", "isCorrect": false},
+        {"id": "info100_oppsummering_01_q18_a04", "text": "Klient-tjener betyr at alle data behandles lokalt uten forespørsler.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_oppsummering_01_q19",
+      "text": "Et universitetsnett kobler sammen enheter i én bygning, mens et annet nett forbinder campus med avdelinger i flere byer. Hva er den mest presise klassifiseringen?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Et LAN dekker et begrenset lokalt område, som et hjem eller en bygning. Et WAN dekker et større geografisk område og kan knytte sammen flere lokale nettverk.",
+      "answers": [
+        {"id": "info100_oppsummering_01_q19_a01", "text": "Bygningsnettet er WAN, og forbindelsen mellom byer er LAN.", "isCorrect": false},
+        {"id": "info100_oppsummering_01_q19_a02", "text": "Begge er LAN fordi de tilhører samme universitet.", "isCorrect": false},
+        {"id": "info100_oppsummering_01_q19_a03", "text": "Bygningsnettet er LAN, og forbindelsen over større avstand er WAN.", "isCorrect": true},
+        {"id": "info100_oppsummering_01_q19_a04", "text": "LAN er alltid trådløst, mens WAN alltid bruker kabel.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_oppsummering_01_q20",
+      "text": "Hva er hovednytten ved å beskrive nettverkskommunikasjon gjennom lag, for eksempel i OSI-modellen?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "En lagdelt modell deler kommunikasjonen inn i funksjoner og gjør den lettere å forstå og diskutere. Den gir et begrepsmessig rammeverk; internettprotokoller passer ikke nødvendigvis én-til-én med hvert OSI-lag.",
+      "answers": [
+        {"id": "info100_oppsummering_01_q20_a01", "text": "Å organisere nettverksfunksjoner slik at kommunikasjon blir lettere å forstå og analysere.", "isCorrect": true},
+        {"id": "info100_oppsummering_01_q20_a02", "text": "Å kreve at alle nettverk bruker identisk maskinvare.", "isCorrect": false},
+        {"id": "info100_oppsummering_01_q20_a03", "text": "Å erstatte alle nettverksprotokoller med én enkelt protokoll.", "isCorrect": false},
+        {"id": "info100_oppsummering_01_q20_a04", "text": "Å vise den fysiske ruten hver datapakke alltid må følge.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_oppsummering_01_q21",
+      "text": "En nettjeneste viser sider i nettleseren, behandler bestillinger på en tjener og lagrer ordreopplysninger i en database. Hvilken rollefordeling er mest presis?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Klientdelen presenterer grensesnittet, tjenerdelen behandler forespørsler og forretningslogikk, og databasen lagrer data. Delene samarbeider, men har ulike roller.",
+      "answers": [
+        {"id": "info100_oppsummering_01_q21_a01", "text": "Nettleseren lagrer alle ordre, databasen viser sidene, og tjeneren er nettverket.", "isCorrect": false},
+        {"id": "info100_oppsummering_01_q21_a02", "text": "Klienten viser grensesnittet, tjeneren behandler logikk, og databasen lagrer data.", "isCorrect": true},
+        {"id": "info100_oppsummering_01_q21_a03", "text": "Tjeneren viser bare grafikk, mens klienten behandler alle ordre permanent.", "isCorrect": false},
+        {"id": "info100_oppsummering_01_q21_a04", "text": "Databasen sender forespørsler til brukeren, og klienten bestemmer nettverksadressen.", "isCorrect": false}
+      ]
+    },
+    {
+      "id": "info100_oppsummering_01_q22",
+      "text": "En plantepotte måler jordfuktighet, sender målingen til en nettjeneste og utløser et varsel når jorden er tørr. Hva illustrerer dette best?",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "explanation": "Dette er et eksempel på tingenes internett (IoT): fysiske enheter med sensorer kobles til nettverk og utveksler data, som kan brukes til varsling eller handling.",
+      "answers": [
+        {"id": "info100_oppsummering_01_q22_a01", "text": "IoT, fordi en fysisk enhet måler og sender data som brukes digitalt.", "isCorrect": true},
+        {"id": "info100_oppsummering_01_q22_a02", "text": "Pakkesvitsjing, fordi all måling skjer uten nettverk.", "isCorrect": false},
+        {"id": "info100_oppsummering_01_q22_a03", "text": "En analog datamaskin, fordi sensoren måler en fysisk størrelse.", "isCorrect": false},
+        {"id": "info100_oppsummering_01_q22_a04", "text": "En webserver, fordi enheten nødvendigvis lagrer alle nettsider.", "isCorrect": false}
+      ]
+    }
+  ]
+}
